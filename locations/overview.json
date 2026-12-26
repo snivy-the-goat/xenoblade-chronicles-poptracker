@@ -4,15 +4,43 @@
 		"chest_unopened_img": "/images/items/close.png",
 		"chest_opened_img": "/images/items/open.png",
 		"overlay_background": "#000000",
-		"access_rules": [" "],
+		"access_rules": [
+			" "
+		],
 		"children": [
 			{
-				"name": "Agniratha",
+				"name": "agniratha",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [" "],
+				"access_rules": [
+					" "
+				],
 				"sections": [
+					{
+						"name": "Collectopaedia - Fruit",
+						"ref": "agniratha/collectopaedia/Fruit"
+					},
+					{
+						"name": "Collectopaedia - Flower",
+						"ref": "agniratha/collectopaedia/Flower"
+					},
+					{
+						"name": "Collectopaedia - Bug",
+						"ref": "agniratha/collectopaedia/Bug"
+					},
+					{
+						"name": "Collectopaedia - Nature",
+						"ref": "agniratha/collectopaedia/Nature"
+					},
+					{
+						"name": "Collectopaedia - Parts",
+						"ref": "agniratha/collectopaedia/Parts"
+					},
+					{
+						"name": "Collectopaedia - Strange",
+						"ref": "agniratha/collectopaedia/Strange"
+					},
 					{
 						"name": "Factory Transporter - Landmark",
 						"ref": "agniratha/gf/Factory Transporter/Landmark"
@@ -22,12 +50,12 @@
 						"ref": "agniratha/gf/Central Tower/Landmark"
 					},
 					{
-						"name": "Vagabond Allocer - Unique Monster",
-						"ref": "agniratha/1f/Vagabond Allocer/Unique Monster"
+						"name": "Vagabond Allocer - Level 63",
+						"ref": "agniratha/1f/Vagabond Allocer/Level 63"
 					},
 					{
-						"name": "Wrathful Orobas - Unique Monster",
-						"ref": "agniratha/1f/Wrathful Orobas/Unique Monster"
+						"name": "Wrathful Orobas - Level 67",
+						"ref": "agniratha/1f/Wrathful Orobas/Level 67"
 					},
 					{
 						"name": "1st Control Platform - Landmark",
@@ -42,20 +70,20 @@
 						"ref": "agniratha/2f/Meyneth Statue/Landmark"
 					},
 					{
-						"name": "Experienced Tristan - Unique Monster",
-						"ref": "agniratha/2f/Experienced Tristan/Unique Monster"
+						"name": "Experienced Tristan - Level 64",
+						"ref": "agniratha/2f/Experienced Tristan/Level 64"
 					},
 					{
-						"name": "Wise Gremory - Unique Monster",
-						"ref": "agniratha/2f/Wise Gremory/Unique Monster"
+						"name": "Wise Gremory - Level 68",
+						"ref": "agniratha/2f/Wise Gremory/Level 68"
 					},
 					{
-						"name": "Meditative Varla - Unique Monster",
-						"ref": "agniratha/2f/Meditative Varla/Unique Monster"
+						"name": "Meditative Varla - Level 65",
+						"ref": "agniratha/2f/Meditative Varla/Level 65"
 					},
 					{
-						"name": "Destructive Bors - Unique Monster",
-						"ref": "agniratha/2f/Destructive Bors/Unique Monster"
+						"name": "Destructive Bors - Level 64",
+						"ref": "agniratha/2f/Destructive Bors/Level 64"
 					},
 					{
 						"name": "2nd Control Platform - Landmark",
@@ -78,23 +106,37 @@
 						"ref": "agniratha/3f/Seven Sage Cloister/Landmark"
 					},
 					{
-						"name": "Soothed Aglovale - Unique Monster",
-						"ref": "agniratha/3f/Soothed Aglovale/Unique Monster"
+						"name": "Soothed Aglovale - Level 65",
+						"ref": "agniratha/3f/Soothed Aglovale/Level 65"
 					},
 					{
-						"name": "Sentimental Flamral - Unique Monster",
-						"ref": "agniratha/3f/Sentimental Flamral/Unique Monster"
+						"name": "Sentimental Flamral - Level 66",
+						"ref": "agniratha/3f/Sentimental Flamral/Level 66"
 					}
 				],
 				"map_locations": []
 			},
 			{
-				"name": "Alcamoth",
+				"name": "alcamoth",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [" "],
+				"access_rules": [
+					" "
+				],
 				"sections": [
+					{
+						"name": "Collectopaedia - Fruit",
+						"ref": "alcamoth/collectopaedia/Fruit"
+					},
+					{
+						"name": "Collectopaedia - Flower",
+						"ref": "alcamoth/collectopaedia/Flower"
+					},
+					{
+						"name": "Collectopaedia - Strange",
+						"ref": "alcamoth/collectopaedia/Strange"
+					},
 					{
 						"name": "Main Entrance (Alcamoth) - Landmark",
 						"ref": "alcamoth/gf/Main Entrance (Alcamoth)/Landmark"
@@ -127,12 +169,26 @@
 				"map_locations": []
 			},
 			{
-				"name": "Bionis Interior (First Visit)",
+				"name": "bionisinterior1",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [" "],
+				"access_rules": [
+					" "
+				],
 				"sections": [
+					{
+						"name": "Collectopaedia - Veg",
+						"ref": "bionisinterior2/collectopaedia/Veg"
+					},
+					{
+						"name": "Collectopaedia - Animal",
+						"ref": "bionisinterior2/collectopaedia/Animal"
+					},
+					{
+						"name": "Collectopaedia - Strange",
+						"ref": "bionisinterior2/collectopaedia/Strange"
+					},
 					{
 						"name": "Terminal Trachea - Landmark",
 						"ref": "bionisinterior1/ll/Terminal Trachea/Landmark"
@@ -145,11 +201,13 @@
 				"map_locations": []
 			},
 			{
-				"name": "Bionis Interior (Second Visit)",
+				"name": "bionisinterior2",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [" "],
+				"access_rules": [
+					" "
+				],
 				"sections": [
 					{
 						"name": "Interior Landing Site - Landmark",
@@ -168,36 +226,36 @@
 						"ref": "bionisinterior2/ll/Terminal Nerve Tower/Landmark"
 					},
 					{
-						"name": "Clandestine Apety - Unique Monster",
-						"ref": "bionisinterior2/ll/Clandestine Apety/Unique Monster"
+						"name": "Clandestine Apety - Level 74",
+						"ref": "bionisinterior2/ll/Clandestine Apety/Level 74"
 					},
 					{
-						"name": "Active Impulso - Unique Monster",
-						"ref": "bionisinterior2/ll/Active Impulso/Unique Monster"
+						"name": "Active Impulso - Level 72",
+						"ref": "bionisinterior2/ll/Active Impulso/Level 72"
 					},
 					{
-						"name": "Vivid Anstan - Unique Monster",
-						"ref": "bionisinterior2/ll/Vivid Anstan/Unique Monster"
+						"name": "Vivid Anstan - Level 75",
+						"ref": "bionisinterior2/ll/Vivid Anstan/Level 75"
 					},
 					{
-						"name": "Mystical Klesida - Unique Monster",
-						"ref": "bionisinterior2/ll/Mystical Klesida/Unique Monster"
+						"name": "Mystical Klesida - Level 72",
+						"ref": "bionisinterior2/ll/Mystical Klesida/Level 72"
 					},
 					{
-						"name": "Victorious Gross - Unique Monster",
-						"ref": "bionisinterior2/ll/Victorious Gross/Unique Monster"
+						"name": "Victorious Gross - Level 73",
+						"ref": "bionisinterior2/ll/Victorious Gross/Level 73"
 					},
 					{
-						"name": "Officer Robusto - Unique Monster",
-						"ref": "bionisinterior2/ll/Officer Robusto/Unique Monster"
+						"name": "Officer Robusto - Level 75",
+						"ref": "bionisinterior2/ll/Officer Robusto/Level 75"
 					},
 					{
-						"name": "Ghostly Mahatos - Unique Monster",
-						"ref": "bionisinterior2/ll/Ghostly Mahatos/Unique Monster"
+						"name": "Ghostly Mahatos - Level 76",
+						"ref": "bionisinterior2/ll/Ghostly Mahatos/Level 76"
 					},
 					{
-						"name": "Dark King Barbarus - Unique Monster",
-						"ref": "bionisinterior2/ll/Dark King Barbarus/Unique Monster"
+						"name": "Dark King Barbarus - Level 77",
+						"ref": "bionisinterior2/ll/Dark King Barbarus/Level 77"
 					},
 					{
 						"name": "Heart Entrance - Landmark",
@@ -207,12 +265,38 @@
 				"map_locations": []
 			},
 			{
-				"name": "Bionis Leg",
+				"name": "bionisleg",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [" "],
+				"access_rules": [
+					" "
+				],
 				"sections": [
+					{
+						"name": "Collectopaedia - Veg",
+						"ref": "bionisleg/collectopaedia/Veg"
+					},
+					{
+						"name": "Collectopaedia - Fruit",
+						"ref": "bionisleg/collectopaedia/Fruit"
+					},
+					{
+						"name": "Collectopaedia - Bug",
+						"ref": "bionisleg/collectopaedia/Bug"
+					},
+					{
+						"name": "Collectopaedia - Nature",
+						"ref": "bionisleg/collectopaedia/Nature"
+					},
+					{
+						"name": "Collectopaedia - Parts",
+						"ref": "bionisleg/collectopaedia/Parts"
+					},
+					{
+						"name": "Collectopaedia - Strange",
+						"ref": "bionisleg/collectopaedia/Strange"
+					},
 					{
 						"name": "Ragrinar Canyon Path - Landmark",
 						"ref": "bionisleg/ll/Ragrinar Canyon Path/Landmark"
@@ -238,44 +322,44 @@
 						"ref": "bionisleg/ll/Raguel Bridge North/Landmark"
 					},
 					{
-						"name": "Napping Volfen - Unique Monster",
-						"ref": "bionisleg/ll/Napping Volfen/Unique Monster"
+						"name": "Napping Volfen - Level 17",
+						"ref": "bionisleg/ll/Napping Volfen/Level 17"
 					},
 					{
-						"name": "Vagrant Alfead - Unique Monster",
-						"ref": "bionisleg/ll/Vagrant Alfead/Unique Monster"
+						"name": "Vagrant Alfead - Level 16",
+						"ref": "bionisleg/ll/Vagrant Alfead/Level 16"
 					},
 					{
-						"name": "Armoured Rockwell - Unique Monster",
-						"ref": "bionisleg/ll/Armoured Rockwell/Unique Monster"
+						"name": "Armoured Rockwell - Level 82",
+						"ref": "bionisleg/ll/Armoured Rockwell/Level 82"
 					},
 					{
-						"name": "Violent Andante - Unique Monster",
-						"ref": "bionisleg/ll/Violent Andante/Unique Monster"
+						"name": "Violent Andante - Level 16",
+						"ref": "bionisleg/ll/Violent Andante/Level 16"
 					},
 					{
-						"name": "White Eduardo - Unique Monster",
-						"ref": "bionisleg/ll/White Eduardo/Unique Monster"
+						"name": "White Eduardo - Level 17",
+						"ref": "bionisleg/ll/White Eduardo/Level 17"
 					},
 					{
-						"name": "Clifftop Bayern - Unique Monster",
-						"ref": "bionisleg/ll/Clifftop Bayern/Unique Monster"
+						"name": "Clifftop Bayern - Level 32",
+						"ref": "bionisleg/ll/Clifftop Bayern/Level 32"
 					},
 					{
-						"name": "Mysterious Barnaby - Unique Monster",
-						"ref": "bionisleg/ll/Mysterious Barnaby/Unique Monster"
+						"name": "Mysterious Barnaby - Level 75",
+						"ref": "bionisleg/ll/Mysterious Barnaby/Level 75"
 					},
 					{
-						"name": "Sniper Paramecia - Unique Monster",
-						"ref": "bionisleg/ll/Sniper Paramecia/Unique Monster"
+						"name": "Sniper Paramecia - Level 15",
+						"ref": "bionisleg/ll/Sniper Paramecia/Level 15"
 					},
 					{
-						"name": "Territorial Rotbart - Unique Monster",
-						"ref": "bionisleg/ll/Territorial Rotbart/Unique Monster"
+						"name": "Territorial Rotbart - Level 81",
+						"ref": "bionisleg/ll/Territorial Rotbart/Level 81"
 					},
 					{
-						"name": "Field Altrich - Unique Monster",
-						"ref": "bionisleg/ll/Field Altrich/Unique Monster"
+						"name": "Field Altrich - Level 76",
+						"ref": "bionisleg/ll/Field Altrich/Level 76"
 					},
 					{
 						"name": "Spiral Valley - Landmark",
@@ -298,31 +382,57 @@
 						"ref": "bionisleg/ul/Believers Paradise/Landmark"
 					},
 					{
-						"name": "Canyon Valencia - Unique Monster",
-						"ref": "bionisleg/ul/Canyon Valencia/Unique Monster"
+						"name": "Canyon Valencia - Level 78",
+						"ref": "bionisleg/ul/Canyon Valencia/Level 78"
 					},
 					{
-						"name": "Night Cardamon - Unique Monster",
-						"ref": "bionisleg/ul/Night Cardamon/Unique Monster"
+						"name": "Night Cardamon - Level 18",
+						"ref": "bionisleg/ul/Night Cardamon/Level 18"
 					},
 					{
-						"name": "Trainer Harmelon - Unique Monster",
-						"ref": "bionisleg/ul/Trainer Harmelon/Unique Monster"
+						"name": "Trainer Harmelon - Level 15",
+						"ref": "bionisleg/ul/Trainer Harmelon/Level 15"
 					},
 					{
-						"name": "Immovable Gonzalez - Unique Monster",
-						"ref": "bionisleg/ul/Immovable Gonzalez/Unique Monster"
+						"name": "Immovable Gonzalez - Level 90",
+						"ref": "bionisleg/ul/Immovable Gonzalez/Level 90"
 					}
 				],
 				"map_locations": []
 			},
 			{
-				"name": "Central Factory",
+				"name": "centralfactory",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [" "],
+				"access_rules": [
+					" "
+				],
 				"sections": [
+					{
+						"name": "Collectopaedia - Veg",
+						"ref": "centralfactory/collectopaedia/Veg"
+					},
+					{
+						"name": "Collectopaedia - Animal",
+						"ref": "centralfactory/collectopaedia/Animal"
+					},
+					{
+						"name": "Collectopaedia - Bug",
+						"ref": "centralfactory/collectopaedia/Bug"
+					},
+					{
+						"name": "Collectopaedia - Nature",
+						"ref": "centralfactory/collectopaedia/Nature"
+					},
+					{
+						"name": "Collectopaedia - Parts",
+						"ref": "centralfactory/collectopaedia/Parts"
+					},
+					{
+						"name": "Collectopaedia - Strange",
+						"ref": "centralfactory/collectopaedia/Strange"
+					},
 					{
 						"name": "Port Terminal - Landmark",
 						"ref": "centralfactory/gf/Port Terminal/Landmark"
@@ -332,20 +442,20 @@
 						"ref": "centralfactory/gf/Control Tower (Central Factory)/Landmark"
 					},
 					{
-						"name": "Temporal Gawain - Unique Monster",
-						"ref": "centralfactory/gf/Temporal Gawain/Unique Monster"
+						"name": "Temporal Gawain - Level 65",
+						"ref": "centralfactory/gf/Temporal Gawain/Level 65"
 					},
 					{
-						"name": "Faithful Lancelot - Unique Monster",
-						"ref": "centralfactory/gf/Faithful Lancelot/Unique Monster"
+						"name": "Faithful Lancelot - Level 59",
+						"ref": "centralfactory/gf/Faithful Lancelot/Level 59"
 					},
 					{
-						"name": "Beautiful Vagul - Unique Monster",
-						"ref": "centralfactory/gf/Beautiful Vagul/Unique Monster"
+						"name": "Beautiful Vagul - Level 60",
+						"ref": "centralfactory/gf/Beautiful Vagul/Level 60"
 					},
 					{
-						"name": "Mild Florence - Unique Monster",
-						"ref": "centralfactory/1f/Mild Florence/Unique Monster"
+						"name": "Mild Florence - Level 58",
+						"ref": "centralfactory/1f/Mild Florence/Level 58"
 					},
 					{
 						"name": "Central Warehouse Lift - Landmark",
@@ -356,12 +466,12 @@
 						"ref": "centralfactory/2f/Factory Vent/Landmark"
 					},
 					{
-						"name": "Venerable Focalor - Unique Monster",
-						"ref": "centralfactory/2f/Venerable Focalor/Unique Monster"
+						"name": "Venerable Focalor - Level 64",
+						"ref": "centralfactory/2f/Venerable Focalor/Level 64"
 					},
 					{
-						"name": "Synchronised Gaheris - Unique Monster",
-						"ref": "centralfactory/2f/Synchronised Gaheris/Unique Monster"
+						"name": "Synchronised Gaheris - Level 61",
+						"ref": "centralfactory/2f/Synchronised Gaheris/Level 61"
 					},
 					{
 						"name": "Tower Boarding Gate - Landmark",
@@ -372,16 +482,16 @@
 						"ref": "centralfactory/3f/Regeneration Control/Landmark"
 					},
 					{
-						"name": "Sinful Lamorak - Unique Monster",
-						"ref": "centralfactory/3f/Sinful Lamorak/Unique Monster"
+						"name": "Sinful Lamorak - Level 63",
+						"ref": "centralfactory/3f/Sinful Lamorak/Level 63"
 					},
 					{
-						"name": "Balanced Palamedes - Unique Monster",
-						"ref": "centralfactory/3f/Balanced Palamedes/Unique Monster"
+						"name": "Balanced Palamedes - Level 62",
+						"ref": "centralfactory/3f/Balanced Palamedes/Level 62"
 					},
 					{
-						"name": "Magestic Mordred - Unique Monster",
-						"ref": "centralfactory/3f/Magestic Mordred/Unique Monster"
+						"name": "Magestic Mordred - Level 70",
+						"ref": "centralfactory/3f/Magestic Mordred/Level 70"
 					},
 					{
 						"name": "Agniratha Transporter - Landmark",
@@ -399,12 +509,26 @@
 				"map_locations": []
 			},
 			{
-				"name": "Colony 6",
+				"name": "colony6",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [" "],
+				"access_rules": [
+					" "
+				],
 				"sections": [
+					{
+						"name": "Collectopaedia - Flower",
+						"ref": "colony6/collectopaedia/Flower"
+					},
+					{
+						"name": "Collectopaedia - Animal",
+						"ref": "colony6/collectopaedia/Animal"
+					},
+					{
+						"name": "Collectopaedia - Strange",
+						"ref": "colony6/collectopaedia/Strange"
+					},
 					{
 						"name": "Supply Road - Landmark",
 						"ref": "colony6/Supply Road/Landmark"
@@ -434,23 +558,49 @@
 						"ref": "colony6/Main Entrance (Colony 6)/Landmark"
 					},
 					{
-						"name": "Graceful Holand - Unique Monster",
-						"ref": "colony6/Graceful Holand/Unique Monster"
+						"name": "Graceful Holand - Level 19",
+						"ref": "colony6/Graceful Holand/Level 19"
 					},
 					{
-						"name": "Drifter Jutard - Unique Monster",
-						"ref": "colony6/Drifter Jutard/Unique Monster"
+						"name": "Drifter Jutard - Level 25",
+						"ref": "colony6/Drifter Jutard/Level 25"
 					}
 				],
 				"map_locations": []
 			},
 			{
-				"name": "Colony 9",
+				"name": "colony9",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [" "],
+				"access_rules": [
+					" "
+				],
 				"sections": [
+					{
+						"name": "Collectopaedia - Veg",
+						"ref": "colony9/collectopaedia/Veg"
+					},
+					{
+						"name": "Collectopaedia - Fruit",
+						"ref": "colony9/collectopaedia/Fruit"
+					},
+					{
+						"name": "Collectopaedia - Flower",
+						"ref": "colony9/collectopaedia/Flower"
+					},
+					{
+						"name": "Collectopaedia - Bug",
+						"ref": "colony9/collectopaedia/Bug"
+					},
+					{
+						"name": "Collectopaedia - Parts",
+						"ref": "colony9/collectopaedia/Parts"
+					},
+					{
+						"name": "Collectopaedia - Strange",
+						"ref": "colony9/collectopaedia/Strange"
+					},
 					{
 						"name": "Gem Mans Stall - Landmark",
 						"ref": "colony9/Gem Mans Stall/Landmark"
@@ -492,71 +642,93 @@
 						"ref": "colony9/Cylinder Hangar/Landmark"
 					},
 					{
-						"name": "Evil Rhangrot - Unique Monster",
-						"ref": "colony9/Evil Rhangrot/Unique Monster"
+						"name": "Evil Rhangrot - Level 6",
+						"ref": "colony9/Evil Rhangrot/Level 6"
 					},
 					{
-						"name": "Itinerant Dorothea - Unique Monster",
-						"ref": "colony9/Itinerant Dorothea/Unique Monster"
+						"name": "Itinerant Dorothea - Level 6",
+						"ref": "colony9/Itinerant Dorothea/Level 6"
 					},
 					{
-						"name": "Impenetrable Redrob - Unique Monster",
-						"ref": "colony9/Impenetrable Redrob/Unique Monster"
+						"name": "Impenetrable Redrob - Level 38",
+						"ref": "colony9/Impenetrable Redrob/Level 38"
 					},
 					{
-						"name": "Verdant Bluchal - Unique Monster",
-						"ref": "colony9/Verdant Bluchal/Unique Monster"
+						"name": "Verdant Bluchal - Level 5",
+						"ref": "colony9/Verdant Bluchal/Level 5"
 					},
 					{
-						"name": "Lake Magdalena - Unique Monster",
-						"ref": "colony9/Lake Magdalena/Unique Monster"
+						"name": "Lake Magdalena - Level 6",
+						"ref": "colony9/Lake Magdalena/Level 6"
 					},
 					{
-						"name": "Gentle Mother Armu - Unique Monster",
-						"ref": "colony9/Gentle Mother Armu/Unique Monster"
+						"name": "Gentle Mother Armu - Level 37",
+						"ref": "colony9/Gentle Mother Armu/Level 37"
 					},
 					{
-						"name": "Gentle Rodriguez - Unique Monster",
-						"ref": "colony9/Gentle Rodriguez/Unique Monster"
+						"name": "Gentle Rodriguez - Level 40",
+						"ref": "colony9/Gentle Rodriguez/Level 40"
 					},
 					{
-						"name": "Flailing Bracken - Unique Monster",
-						"ref": "colony9/Flailing Bracken/Unique Monster"
+						"name": "Flailing Bracken - Level 73",
+						"ref": "colony9/Flailing Bracken/Level 73"
 					},
 					{
-						"name": "Roguish Frengel - Unique Monster",
-						"ref": "colony9/Roguish Frengel/Unique Monster"
+						"name": "Roguish Frengel - Level 39",
+						"ref": "colony9/Roguish Frengel/Level 39"
 					},
 					{
-						"name": "Dark Murakmor - Unique Monster",
-						"ref": "colony9/Dark Murakmor/Unique Monster"
+						"name": "Dark Murakmor - Level 18",
+						"ref": "colony9/Dark Murakmor/Level 18"
 					},
 					{
-						"name": "Lakebed Orthlus - Unique Monster",
-						"ref": "colony9/Lakebed Orthlus/Unique Monster"
+						"name": "Lakebed Orthlus - Level 40",
+						"ref": "colony9/Lakebed Orthlus/Level 40"
 					},
 					{
-						"name": "Enchanting Grune - Unique Monster",
-						"ref": "colony9/Enchanting Grune/Unique Monster"
+						"name": "Enchanting Grune - Level 13",
+						"ref": "colony9/Enchanting Grune/Level 13"
 					},
 					{
-						"name": "Speedy Ramshyde - Unique Monster",
-						"ref": "colony9/Speedy Ramshyde/Unique Monster"
+						"name": "Speedy Ramshyde - Level 10",
+						"ref": "colony9/Speedy Ramshyde/Level 10"
 					},
 					{
-						"name": "Shadeless Matrix - Unique Monster",
-						"ref": "colony9/Shadeless Matrix/Unique Monster"
+						"name": "Shadeless Matrix - Level 44",
+						"ref": "colony9/Shadeless Matrix/Level 44"
 					}
 				],
 				"map_locations": []
 			},
 			{
-				"name": "Eryth Sea",
+				"name": "erythsea",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [" "],
+				"access_rules": [
+					" "
+				],
 				"sections": [
+					{
+						"name": "Collectopaedia - Veg",
+						"ref": "erythsea/collectopaedia/Veg"
+					},
+					{
+						"name": "Collectopaedia - Flower",
+						"ref": "erythsea/collectopaedia/Flower"
+					},
+					{
+						"name": "Collectopaedia - Animal",
+						"ref": "erythsea/collectopaedia/Animal"
+					},
+					{
+						"name": "Collectopaedia - Nature",
+						"ref": "erythsea/collectopaedia/Nature"
+					},
+					{
+						"name": "Collectopaedia - Strange",
+						"ref": "erythsea/collectopaedia/Strange"
+					},
 					{
 						"name": "Latael Shore - Landmark",
 						"ref": "erythsea/Latael Shore/Landmark"
@@ -594,71 +766,93 @@
 						"ref": "erythsea/Ether Plant/Landmark"
 					},
 					{
-						"name": "Turbulent Belmo - Unique Monster",
-						"ref": "erythsea/Turbulent Belmo/Unique Monster"
+						"name": "Turbulent Belmo - Level 36",
+						"ref": "erythsea/Turbulent Belmo/Level 36"
 					},
 					{
-						"name": "Clamorous Dablon - Unique Monster",
-						"ref": "erythsea/Clamorous Dablon/Unique Monster"
+						"name": "Clamorous Dablon - Level 92",
+						"ref": "erythsea/Clamorous Dablon/Level 92"
 					},
 					{
-						"name": "Proper Bandaz - Unique Monster",
-						"ref": "erythsea/Proper Bandaz/Unique Monster"
+						"name": "Proper Bandaz - Level 39",
+						"ref": "erythsea/Proper Bandaz/Level 39"
 					},
 					{
-						"name": "Stormy Belagon - Unique Monster",
-						"ref": "erythsea/Stormy Belagon/Unique Monster"
+						"name": "Stormy Belagon - Level 87",
+						"ref": "erythsea/Stormy Belagon/Level 87"
 					},
 					{
-						"name": "Bizarre Ragoel - Unique Monster",
-						"ref": "erythsea/Bizarre Ragoel/Unique Monster"
+						"name": "Bizarre Ragoel - Level 88",
+						"ref": "erythsea/Bizarre Ragoel/Level 88"
 					},
 					{
-						"name": "Funeral Gozra - Unique Monster",
-						"ref": "erythsea/Funeral Gozra/Unique Monster"
+						"name": "Funeral Gozra - Level 42",
+						"ref": "erythsea/Funeral Gozra/Level 42"
 					},
 					{
-						"name": "Flabbergasted Jerome - Unique Monster",
-						"ref": "erythsea/Flabbergasted Jerome/Unique Monster"
+						"name": "Flabbergasted Jerome - Level 38",
+						"ref": "erythsea/Flabbergasted Jerome/Level 38"
 					},
 					{
-						"name": "Lightspeed Sonid - Unique Monster",
-						"ref": "erythsea/Lightspeed Sonid/Unique Monster"
+						"name": "Lightspeed Sonid - Level 44",
+						"ref": "erythsea/Lightspeed Sonid/Level 44"
 					},
 					{
-						"name": "Cumulus Danaemos - Unique Monster",
-						"ref": "erythsea/Cumulus Danaemos/Unique Monster"
+						"name": "Cumulus Danaemos - Level 41",
+						"ref": "erythsea/Cumulus Danaemos/Level 41"
 					},
 					{
-						"name": "Sacred Zagamei - Unique Monster",
-						"ref": "erythsea/Sacred Zagamei/Unique Monster"
+						"name": "Sacred Zagamei - Level 89",
+						"ref": "erythsea/Sacred Zagamei/Level 89"
 					},
 					{
-						"name": "Subterranean Zomar - Unique Monster",
-						"ref": "erythsea/Subterranean Zomar/Unique Monster"
+						"name": "Subterranean Zomar - Level 40",
+						"ref": "erythsea/Subterranean Zomar/Level 40"
 					},
 					{
-						"name": "Peeling Kircheis - Unique Monster",
-						"ref": "erythsea/Peeling Kircheis/Unique Monster"
+						"name": "Peeling Kircheis - Level 38",
+						"ref": "erythsea/Peeling Kircheis/Level 38"
 					},
 					{
-						"name": "Tempestuous Edegia - Unique Monster",
-						"ref": "erythsea/Tempestuous Edegia/Unique Monster"
+						"name": "Tempestuous Edegia - Level 39",
+						"ref": "erythsea/Tempestuous Edegia/Level 39"
 					},
 					{
-						"name": "Deadly Medorlo - Unique Monster",
-						"ref": "erythsea/Deadly Medorlo/Unique Monster"
+						"name": "Deadly Medorlo - Level 93",
+						"ref": "erythsea/Deadly Medorlo/Level 93"
 					}
 				],
 				"map_locations": []
 			},
 			{
-				"name": "Ether Mine",
+				"name": "ethermine",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [" "],
+				"access_rules": [
+					" "
+				],
 				"sections": [
+					{
+						"name": "Collectopaedia - Animal",
+						"ref": "ethermine/collectopaedia/Animal"
+					},
+					{
+						"name": "Collectopaedia - Bug",
+						"ref": "ethermine/collectopaedia/Bug"
+					},
+					{
+						"name": "Collectopaedia - Nature",
+						"ref": "ethermine/collectopaedia/Nature"
+					},
+					{
+						"name": "Collectopaedia - Parts",
+						"ref": "ethermine/collectopaedia/Parts"
+					},
+					{
+						"name": "Collectopaedia - Strange",
+						"ref": "ethermine/collectopaedia/Strange"
+					},
 					{
 						"name": "Central Pit - Base Level - Landmark",
 						"ref": "ethermine/b4f/Central Pit - Base Level/Landmark"
@@ -700,27 +894,53 @@
 						"ref": "ethermine/gf/Glowmoss Lake/Landmark"
 					},
 					{
-						"name": "Elegant Marin - Unique Monster",
-						"ref": "ethermine/gf/Elegant Marin/Unique Monster"
+						"name": "Elegant Marin - Level 29",
+						"ref": "ethermine/gf/Elegant Marin/Level 29"
 					},
 					{
-						"name": "Vengeful Daulton - Unique Monster",
-						"ref": "ethermine/gf/Vengeful Daulton/Unique Monster"
+						"name": "Vengeful Daulton - Level 22",
+						"ref": "ethermine/gf/Vengeful Daulton/Level 22"
 					},
 					{
-						"name": "Dark Kisling - Unique Monster",
-						"ref": "ethermine/gf/Dark Kisling/Unique Monster"
+						"name": "Dark Kisling - Level 20",
+						"ref": "ethermine/gf/Dark Kisling/Level 20"
 					}
 				],
 				"map_locations": []
 			},
 			{
-				"name": "Fallen Arm",
+				"name": "fallenarm",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [" "],
+				"access_rules": [
+					" "
+				],
 				"sections": [
+					{
+						"name": "Collectopaedia - Veg",
+						"ref": "fallenarm/collectopaedia/Veg"
+					},
+					{
+						"name": "Collectopaedia - Fruit",
+						"ref": "fallenarm/collectopaedia/Fruit"
+					},
+					{
+						"name": "Collectopaedia - Animal",
+						"ref": "fallenarm/collectopaedia/Animal"
+					},
+					{
+						"name": "Collectopaedia - Nature",
+						"ref": "fallenarm/collectopaedia/Nature"
+					},
+					{
+						"name": "Collectopaedia - Parts",
+						"ref": "fallenarm/collectopaedia/Parts"
+					},
+					{
+						"name": "Collectopaedia - Strange",
+						"ref": "fallenarm/collectopaedia/Strange"
+					},
 					{
 						"name": "Wreckage Beach - Landmark",
 						"ref": "fallenarm/ll/Wreckage Beach/Landmark"
@@ -754,32 +974,32 @@
 						"ref": "fallenarm/ll/Digit 2 Plain/Landmark"
 					},
 					{
-						"name": "Prosperous Zepar - Unique Monster",
-						"ref": "fallenarm/ll/Prosperous Zepar/Unique Monster"
+						"name": "Prosperous Zepar - Level 56",
+						"ref": "fallenarm/ll/Prosperous Zepar/Level 56"
 					},
 					{
-						"name": "Affluent Beleth - Unique Monster",
-						"ref": "fallenarm/ll/Affluent Beleth/Unique Monster"
+						"name": "Affluent Beleth - Level 57",
+						"ref": "fallenarm/ll/Affluent Beleth/Level 57"
 					},
 					{
-						"name": "Aged Leraje - Unique Monster",
-						"ref": "fallenarm/ll/Aged Leraje/Unique Monster"
+						"name": "Aged Leraje - Level 56",
+						"ref": "fallenarm/ll/Aged Leraje/Level 56"
 					},
 					{
-						"name": "Powerful Eligos - Unique Monster",
-						"ref": "fallenarm/ll/Powerful Eligos/Unique Monster"
+						"name": "Powerful Eligos - Level 80",
+						"ref": "fallenarm/ll/Powerful Eligos/Level 80"
 					},
 					{
-						"name": "Splendid Botis - Unique Monster",
-						"ref": "fallenarm/ll/Splendid Botis/Unique Monster"
+						"name": "Splendid Botis - Level 58",
+						"ref": "fallenarm/ll/Splendid Botis/Level 58"
 					},
 					{
-						"name": "Evil Bathin - Unique Monster",
-						"ref": "fallenarm/ll/Evil Bathin/Unique Monster"
+						"name": "Evil Bathin - Level 54",
+						"ref": "fallenarm/ll/Evil Bathin/Level 54"
 					},
 					{
-						"name": "Ancient Daedala - Unique Monster",
-						"ref": "fallenarm/ll/Ancient Daedala/Unique Monster"
+						"name": "Ancient Daedala - Level 105",
+						"ref": "fallenarm/ll/Ancient Daedala/Level 105"
 					},
 					{
 						"name": "Radiocarpea - Landmark",
@@ -794,19 +1014,33 @@
 						"ref": "fallenarm/ul/Distant Fingertip/Landmark"
 					},
 					{
-						"name": "Wicked Sallos - Unique Monster",
-						"ref": "fallenarm/ul/Wicked Sallos/Unique Monster"
+						"name": "Wicked Sallos - Level 95",
+						"ref": "fallenarm/ul/Wicked Sallos/Level 95"
 					}
 				],
 				"map_locations": []
 			},
 			{
-				"name": "Frontier Village",
+				"name": "frontiervillage",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [" "],
+				"access_rules": [
+					" "
+				],
 				"sections": [
+					{
+						"name": "Collectopaedia - Fruit",
+						"ref": "frontiervillage/collectopaedia/Fruit"
+					},
+					{
+						"name": "Collectopaedia - Bug",
+						"ref": "frontiervillage/collectopaedia/Bug"
+					},
+					{
+						"name": "Collectopaedia - Strange",
+						"ref": "frontiervillage/collectopaedia/Strange"
+					},
 					{
 						"name": "Entry Bridge - Landmark",
 						"ref": "frontiervillage/bf1/Entry Bridge/Landmark"
@@ -838,17 +1072,35 @@
 					{
 						"name": "Contemplation Terrace - Landmark",
 						"ref": "frontiervillage/8f/Contemplation Terrace/Landmark"
+					},
+					{
+						"name": "Frenzied Bana - Level 78",
+						"ref": "frontiervillage/8f/Frenzied Bana/Level 78"
 					}
 				],
 				"map_locations": []
 			},
 			{
-				"name": "Galahad Fortress",
+				"name": "galahadfortress",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [" "],
+				"access_rules": [
+					" "
+				],
 				"sections": [
+					{
+						"name": "Collectopaedia - Bug",
+						"ref": "galahadfortress/collectopaedia/Bug"
+					},
+					{
+						"name": "Collectopaedia - Parts",
+						"ref": "galahadfortress/collectopaedia/Parts"
+					},
+					{
+						"name": "Collectopaedia - Strange",
+						"ref": "galahadfortress/collectopaedia/Strange"
+					},
 					{
 						"name": "Fortress Depths - Landmark",
 						"ref": "galahadfortress/bf4/Fortress Depths/Landmark"
@@ -862,35 +1114,49 @@
 						"ref": "galahadfortress/bf2/Preparation Bay/Landmark"
 					},
 					{
-						"name": "Glorious Jurom - Unique Monster",
-						"ref": "galahadfortress/bf2/Glorious Jurom/Unique Monster"
+						"name": "Glorious Jurom - Level 55",
+						"ref": "galahadfortress/bf2/Glorious Jurom/Level 55"
 					},
 					{
 						"name": "Main Control Room - Landmark",
 						"ref": "galahadfortress/bf1/Main Control Room/Landmark"
 					},
 					{
-						"name": "Glacier Acon - Unique Monster",
-						"ref": "galahadfortress/bf1/Glacier Acon/Unique Monster"
+						"name": "Glacier Acon - Level 52",
+						"ref": "galahadfortress/bf1/Glacier Acon/Level 52"
 					},
 					{
 						"name": "Ether Influx Conduit - Landmark",
 						"ref": "galahadfortress/gf/Ether Influx Conduit/Landmark"
 					},
 					{
-						"name": "Precious Retrato - Unique Monster",
-						"ref": "galahadfortress/gf/Precious Retrato/Unique Monster"
+						"name": "Precious Retrato - Level 53",
+						"ref": "galahadfortress/gf/Precious Retrato/Level 53"
 					}
 				],
 				"map_locations": []
 			},
 			{
-				"name": "High Entia Tomb",
+				"name": "highentiatomb",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [" "],
+				"access_rules": [
+					" "
+				],
 				"sections": [
+					{
+						"name": "Collectopaedia - Bug",
+						"ref": "highentiatomb/collectopaedia/Bug"
+					},
+					{
+						"name": "Collectopaedia - Parts",
+						"ref": "highentiatomb/collectopaedia/Parts"
+					},
+					{
+						"name": "Collectopaedia - Strange",
+						"ref": "highentiatomb/collectopaedia/Strange"
+					},
 					{
 						"name": "Tomb Approach - Landmark",
 						"ref": "highentiatomb/gf/Tomb Approach/Landmark"
@@ -900,8 +1166,8 @@
 						"ref": "highentiatomb/gf/Sealed Chamber/Landmark"
 					},
 					{
-						"name": "Furious Jozan - Unique Monster",
-						"ref": "highentiatomb/gf/Furious Jozan/Unique Monster"
+						"name": "Furious Jozan - Level 96",
+						"ref": "highentiatomb/gf/Furious Jozan/Level 96"
 					},
 					{
 						"name": "Ceremony Hall - Landmark",
@@ -920,19 +1186,45 @@
 						"ref": "highentiatomb/2f/Tower of Trials - Bridge/Landmark"
 					},
 					{
-						"name": "Calm Anzabi - Unique Monster",
-						"ref": "highentiatomb/2f/Calm Anzabi/Unique Monster"
+						"name": "Calm Anzabi - Level 38",
+						"ref": "highentiatomb/2f/Calm Anzabi/Level 38"
 					}
 				],
 				"map_locations": []
 			},
 			{
-				"name": "Makna Forest",
+				"name": "maknaforest",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [" "],
+				"access_rules": [
+					" "
+				],
 				"sections": [
+					{
+						"name": "Collectopaedia - Veg",
+						"ref": "maknaforest/collectopaedia/Veg"
+					},
+					{
+						"name": "Collectopaedia - Fruit",
+						"ref": "maknaforest/collectopaedia/Fruit"
+					},
+					{
+						"name": "Collectopaedia - Flower",
+						"ref": "maknaforest/collectopaedia/Flower"
+					},
+					{
+						"name": "Collectopaedia - Animal",
+						"ref": "maknaforest/collectopaedia/Animal"
+					},
+					{
+						"name": "Collectopaedia - Bug",
+						"ref": "maknaforest/collectopaedia/Bug"
+					},
+					{
+						"name": "Collectopaedia - Strange",
+						"ref": "maknaforest/collectopaedia/Strange"
+					},
 					{
 						"name": "Makna Path - Landmark",
 						"ref": "maknaforest/Makna Path/Landmark"
@@ -994,58 +1286,84 @@
 						"ref": "maknaforest/King Agnis Tomb/Landmark"
 					},
 					{
-						"name": "Agile Albatro - Unique Monster",
-						"ref": "maknaforest/Agile Albatro/Unique Monster"
+						"name": "Agile Albatro - Level 33",
+						"ref": "maknaforest/Agile Albatro/Level 33"
 					},
 					{
-						"name": "Lazy Bluco - Unique Monster",
-						"ref": "maknaforest/Lazy Bluco/Unique Monster"
+						"name": "Lazy Bluco - Level 34",
+						"ref": "maknaforest/Lazy Bluco/Level 34"
 					},
 					{
-						"name": "Shimmering Forte - Unique Monster",
-						"ref": "maknaforest/Shimmering Forte/Unique Monster"
+						"name": "Shimmering Forte - Level 33",
+						"ref": "maknaforest/Shimmering Forte/Level 33"
 					},
 					{
-						"name": "Obsessive Galgaron - Unique Monster",
-						"ref": "maknaforest/Obsessive Galgaron/Unique Monster"
+						"name": "Obsessive Galgaron - Level 35",
+						"ref": "maknaforest/Obsessive Galgaron/Level 35"
 					},
 					{
-						"name": "Breezy Zolos - Unique Monster",
-						"ref": "maknaforest/Breezy Zolos/Unique Monster"
+						"name": "Breezy Zolos - Level 37",
+						"ref": "maknaforest/Breezy Zolos/Level 37"
 					},
 					{
-						"name": "Magnificent Digalus - Unique Monster",
-						"ref": "maknaforest/Magnificent Digalus/Unique Monster"
+						"name": "Magnificent Digalus - Level 99",
+						"ref": "maknaforest/Magnificent Digalus/Level 99"
 					},
 					{
-						"name": "Illustrious Golteus - Unique Monster",
-						"ref": "maknaforest/Illustrious Golteus/Unique Monster"
+						"name": "Illustrious Golteus - Level 98",
+						"ref": "maknaforest/Illustrious Golteus/Level 98"
 					},
 					{
-						"name": "Unreliable Rezno - Unique Monster",
-						"ref": "maknaforest/Unreliable Rezno/Unique Monster"
+						"name": "Unreliable Rezno - Level 96",
+						"ref": "maknaforest/Unreliable Rezno/Level 96"
 					},
 					{
-						"name": "Elder Gragus - Unique Monster",
-						"ref": "maknaforest/Elder Gragus/Unique Monster"
+						"name": "Elder Gragus - Level 34",
+						"ref": "maknaforest/Elder Gragus/Level 34"
 					},
 					{
-						"name": "Brutal Gravar - Unique Monster",
-						"ref": "maknaforest/Brutal Gravar/Unique Monster"
+						"name": "Brutal Gravar - Level 46",
+						"ref": "maknaforest/Brutal Gravar/Level 46"
 					}
 				],
 				"map_locations": []
 			},
 			{
-				"name": "Mechonis Field",
+				"name": "mechonisfield",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [" "],
+				"access_rules": [
+					" "
+				],
 				"sections": [
 					{
-						"name": "Commander Oracion - Unique Monster",
-						"ref": "mechonisfield/bf1/Commander Oracion/Unique Monster"
+						"name": "Collectopaedia - Veg",
+						"ref": "mechonisfield/collectopaedia/Veg"
+					},
+					{
+						"name": "Collectopaedia - Flower",
+						"ref": "mechonisfield/collectopaedia/Flower"
+					},
+					{
+						"name": "Collectopaedia - Bug",
+						"ref": "mechonisfield/collectopaedia/Bug"
+					},
+					{
+						"name": "Collectopaedia - Nature",
+						"ref": "mechonisfield/collectopaedia/Nature"
+					},
+					{
+						"name": "Collectopaedia - Parts",
+						"ref": "mechonisfield/collectopaedia/Parts"
+					},
+					{
+						"name": "Collectopaedia - Strange",
+						"ref": "mechonisfield/collectopaedia/Strange"
+					},
+					{
+						"name": "Commander Oracion - Level 61",
+						"ref": "mechonisfield/bf1/Commander Oracion/Level 61"
 					},
 					{
 						"name": "Left Leg Cooling Outlet - Landmark",
@@ -1060,8 +1378,8 @@
 						"ref": "mechonisfield/1f/1F Main Power Switch/Landmark"
 					},
 					{
-						"name": "Destroyer Salvacion - Unique Monster",
-						"ref": "mechonisfield/2f/Destroyer Salvacion/Unique Monster"
+						"name": "Destroyer Salvacion - Level 59",
+						"ref": "mechonisfield/2f/Destroyer Salvacion/Level 59"
 					},
 					{
 						"name": "3F Main Power Switch - Landmark",
@@ -1072,8 +1390,8 @@
 						"ref": "mechonisfield/3f/Lower Bulkhead Bridge/Landmark"
 					},
 					{
-						"name": "Amorous Arca - Unique Monster",
-						"ref": "mechonisfield/3f/Amorous Arca/Unique Monster"
+						"name": "Amorous Arca - Level 57",
+						"ref": "mechonisfield/3f/Amorous Arca/Level 57"
 					},
 					{
 						"name": "Upper Bulkhead Bridge - Landmark",
@@ -1092,12 +1410,12 @@
 						"ref": "mechonisfield/4f/Machina Refuge/Landmark"
 					},
 					{
-						"name": "Revolutionary Bifrons - Unique Monster",
-						"ref": "mechonisfield/4f/Revolutionary Bifrons/Unique Monster"
+						"name": "Revolutionary Bifrons - Level 60",
+						"ref": "mechonisfield/4f/Revolutionary Bifrons/Level 60"
 					},
 					{
-						"name": "Infernal Crocell - Unique Monster",
-						"ref": "mechonisfield/4f/Infernal Crocell/Unique Monster"
+						"name": "Infernal Crocell - Level 58",
+						"ref": "mechonisfield/4f/Infernal Crocell/Level 58"
 					},
 					{
 						"name": "1st Zebrai Bulkhead - Landmark",
@@ -1111,11 +1429,13 @@
 				"map_locations": []
 			},
 			{
-				"name": "Memory Space",
+				"name": "memoryspace",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [" "],
+				"access_rules": [
+					" "
+				],
 				"sections": [
 					{
 						"name": "Saturn - Landmark",
@@ -1140,15 +1460,65 @@
 				],
 				"map_locations": []
 			},
-			{
+            {
 				"name": "Story Bosses",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
 				"access_rules": [" "],
 				"sections": [
+                    {
+                        "name": "Mechon M82",
+                        "access_rules": [
+                            ""
+                        ],
+                        "visibility_rules": [],
+                        "chest_unopened_img": "/images/items/Boss.png",
+                        "chest_opened_img": "/images/mapicons/DeadBoss.png",
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Common Caterpile",
+                        "access_rules": [
+                            "$Colony9Access"
+                        ],
+                        "visibility_rules": [],
+                        "chest_unopened_img": "/images/items/Boss.png",
+                        "chest_opened_img": "/images/mapicons/DeadBoss.png",
+                        "item_count": 1
+                    },
 					{
 						"name": "Ancient Machines",
+						"access_rules": [
+							"$TephraCaveAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+                    {
+						"name": "Mechon M63",
+						"access_rules": [
+							"$TephraCaveAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Mechon M51",
+						"access_rules": [
+							"$TephraCaveAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Mechon M72",
 						"access_rules": [
 							"$TephraCaveAccess"
 						],
@@ -1160,7 +1530,7 @@
 					{
 						"name": "Mechon M82",
 						"access_rules": [
-							""
+							"$TephraCaveAccess"
 						],
 						"visibility_rules": [],
 						"chest_unopened_img": "/images/items/Boss.png",
@@ -1177,10 +1547,30 @@
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
+                    {
+						"name": "Director Arachnos",
+						"access_rules": [
+							"$TephraCaveAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+                    },
 					{
 						"name": "Arachno Queen",
 						"access_rules": [
 							"$TephraCaveAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "BerserkArduns",
+						"access_rules": [
+							"$BionisLegAccess"
 						],
 						"visibility_rules": [],
 						"chest_unopened_img": "/images/items/Boss.png",
@@ -1207,8 +1597,38 @@
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
+                    {
+						"name": "Mechon M53X",
+						"access_rules": [
+							"$EtherMineAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
 					{
 						"name": "Xord",
+						"access_rules": [
+							"$EtherMineAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+                    {
+						"name": "Xord (Freight Elevator)",
+						"access_rules": [
+							"$EtherMineAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+                    {
+						"name": "Mechon M64X",
 						"access_rules": [
 							"$EtherMineAccess"
 						],
@@ -1247,6 +1667,36 @@
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
+                    {
+                        "name": "Bionite Order Entia",
+						"access_rules": [
+							"$HighEntiaTombAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+                    },
+                    {
+                        "name": "Nero Andos",
+						"access_rules": [
+							"$HighEntiaTombAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+                    },
+                    {
+                        "name": "Hover Astas",
+						"access_rules": [
+							"$HighEntiaTombAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+                    },
 					{
 						"name": "Orluga Rufus",
 						"access_rules": [
@@ -1338,9 +1788,39 @@
 						"item_count": 1
 					},
 					{
+						"name": "M83 Predator Unit",
+						"access_rules": [
+							"$FallenArmAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+                    {
+						"name": "Offensive Seeker Unit",
+						"access_rules": [
+							"$FallenArmAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+                    {
 						"name": "Jade Face",
 						"access_rules": [
 							"$MechonisFieldAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "M88 - RAPIDs",
+						"access_rules": [
+							"$AgnirathaAccess"
 						],
 						"visibility_rules": [],
 						"chest_unopened_img": "/images/items/Boss.png",
@@ -1409,6 +1889,26 @@
 					},
 					{
 						"name": "Sureny Telethia (Mechonis Core)",
+						"access_rules": [
+							"$MechonisCoreAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Sureny Telethia (Junks)",
+						"access_rules": [
+							"$MechonisCoreAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Sero Telethia",
 						"access_rules": [
 							"$MechonisCoreAccess"
 						],
@@ -1511,12 +2011,38 @@
 				"map_locations": []
 			},
 			{
-				"name": "Prison Island (First Visit)",
+				"name": "prisonisland1",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [" "],
+				"access_rules": [
+					" "
+				],
 				"sections": [
+					{
+						"name": "Collectopaedia - Fruit",
+						"ref": "prisonisland2/collectopaedia/Fruit"
+					},
+					{
+						"name": "Collectopaedia - Animal",
+						"ref": "prisonisland2/collectopaedia/Animal"
+					},
+					{
+						"name": "Collectopaedia - Bug",
+						"ref": "prisonisland2/collectopaedia/Bug"
+					},
+					{
+						"name": "Collectopaedia - Nature",
+						"ref": "prisonisland2/collectopaedia/Nature"
+					},
+					{
+						"name": "Collectopaedia - Parts",
+						"ref": "prisonisland2/collectopaedia/Parts"
+					},
+					{
+						"name": "Collectopaedia - Strange",
+						"ref": "prisonisland2/collectopaedia/Strange"
+					},
 					{
 						"name": "High Entia Transporter - Landmark",
 						"ref": "prisonisland1/gf/High Entia Transporter/Landmark"
@@ -1533,11 +2059,13 @@
 				"map_locations": []
 			},
 			{
-				"name": "Prison Island (Second Visit)",
+				"name": "prisonisland2",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [" "],
+				"access_rules": [
+					" "
+				],
 				"sections": [
 					{
 						"name": "Bridge of Grief - Landmark",
@@ -1548,44 +2076,44 @@
 						"ref": "prisonisland2/gf/Prison Gate (Sunken)/Landmark"
 					},
 					{
-						"name": "Abnormal Clone Barg - Unique Monster",
-						"ref": "prisonisland2/gf/Abnormal Clone Barg/Unique Monster"
+						"name": "Abnormal Clone Barg - Level 77",
+						"ref": "prisonisland2/gf/Abnormal Clone Barg/Level 77"
 					},
 					{
-						"name": "Majestic Clone Barg - Unique Monster",
-						"ref": "prisonisland2/gf/Majestic Clone Barg/Unique Monster"
+						"name": "Majestic Clone Barg - Level 77",
+						"ref": "prisonisland2/gf/Majestic Clone Barg/Level 77"
 					},
 					{
-						"name": "Ageless Moabit - Unique Monster",
-						"ref": "prisonisland2/gf/Ageless Moabit/Unique Monster"
+						"name": "Ageless Moabit - Level 75",
+						"ref": "prisonisland2/gf/Ageless Moabit/Level 75"
 					},
 					{
-						"name": "Serene Imlaly - Unique Monster",
-						"ref": "prisonisland2/1f/Serene Imlaly/Unique Monster"
+						"name": "Serene Imlaly - Level 76",
+						"ref": "prisonisland2/1f/Serene Imlaly/Level 76"
 					},
 					{
-						"name": "Cold Ageshu - Unique Monster",
-						"ref": "prisonisland2/1f/Cold Ageshu/Unique Monster"
+						"name": "Cold Ageshu - Level 77",
+						"ref": "prisonisland2/1f/Cold Ageshu/Level 77"
 					},
 					{
-						"name": "Inferno Heinrich - Unique Monster",
-						"ref": "prisonisland2/1f/Inferno Heinrich/Unique Monster"
+						"name": "Inferno Heinrich - Level 76",
+						"ref": "prisonisland2/1f/Inferno Heinrich/Level 76"
 					},
 					{
 						"name": "Empty Throne - Landmark",
 						"ref": "prisonisland2/3f/Empty Throne/Landmark"
 					},
 					{
-						"name": "Fiendish Auburn - Unique Monster",
-						"ref": "prisonisland2/4f/Fiendish Auburn/Unique Monster"
+						"name": "Fiendish Auburn - Level 78",
+						"ref": "prisonisland2/4f/Fiendish Auburn/Level 78"
 					},
 					{
 						"name": "Gondorl Cathedral - Landmark",
 						"ref": "prisonisland2/5f/Gondorl Cathedral/Landmark"
 					},
 					{
-						"name": "Masterful Gigapur - Unique Monster",
-						"ref": "prisonisland2/5f/Masterful Gigapur/Unique Monster"
+						"name": "Masterful Gigapur - Level 77",
+						"ref": "prisonisland2/5f/Masterful Gigapur/Level 77"
 					},
 					{
 						"name": "Prison Terrace (Sunken) - Landmark",
@@ -1595,12 +2123,38 @@
 				"map_locations": []
 			},
 			{
-				"name": "Satorl Marsh",
+				"name": "satorlmarsh",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [" "],
+				"access_rules": [
+					" "
+				],
 				"sections": [
+					{
+						"name": "Collectopaedia - Veg",
+						"ref": "satorlmarsh/collectopaedia/Veg"
+					},
+					{
+						"name": "Collectopaedia - Flower",
+						"ref": "satorlmarsh/collectopaedia/Flower"
+					},
+					{
+						"name": "Collectopaedia - Animal",
+						"ref": "satorlmarsh/collectopaedia/Animal"
+					},
+					{
+						"name": "Collectopaedia - Nature",
+						"ref": "satorlmarsh/collectopaedia/Nature"
+					},
+					{
+						"name": "Collectopaedia - Parts",
+						"ref": "satorlmarsh/collectopaedia/Parts"
+					},
+					{
+						"name": "Collectopaedia - Strange",
+						"ref": "satorlmarsh/collectopaedia/Strange"
+					},
 					{
 						"name": "Kelsher Wetland - Landmark",
 						"ref": "satorlmarsh/Kelsher Wetland/Landmark"
@@ -1634,63 +2188,85 @@
 						"ref": "satorlmarsh/Shining Pond/Landmark"
 					},
 					{
-						"name": "Eternal Palsadia - Unique Monster",
-						"ref": "satorlmarsh/Eternal Palsadia/Unique Monster"
+						"name": "Eternal Palsadia - Level 91",
+						"ref": "satorlmarsh/Eternal Palsadia/Level 91"
 					},
 					{
-						"name": "Cautious Balteid - Unique Monster",
-						"ref": "satorlmarsh/Cautious Balteid/Unique Monster"
+						"name": "Cautious Balteid - Level 26",
+						"ref": "satorlmarsh/Cautious Balteid/Level 26"
 					},
 					{
-						"name": "Amber Fischer - Unique Monster",
-						"ref": "satorlmarsh/Amber Fischer/Unique Monster"
+						"name": "Amber Fischer - Level 27",
+						"ref": "satorlmarsh/Amber Fischer/Level 27"
 					},
 					{
-						"name": "Swift Zektol - Unique Monster",
-						"ref": "satorlmarsh/Swift Zektol/Unique Monster"
+						"name": "Swift Zektol - Level 28",
+						"ref": "satorlmarsh/Swift Zektol/Level 28"
 					},
 					{
-						"name": "Indomitable Daulton - Unique Monster",
-						"ref": "satorlmarsh/Indomitable Daulton/Unique Monster"
+						"name": "Indomitable Daulton - Level 85",
+						"ref": "satorlmarsh/Indomitable Daulton/Level 85"
 					},
 					{
-						"name": "Stormy Widardun - Unique Monster",
-						"ref": "satorlmarsh/Stormy Widardun/Unique Monster"
+						"name": "Stormy Widardun - Level 25",
+						"ref": "satorlmarsh/Stormy Widardun/Level 25"
 					},
 					{
-						"name": "Reckless Godwin - Unique Monster",
-						"ref": "satorlmarsh/Reckless Godwin/Unique Monster"
+						"name": "Reckless Godwin - Level 31",
+						"ref": "satorlmarsh/Reckless Godwin/Level 31"
 					},
 					{
-						"name": "Tumultuous Felix - Unique Monster",
-						"ref": "satorlmarsh/Tumultuous Felix/Unique Monster"
+						"name": "Tumultuous Felix - Level 27",
+						"ref": "satorlmarsh/Tumultuous Felix/Level 27"
 					},
 					{
-						"name": "Aggressive Cornelius - Unique Monster",
-						"ref": "satorlmarsh/Aggressive Cornelius/Unique Monster"
+						"name": "Aggressive Cornelius - Level 28",
+						"ref": "satorlmarsh/Aggressive Cornelius/Level 28"
 					},
 					{
-						"name": "Veteran Yozel - Unique Monster",
-						"ref": "satorlmarsh/Veteran Yozel/Unique Monster"
+						"name": "Veteran Yozel - Level 83",
+						"ref": "satorlmarsh/Veteran Yozel/Level 83"
 					},
 					{
-						"name": "Sunlight Schvaik - Unique Monster",
-						"ref": "satorlmarsh/Sunlight Schvaik/Unique Monster"
+						"name": "Sunlight Schvaik - Level 30",
+						"ref": "satorlmarsh/Sunlight Schvaik/Level 30"
 					},
 					{
-						"name": "Despotic Arsene - Unique Monster",
-						"ref": "satorlmarsh/Despotic Arsene/Unique Monster"
+						"name": "Despotic Arsene - Level 108",
+						"ref": "satorlmarsh/Despotic Arsene/Level 108"
 					}
 				],
 				"map_locations": []
 			},
 			{
-				"name": "Sword Valley",
+				"name": "swordvalley",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [" "],
+				"access_rules": [
+					" "
+				],
 				"sections": [
+					{
+						"name": "Collectopaedia - Veg",
+						"ref": "swordvalley/collectopaedia/Veg"
+					},
+					{
+						"name": "Collectopaedia - Fruit",
+						"ref": "swordvalley/collectopaedia/Fruit"
+					},
+					{
+						"name": "Collectopaedia - Flower",
+						"ref": "swordvalley/collectopaedia/Flower"
+					},
+					{
+						"name": "Collectopaedia - Parts",
+						"ref": "swordvalley/collectopaedia/Parts"
+					},
+					{
+						"name": "Collectopaedia - Strange",
+						"ref": "swordvalley/collectopaedia/Strange"
+					},
 					{
 						"name": "Bionis Thumb - Landmark",
 						"ref": "swordvalley/Bionis Thumb/Landmark"
@@ -1732,47 +2308,73 @@
 						"ref": "swordvalley/Monado Wound/Landmark"
 					},
 					{
-						"name": "Prudent Purson - Unique Monster",
-						"ref": "swordvalley/Prudent Purson/Unique Monster"
+						"name": "Prudent Purson - Level 49",
+						"ref": "swordvalley/Prudent Purson/Level 49"
 					},
 					{
-						"name": "Tranquil Morax - Unique Monster",
-						"ref": "swordvalley/Tranquil Morax/Unique Monster"
+						"name": "Tranquil Morax - Level 50",
+						"ref": "swordvalley/Tranquil Morax/Level 50"
 					},
 					{
-						"name": "Defective Ipos - Unique Monster",
-						"ref": "swordvalley/Defective Ipos/Unique Monster"
+						"name": "Defective Ipos - Level 50",
+						"ref": "swordvalley/Defective Ipos/Level 50"
 					},
 					{
-						"name": "Benevolent Aim - Unique Monster",
-						"ref": "swordvalley/Benevolent Aim/Unique Monster"
+						"name": "Benevolent Aim - Level 51",
+						"ref": "swordvalley/Benevolent Aim/Level 51"
 					},
 					{
-						"name": "Mischievious Naberius - Unique Monster",
-						"ref": "swordvalley/Mischievious Naberius/Unique Monster"
+						"name": "Mischievious Naberius - Level 57",
+						"ref": "swordvalley/Mischievious Naberius/Level 57"
 					},
 					{
-						"name": "Fate Labolas - Unique Monster",
-						"ref": "swordvalley/Fate Labolas/Unique Monster"
+						"name": "Fate Labolas - Level 51",
+						"ref": "swordvalley/Fate Labolas/Level 51"
 					},
 					{
-						"name": "Kamikaze Bune - Unique Monster",
-						"ref": "swordvalley/Kamikaze Bune/Unique Monster"
+						"name": "Kamikaze Bune - Level 53",
+						"ref": "swordvalley/Kamikaze Bune/Level 53"
 					},
 					{
-						"name": "Lightning Ronove - Unique Monster",
-						"ref": "swordvalley/Lightning Ronove/Unique Monster"
+						"name": "Lightning Ronove - Level 55",
+						"ref": "swordvalley/Lightning Ronove/Level 55"
 					}
 				],
 				"map_locations": []
 			},
 			{
-				"name": "Tephra Cave",
+				"name": "tephracave",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [" "],
+				"access_rules": [
+					" "
+				],
 				"sections": [
+					{
+						"name": "Collectopaedia - Fruit",
+						"ref": "tephracave/collectopaedia/Fruit"
+					},
+					{
+						"name": "Collectopaedia - Flower",
+						"ref": "tephracave/collectopaedia/Flower"
+					},
+					{
+						"name": "Collectopaedia - Animal",
+						"ref": "tephracave/collectopaedia/Animal"
+					},
+					{
+						"name": "Collectopaedia - Bug",
+						"ref": "tephracave/collectopaedia/Bug"
+					},
+					{
+						"name": "Collectopaedia - Nature",
+						"ref": "tephracave/collectopaedia/Nature"
+					},
+					{
+						"name": "Collectopaedia - Strange",
+						"ref": "tephracave/collectopaedia/Strange"
+					},
 					{
 						"name": "Tephra Path - Landmark",
 						"ref": "tephracave/gf/Tephra Path/Landmark"
@@ -1790,28 +2392,28 @@
 						"ref": "tephracave/gf/Spring of Grief/Landmark"
 					},
 					{
-						"name": "Cellar Bugworm - Unique Monster",
-						"ref": "tephracave/gf/Cellar Bugworm/Unique Monster"
+						"name": "Cellar Bugworm - Level 10",
+						"ref": "tephracave/gf/Cellar Bugworm/Level 10"
 					},
 					{
-						"name": "Wallslide Gwynry - Unique Monster",
-						"ref": "tephracave/gf/Wallslide Gwynry/Unique Monster"
+						"name": "Wallslide Gwynry - Level 9",
+						"ref": "tephracave/gf/Wallslide Gwynry/Level 9"
 					},
 					{
-						"name": "Mining Patrichev - Unique Monster",
-						"ref": "tephracave/gf/Mining Patrichev/Unique Monster"
+						"name": "Mining Patrichev - Level 8",
+						"ref": "tephracave/gf/Mining Patrichev/Level 8"
 					},
 					{
-						"name": "Solid Konev - Unique Monster",
-						"ref": "tephracave/gf/Solid Konev/Unique Monster"
+						"name": "Solid Konev - Level 10",
+						"ref": "tephracave/gf/Solid Konev/Level 10"
 					},
 					{
-						"name": "Reckless Galdon - Unique Monster",
-						"ref": "tephracave/gf/Reckless Galdon/Unique Monster"
+						"name": "Reckless Galdon - Level 95",
+						"ref": "tephracave/gf/Reckless Galdon/Level 95"
 					},
 					{
-						"name": "Judicious Bunnitzol - Unique Monster",
-						"ref": "tephracave/gf/Judicious Bunnitzol/Unique Monster"
+						"name": "Judicious Bunnitzol - Level 94",
+						"ref": "tephracave/gf/Judicious Bunnitzol/Level 94"
 					},
 					{
 						"name": "Vilia Lake - Landmark",
@@ -1822,40 +2424,40 @@
 						"ref": "tephracave/1f/Bafalgar Tomb/Landmark"
 					},
 					{
-						"name": "Gluttonous Eugen - Unique Monster",
-						"ref": "tephracave/1f/Gluttonous Eugen/Unique Monster"
+						"name": "Gluttonous Eugen - Level 11",
+						"ref": "tephracave/1f/Gluttonous Eugen/Level 11"
 					},
 					{
-						"name": "Plump Sprahda - Unique Monster",
-						"ref": "tephracave/1f/Plump Sprahda/Unique Monster"
+						"name": "Plump Sprahda - Level 92",
+						"ref": "tephracave/1f/Plump Sprahda/Level 92"
 					},
 					{
 						"name": "HeavenlyWindow - Landmark",
 						"ref": "tephracave/2f/HeavenlyWindow/Landmark"
 					},
 					{
-						"name": "Musical Vanflare - Unique Monster",
-						"ref": "tephracave/2f/Musical Vanflare/Unique Monster"
+						"name": "Musical Vanflare - Level 93",
+						"ref": "tephracave/2f/Musical Vanflare/Level 93"
 					},
 					{
-						"name": "Dazzling Tolosnia - Unique Monster",
-						"ref": "tephracave/2f/Dazzling Tolosnia/Unique Monster"
+						"name": "Dazzling Tolosnia - Level 97",
+						"ref": "tephracave/2f/Dazzling Tolosnia/Level 97"
 					},
 					{
-						"name": "Protective Torquidon - Unique Monster",
-						"ref": "tephracave/2f/Protective Torquidon/Unique Monster"
+						"name": "Protective Torquidon - Level 96",
+						"ref": "tephracave/2f/Protective Torquidon/Level 96"
 					},
 					{
-						"name": "Erratic Goliante - Unique Monster",
-						"ref": "tephracave/2f/Erratic Goliante/Unique Monster"
+						"name": "Erratic Goliante - Level 97",
+						"ref": "tephracave/2f/Erratic Goliante/Level 97"
 					},
 					{
-						"name": "Reckless Zanden - Unique Monster",
-						"ref": "tephracave/2f/Reckless Zanden/Unique Monster"
+						"name": "Reckless Zanden - Level 98",
+						"ref": "tephracave/2f/Reckless Zanden/Level 98"
 					},
 					{
-						"name": "Firework Geldesia - Unique Monster",
-						"ref": "tephracave/2f/Firework Geldesia/Unique Monster"
+						"name": "Firework Geldesia - Level 98",
+						"ref": "tephracave/2f/Firework Geldesia/Level 98"
 					},
 					{
 						"name": "Leg Pass - Landmark",
@@ -1865,12 +2467,38 @@
 				"map_locations": []
 			},
 			{
-				"name": "Valak Mountain",
+				"name": "valakmountain",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [" "],
+				"access_rules": [
+					" "
+				],
 				"sections": [
+					{
+						"name": "Collectopaedia - Veg",
+						"ref": "valakmountain/collectopaedia/Veg"
+					},
+					{
+						"name": "Collectopaedia - Fruit",
+						"ref": "valakmountain/collectopaedia/Fruit"
+					},
+					{
+						"name": "Collectopaedia - Flower",
+						"ref": "valakmountain/collectopaedia/Flower"
+					},
+					{
+						"name": "Collectopaedia - Animal",
+						"ref": "valakmountain/collectopaedia/Animal"
+					},
+					{
+						"name": "Collectopaedia - Nature",
+						"ref": "valakmountain/collectopaedia/Nature"
+					},
+					{
+						"name": "Collectopaedia - Strange",
+						"ref": "valakmountain/collectopaedia/Strange"
+					},
 					{
 						"name": "Nopon Camp - Landmark",
 						"ref": "valakmountain/ll/Nopon Camp/Landmark"
@@ -1896,40 +2524,40 @@
 						"ref": "valakmountain/ll/Bionis Wrist/Landmark"
 					},
 					{
-						"name": "Agile Barbatos - Unique Monster",
-						"ref": "valakmountain/ll/Agile Barbatos/Unique Monster"
+						"name": "Agile Barbatos - Level 47",
+						"ref": "valakmountain/ll/Agile Barbatos/Level 47"
 					},
 					{
-						"name": "Banquet Vassago - Unique Monster",
-						"ref": "valakmountain/ll/Banquet Vassago/Unique Monster"
+						"name": "Banquet Vassago - Level 48",
+						"ref": "valakmountain/ll/Banquet Vassago/Level 48"
 					},
 					{
-						"name": "Hidden Gamigin - Unique Monster",
-						"ref": "valakmountain/ll/Hidden Gamigin/Unique Monster"
+						"name": "Hidden Gamigin - Level 49",
+						"ref": "valakmountain/ll/Hidden Gamigin/Level 49"
 					},
 					{
-						"name": "Exposure Wolfol - Unique Monster",
-						"ref": "valakmountain/ll/Exposure Wolfol/Unique Monster"
+						"name": "Exposure Wolfol - Level 97",
+						"ref": "valakmountain/ll/Exposure Wolfol/Level 97"
 					},
 					{
-						"name": "Moonlight Paimon - Unique Monster",
-						"ref": "valakmountain/ll/Moonlight Paimon/Unique Monster"
+						"name": "Moonlight Paimon - Level 46",
+						"ref": "valakmountain/ll/Moonlight Paimon/Level 46"
 					},
 					{
-						"name": "Glorious Buer - Unique Monster",
-						"ref": "valakmountain/ll/Glorious Buer/Unique Monster"
+						"name": "Glorious Buer - Level 45",
+						"ref": "valakmountain/ll/Glorious Buer/Level 45"
 					},
 					{
-						"name": "Barbaric Sitri - Unique Monster",
-						"ref": "valakmountain/ll/Barbaric Sitri/Unique Monster"
+						"name": "Barbaric Sitri - Level 47",
+						"ref": "valakmountain/ll/Barbaric Sitri/Level 47"
 					},
 					{
-						"name": "Blizzard Belgazas - Unique Monster",
-						"ref": "valakmountain/ll/Blizzard Belgazas/Unique Monster"
+						"name": "Blizzard Belgazas - Level 114",
+						"ref": "valakmountain/ll/Blizzard Belgazas/Level 114"
 					},
 					{
-						"name": "Conflagrant Raxeal - Unique Monster",
-						"ref": "valakmountain/ll/Conflagrant Raxeal/Unique Monster"
+						"name": "Conflagrant Raxeal - Level 45",
+						"ref": "valakmountain/ll/Conflagrant Raxeal/Level 45"
 					},
 					{
 						"name": "Zokhed Pass - Landmark",
@@ -1952,24 +2580,24 @@
 						"ref": "valakmountain/ul/Three Sage Summit/Landmark"
 					},
 					{
-						"name": "Final Marcus - Unique Monster",
-						"ref": "valakmountain/ul/Final Marcus/Unique Monster"
+						"name": "Final Marcus - Level 100",
+						"ref": "valakmountain/ul/Final Marcus/Level 100"
 					},
 					{
-						"name": "Vague Barbas - Unique Monster",
-						"ref": "valakmountain/ul/Vague Barbas/Unique Monster"
+						"name": "Vague Barbas - Level 46",
+						"ref": "valakmountain/ul/Vague Barbas/Level 46"
 					},
 					{
-						"name": "Wandering Amon - Unique Monster",
-						"ref": "valakmountain/ul/Wandering Amon/Unique Monster"
+						"name": "Wandering Amon - Level 98",
+						"ref": "valakmountain/ul/Wandering Amon/Level 98"
 					},
 					{
-						"name": "North Star Gusion - Unique Monster",
-						"ref": "valakmountain/ul/North Star Gusion/Unique Monster"
+						"name": "North Star Gusion - Level 50",
+						"ref": "valakmountain/ul/North Star Gusion/Level 50"
 					},
 					{
-						"name": "Avalanche Abaasy - Unique Monster",
-						"ref": "valakmountain/ul/Avalanche Abaasy/Unique Monster"
+						"name": "Avalanche Abaasy - Level 120",
+						"ref": "valakmountain/ul/Avalanche Abaasy/Level 120"
 					}
 				],
 				"map_locations": []
