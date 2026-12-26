@@ -18,21 +18,22 @@ If I don't reply or forget about the issue (both are equally likely), feel free 
 
 | apworld version | pack version |
 | :-------------: | :----------: |
-|      0.1.X      |    0.1.X     |
+|      0.2.X      |    0.1.X     |
+| 0.1.X | UNSUPPORTED |
 
 A new row will be added to this chart every time a new apworld version requires a new pack version.
 
-### Versioning
-
-- Major version: New tracker features due to changes in APWorld logic/features.
-- Medium version: New tracker updates independent of APWorld updates.
-- Minor version: Important bugfixes that were too critical (or I was too impatient) to wait for the next Major/Medium release.
+Notes:
+- 0.1.X predates the release of this package. While it *theoretically* should be not cause issues, if problems arise with APWorld 0.1.X, they will not be resolved.
 
 ## Roadmap
 
 - [ ] Import Definitive Edition Map Images.
+  - [ ] Add Vertical Layout Logic.
 - [ ] Implement AP connection.
 - [ ] Copy world logic.
+  - [X] Up to 0.1.X
+  - [ ] Up to 0.2.X
 - [ ] Full Map Coverage.
 - [ ] Implement Player location tracking.
 
