@@ -9,6 +9,73 @@
         ],
         "children": [
             {
+                "name": "Collectopaedia",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Veg",
+                        "chest_unopened_img": "/images/items/collectopaedia/Veg.png",
+                        "chest_opened_img": "/images/items/collectopaedia/VegDone.png",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Flower",
+                        "chest_unopened_img": "/images/items/collectopaedia/Flower.png",
+                        "chest_opened_img": "/images/items/collectopaedia/FlowerDone.png",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Animal",
+                        "chest_unopened_img": "/images/items/collectopaedia/Animal.png",
+                        "chest_opened_img": "/images/items/collectopaedia/AnimalDone.png",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Nature",
+                        "chest_unopened_img": "/images/items/collectopaedia/Nature.png",
+                        "chest_opened_img": "/images/items/collectopaedia/NatureDone.png",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Parts",
+                        "chest_unopened_img": "/images/items/collectopaedia/Parts.png",
+                        "chest_opened_img": "/images/items/collectopaedia/PartsDone.png",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Strange",
+                        "chest_unopened_img": "/images/items/collectopaedia/Strange.png",
+                        "chest_opened_img": "/images/items/collectopaedia/StrangeDone.png",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "satorlmarsh",
+                        "x": 20,
+                        "y": 15,
+                        "size": 20,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
                 "name": "Kelsher Wetland",
                 "chest_unopened_img": "/images/mapicons/Landmark.png",
                 "chest_opened_img": "/images/mapicons/LandmarkGray.png",

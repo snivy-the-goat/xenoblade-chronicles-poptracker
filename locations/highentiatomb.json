@@ -9,6 +9,49 @@
         ],
         "children": [
             {
+                "name": "Collectopaedia",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Bug",
+                        "chest_unopened_img": "/images/items/collectopaedia/Bug.png",
+                        "chest_opened_img": "/images/items/collectopaedia/BugDone.png",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Parts",
+                        "chest_unopened_img": "/images/items/collectopaedia/Parts.png",
+                        "chest_opened_img": "/images/items/collectopaedia/PartsDone.png",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Strange",
+                        "chest_unopened_img": "/images/items/collectopaedia/Strange.png",
+                        "chest_opened_img": "/images/items/collectopaedia/StrangeDone.png",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "highentiatomb",
+                        "x": 20,
+                        "y": 15,
+                        "size": 20,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
                 "name": "gf",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",

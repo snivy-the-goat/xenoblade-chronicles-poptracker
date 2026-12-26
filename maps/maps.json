@@ -132,17 +132,47 @@
 		"img": "images/maps/ErythSea.png"
 	},
 	{
-		"name": "ethermine",
+		"name": "ethermine_gf",
 		"location_size": 6,
 		"location_border_thickness": 1,
-		"img": "images/maps/EtherMine.png"
+		"img": "images/maps/EtherMine_GF.png"
 	},
+    {
+        "name": "ethermine_b1f",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/EtherMine_B1F.png"
+    },
+    {
+        "name": "ethermine_b2f",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/EtherMine_B2F.png"
+    },
+    {
+        "name": "ethermine_b3f",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/EtherMine_B3F.png"
+    },
+    {
+        "name": "ethermine_b4f",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/EtherMine_B4F.png"
+    },
 	{
-		"name": "fallenarm",
+		"name": "fallenarm_ll",
 		"location_size": 6,
 		"location_border_thickness": 1,
-		"img": "images/maps/FallenArm.png"
+		"img": "images/maps/FallenArm_LL.png"
 	},
+    {
+        "name": "fallenarm_ul",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/FallenArm_UL.png"
+    },
 	{
 		"name": "frontiervillage",
 		"location_size": 6,

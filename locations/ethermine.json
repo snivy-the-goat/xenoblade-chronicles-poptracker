@@ -9,6 +9,97 @@
         ],
         "children": [
             {
+                "name": "Collectopaedia",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Animal",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "chest_unopened_img": "/images/items/collectopaedia/Animal.png",
+                        "chest_opened_img": "/images/items/collectopaedia/AnimalDone.png",
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Bug",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "chest_unopened_img": "/images/items/collectopaedia/Bug.png",
+                        "chest_opened_img": "/images/items/collectopaedia/BugDone.png",
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Nature",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "chest_unopened_img": "/images/items/collectopaedia/Nature.png",
+                        "chest_opened_img": "/images/items/collectopaedia/NatureDone.png",
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Parts",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "chest_unopened_img": "/images/items/collectopaedia/Parts.png",
+                        "chest_opened_img": "/images/items/collectopaedia/PartsDone.png",
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Strange",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "chest_unopened_img": "/images/items/collectopaedia/Strange.png",
+                        "chest_opened_img": "/images/items/collectopaedia/StrangeDone.png",
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "ethermine_gf",
+                        "x": 20,
+                        "y": 15,
+                        "size": 20,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "ethermine_b1f",
+                        "x": 20,
+                        "y": 15,
+                        "size": 20,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "ethermine_b2f",
+                        "x": 20,
+                        "y": 15,
+                        "size": 20,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "ethermine_b3f",
+                        "x": 20,
+                        "y": 15,
+                        "size": 20,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "ethermine_b4f",
+                        "x": 20,
+                        "y": 15,
+                        "size": 20,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
                 "name": "b4f",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
@@ -33,7 +124,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "ethermine_b4f",
+                                "x": 307,
+                                "y": 141,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     }
                 ]
             },
@@ -62,7 +162,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "ethermine_b3f",
+                                "x": 461,
+                                "y": 220,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Freight Elevator",
@@ -80,7 +189,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "ethermine_b3f",
+                                "x": 270,
+                                "y": 410,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     }
                 ]
             },
@@ -109,7 +227,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "ethermine_b1f",
+                                "x": 129,
+                                "y": 256,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     }
                 ]
             },
@@ -138,7 +265,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "ethermine_gf",
+                                "x": 243,
+                                "y": 65,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Drainage Control Room",
@@ -156,7 +292,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "ethermine_gf",
+                                "x": 197,
+                                "y": 124,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Mining Base",
@@ -174,7 +319,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "ethermine_gf",
+                                "x": 72,
+                                "y": 239,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Central Pit - Entrance",
@@ -192,7 +346,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "ethermine_gf",
+                                "x": 105,
+                                "y": 481,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Personnel Lift 2",
@@ -210,7 +373,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "ethermine_gf",
+                                "x": 472,
+                                "y": 550,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Glowmoss Lake",
@@ -228,7 +400,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "ethermine_gf",
+                                "x": 179,
+                                "y": 312,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Elegant Marin",
@@ -246,7 +427,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "ethermine_gf",
+                                "x": 183,
+                                "y": 299,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Vengeful Daulton",
@@ -264,7 +454,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "ethermine_gf",
+                                "x": 125,
+                                "y": 403,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Dark Kisling",
@@ -282,7 +481,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "ethermine_gf",
+                                "x": 124,
+                                "y": 354,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     }
                 ]
             }
