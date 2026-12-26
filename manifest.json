@@ -8,10 +8,14 @@
 	"target_poptracker_version": "0.36.0",
 	"variants": {
 		"standard": {
-			"display_name": "Map Tracker - Wii",
+			"display_name": "Wii Map Tracker - Horizontal",
+            "flags": ["ap"]
+		},
+		"var_WiiVertical": {
+			"display_name": "Wii Map Tracker - Vertical",
 			"flags": ["ap"]
 		},
-		"var_ItemsOnly": {
+		"var_ZItemsOnly": {
 			"display_name": "Items Only",
 			"flags": ["ap"]
 		}
