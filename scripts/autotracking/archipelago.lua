@@ -469,8 +469,8 @@ function OnNotify(key, value, old_value)
         return
     end
 
-    if key == TRACKING_ID and has("auto_tab") then
-        tabs = PLAYER_TRACKING[tostring(value)]
+    if key == TRACKING_ID and Tracker:ProviderCountForCode("auto_tab") > 0 then
+        local tabs = PLAYER_TRACKING[value.area] and PLAYER_TRACKING[value.area][value.floor]
         if tabs then
             for i, tab in ipairs(tabs) do
                 Tracker:UiHint("ActivateTab", tab)
