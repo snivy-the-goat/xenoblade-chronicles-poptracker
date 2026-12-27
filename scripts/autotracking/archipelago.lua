@@ -280,9 +280,9 @@ function OnClear(slot_data)
 
     -- apply settings from slot_data
     for _, slot in pairs(SLOT_CODES) do
-        local setting_val = slot_data[slot.code]
+        local setting_val = slot_data[slot.ap_code]
         if setting_val ~= nil then
-            local item_obj = Tracker:FindObjectForCode(slot.code)
+            local item_obj = Tracker:FindObjectForCode(slot.pack_code)
             if item_obj then
                 item_obj.CurrentStage = slot.mapping[setting_val]
             end

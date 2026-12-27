@@ -1,10 +1,11 @@
 SLOT_CODES = {
     goal_condition = {
-        code = "goal",
+        ap_code = "goal",
+        pack_code = "goal_condition",
         mapping = {
-            [1] = 0, -- Defeat Metal Face
-            [2] = 1, -- Defeat Yaldabaoth
-            [3] = 2, -- Defeat Zanza
+            ["metal_face"] = 1, -- Defeat Metal Face
+            ["yaldabaoth"] = 2, -- Defeat Yaldabaoth
+            ["zanza"] = 3, -- Defeat Zanza
         }
     }
 }
