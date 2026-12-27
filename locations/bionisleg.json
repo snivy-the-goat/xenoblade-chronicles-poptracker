@@ -1,785 +1,727 @@
 [
-    {
-        "name": "bionisleg",
-        "chest_unopened_img": "/images/items/close.png",
-        "chest_opened_img": "/images/items/open.png",
-        "overlay_background": "#000000",
-        "access_rules": [
-            "$BionisLegAccess"
-        ],
-        "children": [
-            {
-                "name": "Collectopaedia",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Veg",
-                        "chest_unopened_img": "/images/items/collectopaedia/Veg.png",
-                        "chest_opened_img": "/images/items/collectopaedia/VegDone.png",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Fruit",
-                        "chest_unopened_img": "/images/items/collectopaedia/Fruit.png",
-                        "chest_opened_img": "/images/items/collectopaedia/FruitDone.png",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Bug",
-                        "chest_unopened_img": "/images/items/collectopaedia/Bug.png",
-                        "chest_opened_img": "/images/items/collectopaedia/BugDone.png",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Nature",
-                        "chest_unopened_img": "/images/items/collectopaedia/Nature.png",
-                        "chest_opened_img": "/images/items/collectopaedia/NatureDone.png",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Parts",
-                        "chest_unopened_img": "/images/items/collectopaedia/Parts.png",
-                        "chest_opened_img": "/images/items/collectopaedia/PartsDone.png",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Strange",
-                        "chest_unopened_img": "/images/items/collectopaedia/Strange.png",
-                        "chest_opened_img": "/images/items/collectopaedia/StrangeDone.png",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "bionisleg_ll",
-                        "x": 20,
-                        "y": 15,
-                        "size": 20,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "bionisleg_ul",
-                        "x": 20,
-                        "y": 15,
-                        "size": 20,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "ll",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "children": [
-                    {
-                        "name": "Ragrinar Canyon Path",
-                        "chest_unopened_img": "/images/mapicons/Landmark.png",
-                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                        "overlay_background": "#000000",
-                        "access_rules": [
-                            " "
-                        ],
-                        "sections": [
-                            {
-                                "name": "Landmark",
-                                "access_rules": [],
-                                "visibility_rules": [],
-                                "item_count": 1
-                            }
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "bionisleg_ll",
-                                "x": 66,
-                                "y": 194,
-                                "size": 10,
-                                "shape": "rect",
-                                "orientation": "north"
-                            }
-                        ]
-                    },
-                    {
-                        "name": "Jabos Rock Rest Area",
-                        "chest_unopened_img": "/images/mapicons/Landmark.png",
-                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                        "overlay_background": "#000000",
-                        "access_rules": [
-                            " "
-                        ],
-                        "sections": [
-                            {
-                                "name": "Landmark",
-                                "access_rules": [],
-                                "visibility_rules": [],
-                                "item_count": 1
-                            }
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "bionisleg_ll",
-                                "x": 188,
-                                "y": 212,
-                                "size": 10,
-                                "shape": "rect",
-                                "orientation": "north"
-                            }
-                        ]
-                    },
-                    {
-                        "name": "Kamos Guidepost",
-                        "chest_unopened_img": "/images/mapicons/Landmark.png",
-                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                        "overlay_background": "#000000",
-                        "access_rules": [
-                            " "
-                        ],
-                        "sections": [
-                            {
-                                "name": "Landmark",
-                                "access_rules": [],
-                                "visibility_rules": [],
-                                "item_count": 1
-                            }
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "bionisleg_ll",
-                                "x": 393,
-                                "y": 172,
-                                "size": 10,
-                                "shape": "rect",
-                                "orientation": "north"
-                            }
-                        ]
-                    },
-                    {
-                        "name": "Refugee Camp",
-                        "chest_unopened_img": "/images/mapicons/Landmark.png",
-                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                        "overlay_background": "#000000",
-                        "access_rules": [
-                            " "
-                        ],
-                        "sections": [
-                            {
-                                "name": "Landmark",
-                                "access_rules": [],
-                                "visibility_rules": [],
-                                "item_count": 1
-                            }
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "bionisleg_ll",
-                                "x": 411,
-                                "y": 339,
-                                "size": 10,
-                                "shape": "rect",
-                                "orientation": "north"
-                            }
-                        ]
-                    },
-                    {
-                        "name": "Raguel Bridge South",
-                        "chest_unopened_img": "/images/mapicons/Landmark.png",
-                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                        "overlay_background": "#000000",
-                        "access_rules": [
-                            " "
-                        ],
-                        "sections": [
-                            {
-                                "name": "Landmark",
-                                "access_rules": [],
-                                "visibility_rules": [],
-                                "item_count": 1
-                            }
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "bionisleg_ll",
-                                "x": 628,
-                                "y": 303,
-                                "size": 10,
-                                "shape": "rect",
-                                "orientation": "north"
-                            }
-                        ]
-                    },
-                    {
-                        "name": "Raguel Bridge North",
-                        "chest_unopened_img": "/images/mapicons/Landmark.png",
-                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                        "overlay_background": "#000000",
-                        "access_rules": [
-                            " "
-                        ],
-                        "sections": [
-                            {
-                                "name": "Landmark",
-                                "access_rules": [],
-                                "visibility_rules": [],
-                                "item_count": 1
-                            }
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "bionisleg_ll",
-                                "x": 682,
-                                "y": 248,
-                                "size": 10,
-                                "shape": "rect",
-                                "orientation": "north"
-                            }
-                        ]
-                    },
-                    {
-                        "name": "Napping Volfen",
-                        "chest_unopened_img": "/images/mapicons/UM.png",
-                        "chest_opened_img": "/images/mapicons/DeadUM.png",
-                        "overlay_background": "#000000",
-                        "access_rules": [
-                            "$Level_15"
-                        ],
-                        "sections": [
-                            {
-                                "name": "Level 17",
-                                "access_rules": [],
-                                "visibility_rules": [],
-                                "item_count": 1
-                            }
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "bionisleg_ll",
-                                "x": 266,
-                                "y": 209,
-                                "size": 10,
-                                "shape": "diamond",
-                                "orientation": "north"
-                            }
-                        ]
-                    },
-                    {
-                        "name": "Vagrant Alfead",
-                        "chest_unopened_img": "/images/mapicons/UM.png",
-                        "chest_opened_img": "/images/mapicons/DeadUM.png",
-                        "overlay_background": "#000000",
-                        "access_rules": [
-                            "$Level_15"
-                        ],
-                        "sections": [
-                            {
-                                "name": "Level 16",
-                                "access_rules": [],
-                                "visibility_rules": [],
-                                "item_count": 1
-                            }
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "bionisleg_ll",
-                                "x": 289,
-                                "y": 66,
-                                "size": 10,
-                                "shape": "diamond",
-                                "orientation": "north"
-                            }
-                        ]
-                    },
-                    {
-                        "name": "Armoured Rockwell",
-                        "chest_unopened_img": "/images/mapicons/UM.png",
-                        "chest_opened_img": "/images/mapicons/DeadUM.png",
-                        "overlay_background": "#000000",
-                        "access_rules": [
-                            "$Level_77"
-                        ],
-                        "sections": [
-                            {
-                                "name": "Level 82",
-                                "access_rules": [],
-                                "visibility_rules": [],
-                                "item_count": 1
-                            }
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "bionisleg_ll",
-                                "x": 469,
-                                "y": 168,
-                                "size": 10,
-                                "shape": "diamond",
-                                "orientation": "north"
-                            }
-                        ]
-                    },
-                    {
-                        "name": "Violent Andante",
-                        "chest_unopened_img": "/images/mapicons/UM.png",
-                        "chest_opened_img": "/images/mapicons/DeadUM.png",
-                        "overlay_background": "#000000",
-                        "access_rules": [
-                            "$Level_15"
-                        ],
-                        "sections": [
-                            {
-                                "name": "Level 16",
-                                "access_rules": [],
-                                "visibility_rules": [],
-                                "item_count": 1
-                            }
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "bionisleg_ll",
-                                "x": 511,
-                                "y": 237,
-                                "size": 10,
-                                "shape": "diamond",
-                                "orientation": "north"
-                            }
-                        ]
-                    },
-                    {
-                        "name": "White Eduardo",
-                        "chest_unopened_img": "/images/mapicons/UM.png",
-                        "chest_opened_img": "/images/mapicons/DeadUM.png",
-                        "overlay_background": "#000000",
-                        "access_rules": [
-                            "$Level_15"
-                        ],
-                        "sections": [
-                            {
-                                "name": "Level 17",
-                                "access_rules": [],
-                                "visibility_rules": [],
-                                "item_count": 1
-                            }
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "bionisleg_ll",
-                                "x": 648,
-                                "y": 230,
-                                "size": 10,
-                                "shape": "diamond",
-                                "orientation": "north"
-                            }
-                        ]
-                    },
-                    {
-                        "name": "Clifftop Bayern",
-                        "chest_unopened_img": "/images/mapicons/UM.png",
-                        "chest_opened_img": "/images/mapicons/DeadUM.png",
-                        "overlay_background": "#000000",
-                        "access_rules": [
-                            "$Level_31"
-                        ],
-                        "sections": [
-                            {
-                                "name": "Level 32",
-                                "access_rules": [],
-                                "visibility_rules": [],
-                                "item_count": 1
-                            }
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "bionisleg_ll",
-                                "x": 674,
-                                "y": 90,
-                                "size": 10,
-                                "shape": "diamond",
-                                "orientation": "north"
-                            }
-                        ]
-                    },
-                    {
-                        "name": "Mysterious Barnaby",
-                        "chest_unopened_img": "/images/mapicons/UM.png",
-                        "chest_opened_img": "/images/mapicons/DeadUM.png",
-                        "overlay_background": "#000000",
-                        "access_rules": [
-                            "$Level_70"
-                        ],
-                        "sections": [
-                            {
-                                "name": "Level 75",
-                                "access_rules": [],
-                                "visibility_rules": [],
-                                "item_count": 1
-                            }
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "bionisleg_ll",
-                                "x": 925,
-                                "y": 225,
-                                "size": 10,
-                                "shape": "diamond",
-                                "orientation": "north"
-                            }
-                        ]
-                    },
-                    {
-                        "name": "Sniper Paramecia",
-                        "chest_unopened_img": "/images/mapicons/UM.png",
-                        "chest_opened_img": "/images/mapicons/DeadUM.png",
-                        "overlay_background": "#000000",
-                        "access_rules": [
-                            "$Level_15"
-                        ],
-                        "sections": [
-                            {
-                                "name": "Level 15",
-                                "access_rules": [],
-                                "visibility_rules": [],
-                                "item_count": 1
-                            }
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "bionisleg_ll",
-                                "x": 189,
-                                "y": 312,
-                                "size": 10,
-                                "shape": "diamond",
-                                "orientation": "north"
-                            }
-                        ]
-                    },
-                    {
-                        "name": "Territorial Rotbart",
-                        "chest_unopened_img": "/images/mapicons/UM.png",
-                        "chest_opened_img": "/images/mapicons/DeadUM.png",
-                        "overlay_background": "#000000",
-                        "access_rules": [
-                            "$Level_77"
-                        ],
-                        "sections": [
-                            {
-                                "name": "Level 81",
-                                "access_rules": [],
-                                "visibility_rules": [],
-                                "item_count": 1
-                            }
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "bionisleg_ll",
-                                "x": 231,
-                                "y": 194,
-                                "size": 10,
-                                "shape": "diamond",
-                                "orientation": "north"
-                            }
-                        ]
-                    },
-                    {
-                        "name": "Field Altrich",
-                        "chest_unopened_img": "/images/mapicons/UM.png",
-                        "chest_opened_img": "/images/mapicons/DeadUM.png",
-                        "overlay_background": "#000000",
-                        "access_rules": [
-                            "$Level_70"
-                        ],
-                        "sections": [
-                            {
-                                "name": "Level 76",
-                                "access_rules": [],
-                                "visibility_rules": [],
-                                "item_count": 1
-                            }
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "bionisleg_ll",
-                                "x": 871,
-                                "y": 11,
-                                "size": 10,
-                                "shape": "diamond",
-                                "orientation": "north"
-                            }
-                        ]
-                    }
-                ]
-            },
-            {
-                "name": "ul",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "children": [
-                    {
-                        "name": "Spiral Valley",
-                        "chest_unopened_img": "/images/mapicons/Landmark.png",
-                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                        "overlay_background": "#000000",
-                        "access_rules": [
-                            " "
-                        ],
-                        "sections": [
-                            {
-                                "name": "Landmark",
-                                "access_rules": [],
-                                "visibility_rules": [],
-                                "item_count": 1
-                            }
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "bionisleg_ul",
-                                "x": 387,
-                                "y": 152,
-                                "size": 10,
-                                "shape": "rect",
-                                "orientation": "north"
-                            }
-                        ]
-                    },
-                    {
-                        "name": "Zax Guidepost",
-                        "chest_unopened_img": "/images/mapicons/Landmark.png",
-                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                        "overlay_background": "#000000",
-                        "access_rules": [
-                            " "
-                        ],
-                        "sections": [
-                            {
-                                "name": "Landmark",
-                                "access_rules": [],
-                                "visibility_rules": [],
-                                "item_count": 1
-                            }
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "bionisleg_ul",
-                                "x": 286,
-                                "y": 47,
-                                "size": 10,
-                                "shape": "rect",
-                                "orientation": "north"
-                            }
-                        ]
-                    },
-                    {
-                        "name": "Bask Cave Passage",
-                        "chest_unopened_img": "/images/mapicons/Landmark.png",
-                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                        "overlay_background": "#000000",
-                        "access_rules": [
-                            " "
-                        ],
-                        "sections": [
-                            {
-                                "name": "Landmark",
-                                "access_rules": [],
-                                "visibility_rules": [],
-                                "item_count": 1
-                            }
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "bionisleg_ul",
-                                "x": 452,
-                                "y": 297,
-                                "size": 10,
-                                "shape": "rect",
-                                "orientation": "north"
-                            }
-                        ]
-                    },
-                    {
-                        "name": "Observation Platform",
-                        "chest_unopened_img": "/images/mapicons/Landmark.png",
-                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                        "overlay_background": "#000000",
-                        "access_rules": [
-                            " "
-                        ],
-                        "sections": [
-                            {
-                                "name": "Landmark",
-                                "access_rules": [],
-                                "visibility_rules": [],
-                                "item_count": 1
-                            }
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "bionisleg_ul",
-                                "x": 153,
-                                "y": 140,
-                                "size": 10,
-                                "shape": "rect",
-                                "orientation": "north"
-                            }
-                        ]
-                    },
-                    {
-                        "name": "Believers Paradise",
-                        "chest_unopened_img": "/images/mapicons/Landmark.png",
-                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                        "overlay_background": "#000000",
-                        "access_rules": [
-                            " "
-                        ],
-                        "sections": [
-                            {
-                                "name": "Landmark",
-                                "access_rules": [],
-                                "visibility_rules": [],
-                                "item_count": 1
-                            }
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "bionisleg_ul",
-                                "x": 481,
-                                "y": 136,
-                                "size": 10,
-                                "shape": "rect",
-                                "orientation": "north"
-                            }
-                        ]
-                    },
-                    {
-                        "name": "Canyon Valencia",
-                        "chest_unopened_img": "/images/mapicons/UM.png",
-                        "chest_opened_img": "/images/mapicons/DeadUM.png",
-                        "overlay_background": "#000000",
-                        "access_rules": [
-                            "$Level_77"
-                        ],
-                        "sections": [
-                            {
-                                "name": "Level 78",
-                                "access_rules": [],
-                                "visibility_rules": [],
-                                "item_count": 1
-                            }
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "bionisleg_ul",
-                                "x": 147,
-                                "y": 152,
-                                "size": 10,
-                                "shape": "diamond",
-                                "orientation": "north"
-                            }
-                        ]
-                    },
-                    {
-                        "name": "Night Cardamon",
-                        "chest_unopened_img": "/images/mapicons/UM.png",
-                        "chest_opened_img": "/images/mapicons/DeadUM.png",
-                        "overlay_background": "#000000",
-                        "access_rules": [
-                            "$Level_18"
-                        ],
-                        "sections": [
-                            {
-                                "name": "Level 18",
-                                "access_rules": [],
-                                "visibility_rules": [],
-                                "item_count": 1
-                            }
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "bionisleg_ul",
-                                "x": 429,
-                                "y": 249,
-                                "size": 10,
-                                "shape": "diamond",
-                                "orientation": "north"
-                            }
-                        ]
-                    },
-                    {
-                        "name": "Trainer Harmelon",
-                        "chest_unopened_img": "/images/mapicons/UM.png",
-                        "chest_opened_img": "/images/mapicons/DeadUM.png",
-                        "overlay_background": "#000000",
-                        "access_rules": [
-                            "$Level_15"
-                        ],
-                        "sections": [
-                            {
-                                "name": "Level 15",
-                                "access_rules": [],
-                                "visibility_rules": [],
-                                "item_count": 1
-                            }
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "bionisleg_ul",
-                                "x": 369,
-                                "y": 59,
-                                "size": 10,
-                                "shape": "diamond",
-                                "orientation": "north"
-                            }
-                        ]
-                    },
-                    {
-                        "name": "Immovable Gonzalez",
-                        "chest_unopened_img": "/images/mapicons/UM.png",
-                        "chest_opened_img": "/images/mapicons/DeadUM.png",
-                        "overlay_background": "#000000",
-                        "access_rules": [
-                            "$Level_85"
-                        ],
-                        "sections": [
-                            {
-                                "name": "Level 90",
-                                "access_rules": [],
-                                "visibility_rules": [],
-                                "item_count": 1
-                            }
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "bionisleg_ul",
-                                "x": 375,
-                                "y": 152,
-                                "size": 10,
-                                "shape": "diamond",
-                                "orientation": "north"
-                            }
-                        ]
-                    }
-                ]
-            }
-        ]
-    }
+	{
+		"name": "bionisleg",
+		"chest_unopened_img": "/images/items/close.png",
+		"chest_opened_img": "/images/items/open.png",
+		"overlay_background": "#000000",
+		"access_rules": ["$BionisLegAccess"],
+		"children": [
+			{
+				"name": "Collectopaedia",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Veg",
+						"chest_unopened_img": "/images/items/collectopaedia/Veg.png",
+						"chest_opened_img": "/images/items/collectopaedia/VegDone.png",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					},
+					{
+						"name": "Fruit",
+						"chest_unopened_img": "/images/items/collectopaedia/Fruit.png",
+						"chest_opened_img": "/images/items/collectopaedia/FruitDone.png",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					},
+					{
+						"name": "Bug",
+						"chest_unopened_img": "/images/items/collectopaedia/Bug.png",
+						"chest_opened_img": "/images/items/collectopaedia/BugDone.png",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					},
+					{
+						"name": "Nature",
+						"chest_unopened_img": "/images/items/collectopaedia/Nature.png",
+						"chest_opened_img": "/images/items/collectopaedia/NatureDone.png",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					},
+					{
+						"name": "Parts",
+						"chest_unopened_img": "/images/items/collectopaedia/Parts.png",
+						"chest_opened_img": "/images/items/collectopaedia/PartsDone.png",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					},
+					{
+						"name": "Strange",
+						"chest_unopened_img": "/images/items/collectopaedia/Strange.png",
+						"chest_opened_img": "/images/items/collectopaedia/StrangeDone.png",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "bionisleg_ll",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					},
+					{
+						"map": "bionisleg_ul",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "ll",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"children": [
+					{
+						"name": "Ragrinar Canyon Path",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "bionisleg_ll",
+								"x": 66,
+								"y": 194,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Jabos Rock Rest Area",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "bionisleg_ll",
+								"x": 188,
+								"y": 212,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Kamos Guidepost",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "bionisleg_ll",
+								"x": 393,
+								"y": 172,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Refugee Camp",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "bionisleg_ll",
+								"x": 411,
+								"y": 339,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Raguel Bridge South",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "bionisleg_ll",
+								"x": 628,
+								"y": 303,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Raguel Bridge North",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "bionisleg_ll",
+								"x": 682,
+								"y": 248,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Napping Volfen",
+						"chest_unopened_img": "/images/mapicons/UM.png",
+						"chest_opened_img": "/images/mapicons/DeadUM.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$Level_15"],
+						"sections": [
+							{
+								"name": "Level 17",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "bionisleg_ll",
+								"x": 266,
+								"y": 209,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Vagrant Alfead",
+						"chest_unopened_img": "/images/mapicons/UM.png",
+						"chest_opened_img": "/images/mapicons/DeadUM.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$Level_15"],
+						"sections": [
+							{
+								"name": "Level 16",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "bionisleg_ll",
+								"x": 289,
+								"y": 66,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Armoured Rockwell",
+						"chest_unopened_img": "/images/mapicons/UM.png",
+						"chest_opened_img": "/images/mapicons/DeadUM.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$Level_77"],
+						"sections": [
+							{
+								"name": "Level 82",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "bionisleg_ll",
+								"x": 469,
+								"y": 168,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Violent Andante",
+						"chest_unopened_img": "/images/mapicons/UM.png",
+						"chest_opened_img": "/images/mapicons/DeadUM.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$Level_15"],
+						"sections": [
+							{
+								"name": "Level 16",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "bionisleg_ll",
+								"x": 511,
+								"y": 237,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "White Eduardo",
+						"chest_unopened_img": "/images/mapicons/UM.png",
+						"chest_opened_img": "/images/mapicons/DeadUM.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$Level_15"],
+						"sections": [
+							{
+								"name": "Level 17",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "bionisleg_ll",
+								"x": 648,
+								"y": 230,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Clifftop Bayern",
+						"chest_unopened_img": "/images/mapicons/UM.png",
+						"chest_opened_img": "/images/mapicons/DeadUM.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$Level_31"],
+						"sections": [
+							{
+								"name": "Level 32",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "bionisleg_ll",
+								"x": 674,
+								"y": 90,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Mysterious Barnaby",
+						"chest_unopened_img": "/images/mapicons/UM.png",
+						"chest_opened_img": "/images/mapicons/DeadUM.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$Level_70"],
+						"sections": [
+							{
+								"name": "Level 75",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "bionisleg_ll",
+								"x": 925,
+								"y": 225,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Sniper Paramecia",
+						"chest_unopened_img": "/images/mapicons/UM.png",
+						"chest_opened_img": "/images/mapicons/DeadUM.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$Level_15"],
+						"sections": [
+							{
+								"name": "Level 15",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "bionisleg_ll",
+								"x": 189,
+								"y": 312,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Territorial Rotbart",
+						"chest_unopened_img": "/images/mapicons/UM.png",
+						"chest_opened_img": "/images/mapicons/DeadUM.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$Level_77"],
+						"sections": [
+							{
+								"name": "Level 81",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "bionisleg_ll",
+								"x": 231,
+								"y": 194,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Field Altrich",
+						"chest_unopened_img": "/images/mapicons/UM.png",
+						"chest_opened_img": "/images/mapicons/DeadUM.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$Level_70"],
+						"sections": [
+							{
+								"name": "Level 76",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "bionisleg_ll",
+								"x": 871,
+								"y": 11,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
+					}
+				]
+			},
+			{
+				"name": "ul",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"children": [
+					{
+						"name": "Spiral Valley",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "bionisleg_ul",
+								"x": 387,
+								"y": 152,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Zax Guidepost",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "bionisleg_ul",
+								"x": 286,
+								"y": 47,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Bask Cave Passage",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "bionisleg_ul",
+								"x": 452,
+								"y": 297,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Observation Platform",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "bionisleg_ul",
+								"x": 153,
+								"y": 140,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Believers Paradise",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "bionisleg_ul",
+								"x": 481,
+								"y": 136,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Canyon Valencia",
+						"chest_unopened_img": "/images/mapicons/UM.png",
+						"chest_opened_img": "/images/mapicons/DeadUM.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$Level_77"],
+						"sections": [
+							{
+								"name": "Level 78",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "bionisleg_ul",
+								"x": 147,
+								"y": 152,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Night Cardamon",
+						"chest_unopened_img": "/images/mapicons/UM.png",
+						"chest_opened_img": "/images/mapicons/DeadUM.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$Level_18"],
+						"sections": [
+							{
+								"name": "Level 18",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "bionisleg_ul",
+								"x": 429,
+								"y": 249,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Trainer Harmelon",
+						"chest_unopened_img": "/images/mapicons/UM.png",
+						"chest_opened_img": "/images/mapicons/DeadUM.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$Level_15"],
+						"sections": [
+							{
+								"name": "Level 15",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "bionisleg_ul",
+								"x": 369,
+								"y": 59,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Immovable Gonzalez",
+						"chest_unopened_img": "/images/mapicons/UM.png",
+						"chest_opened_img": "/images/mapicons/DeadUM.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$Level_85"],
+						"sections": [
+							{
+								"name": "Level 90",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "bionisleg_ul",
+								"x": 375,
+								"y": 152,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
+					}
+				]
+			}
+		]
+	}
 ]

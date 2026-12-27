@@ -1,294 +1,270 @@
 [
-    {
-        "name": "alcamoth",
-        "chest_unopened_img": "/images/items/close.png",
-        "chest_opened_img": "/images/items/open.png",
-        "overlay_background": "#000000",
-        "access_rules": [
-            "$AlcamothAccess"
-        ],
-        "children": [
-            {
-                "name": "Collectopaedia",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Fruit",
-                        "chest_unopened_img": "/images/items/collectopaedia/Fruit.png",
-                        "chest_opened_img": "/images/items/collectopaedia/FruitDone.png",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Flower",
-                        "chest_unopened_img": "/images/items/collectopaedia/Flower.png",
-                        "chest_opened_img": "/images/items/collectopaedia/FlowerDone.png",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Strange",
-                        "chest_unopened_img": "/images/items/collectopaedia/Strange.png",
-                        "chest_opened_img": "/images/items/collectopaedia/StrangeDone.png",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "alcamoth_gf",
-                        "x": 20,
-                        "y": 15,
-                        "size": 20,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "alcamoth_1f",
-                        "x": 20,
-                        "y": 15,
-                        "size": 20,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    },
-                    {
-                        "map": "alcamoth_2f",
-                        "x": 20,
-                        "y": 15,
-                        "size": 20,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "gf",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "children": [
-                    {
-                        "name": "Main Entrance (Alcamoth)",
-                        "chest_unopened_img": "/images/mapicons/Landmark.png",
-                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                        "overlay_background": "#000000",
-                        "access_rules": [
-                            " "
-                        ],
-                        "sections": [
-                            {
-                                "name": "Landmark",
-                                "access_rules": [],
-                                "visibility_rules": [],
-                                "item_count": 1
-                            }
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "alcamoth_gf",
-                                "x": 34,
-                                "y": 443,
-                                "size": 10,
-                                "shape": "rect",
-                                "orientation": "north"
-                            }
-                        ]
-                    },
-                    {
-                        "name": "Fountain of Hope",
-                        "chest_unopened_img": "/images/mapicons/Landmark.png",
-                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                        "overlay_background": "#000000",
-                        "access_rules": [
-                            " "
-                        ],
-                        "sections": [
-                            {
-                                "name": "Landmark",
-                                "access_rules": [],
-                                "visibility_rules": [],
-                                "item_count": 1
-                            }
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "alcamoth_gf",
-                                "x": 263,
-                                "y": 631,
-                                "size": 10,
-                                "shape": "rect",
-                                "orientation": "north"
-                            }
-                        ]
-                    },
-                    {
-                        "name": "Fountain of Eternity",
-                        "chest_unopened_img": "/images/mapicons/Landmark.png",
-                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                        "overlay_background": "#000000",
-                        "access_rules": [
-                            " "
-                        ],
-                        "sections": [
-                            {
-                                "name": "Landmark",
-                                "access_rules": [],
-                                "visibility_rules": [],
-                                "item_count": 1
-                            }
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "alcamoth_gf",
-                                "x": 262,
-                                "y": 259,
-                                "size": 10,
-                                "shape": "rect",
-                                "orientation": "north"
-                            }
-                        ]
-                    }
-                ]
-            },
-            {
-                "name": "1f",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "children": [
-                    {
-                        "name": "Imperial Palace",
-                        "chest_unopened_img": "/images/mapicons/Landmark.png",
-                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                        "overlay_background": "#000000",
-                        "access_rules": [
-                            " "
-                        ],
-                        "sections": [
-                            {
-                                "name": "Landmark",
-                                "access_rules": [],
-                                "visibility_rules": [],
-                                "item_count": 1
-                            }
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "alcamoth_1f",
-                                "x": 318,
-                                "y": 397,
-                                "size": 10,
-                                "shape": "rect",
-                                "orientation": "north"
-                            }
-                        ]
-                    },
-                    {
-                        "name": "Ascension Hall",
-                        "chest_unopened_img": "/images/mapicons/Landmark.png",
-                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                        "overlay_background": "#000000",
-                        "access_rules": [
-                            " "
-                        ],
-                        "sections": [
-                            {
-                                "name": "Landmark",
-                                "access_rules": [],
-                                "visibility_rules": [],
-                                "item_count": 1
-                            }
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "alcamoth_1f",
-                                "x": 598,
-                                "y": 397,
-                                "size": 10,
-                                "shape": "rect",
-                                "orientation": "north"
-                            }
-                        ]
-                    }
-                ]
-            },
-            {
-                "name": "2f",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "children": [
-                    {
-                        "name": "Whitewing Palace",
-                        "chest_unopened_img": "/images/mapicons/Landmark.png",
-                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                        "overlay_background": "#000000",
-                        "access_rules": [
-                            " "
-                        ],
-                        "sections": [
-                            {
-                                "name": "Landmark",
-                                "access_rules": [],
-                                "visibility_rules": [],
-                                "item_count": 1
-                            }
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "alcamoth_2f",
-                                "x": 99,
-                                "y": 235,
-                                "size": 10,
-                                "shape": "rect",
-                                "orientation": "north"
-                            }
-                        ]
-                    },
-                    {
-                        "name": "Imperial Villa",
-                        "chest_unopened_img": "/images/mapicons/Landmark.png",
-                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                        "overlay_background": "#000000",
-                        "access_rules": [
-                            "$HighEntiaTombAccess"
-                        ],
-                        "sections": [
-                            {
-                                "name": "Landmark",
-                                "access_rules": [],
-                                "visibility_rules": [],
-                                "item_count": 1
-                            }
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "alcamoth_2f",
-                                "x": 305,
-                                "y": 162,
-                                "size": 10,
-                                "shape": "rect",
-                                "orientation": "north"
-                            }
-                        ]
-                    }
-                ]
-            }
-        ]
-    }
+	{
+		"name": "alcamoth",
+		"chest_unopened_img": "/images/items/close.png",
+		"chest_opened_img": "/images/items/open.png",
+		"overlay_background": "#000000",
+		"access_rules": ["$AlcamothAccess"],
+		"children": [
+			{
+				"name": "Collectopaedia",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Fruit",
+						"chest_unopened_img": "/images/items/collectopaedia/Fruit.png",
+						"chest_opened_img": "/images/items/collectopaedia/FruitDone.png",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					},
+					{
+						"name": "Flower",
+						"chest_unopened_img": "/images/items/collectopaedia/Flower.png",
+						"chest_opened_img": "/images/items/collectopaedia/FlowerDone.png",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					},
+					{
+						"name": "Strange",
+						"chest_unopened_img": "/images/items/collectopaedia/Strange.png",
+						"chest_opened_img": "/images/items/collectopaedia/StrangeDone.png",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "alcamoth_gf",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					},
+					{
+						"map": "alcamoth_1f",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					},
+					{
+						"map": "alcamoth_2f",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "gf",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"children": [
+					{
+						"name": "Main Entrance (Alcamoth)",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "alcamoth_gf",
+								"x": 34,
+								"y": 443,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Fountain of Hope",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "alcamoth_gf",
+								"x": 263,
+								"y": 631,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Fountain of Eternity",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "alcamoth_gf",
+								"x": 262,
+								"y": 259,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					}
+				]
+			},
+			{
+				"name": "1f",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"children": [
+					{
+						"name": "Imperial Palace",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "alcamoth_1f",
+								"x": 318,
+								"y": 397,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Ascension Hall",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "alcamoth_1f",
+								"x": 598,
+								"y": 397,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					}
+				]
+			},
+			{
+				"name": "2f",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"children": [
+					{
+						"name": "Whitewing Palace",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "alcamoth_2f",
+								"x": 99,
+								"y": 235,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Imperial Villa",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$HighEntiaTombAccess"],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "alcamoth_2f",
+								"x": 305,
+								"y": 162,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					}
+				]
+			}
+		]
+	}
 ]

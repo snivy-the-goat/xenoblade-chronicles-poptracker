@@ -174,22 +174,112 @@
         "img": "images/maps/FallenArm_UL.png"
     },
 	{
-		"name": "frontiervillage",
+		"name": "frontiervillage_b1f",
 		"location_size": 6,
 		"location_border_thickness": 1,
-		"img": "images/maps/FrontierVillage.png"
+		"img": "images/maps/FrontierVillage_B1F.png"
 	},
 	{
-		"name": "galahadfortress",
+		"name": "frontiervillage_gf",
 		"location_size": 6,
 		"location_border_thickness": 1,
-		"img": "images/maps/GalahadFortress.png"
+		"img": "images/maps/FrontierVillage_GF.png"
 	},
 	{
-		"name": "highentiatomb",
+		"name": "frontiervillage_1f",
 		"location_size": 6,
 		"location_border_thickness": 1,
-		"img": "images/maps/HighEntiaTomb.png"
+		"img": "images/maps/FrontierVillage_1F.png"
+	},
+	{
+		"name": "frontiervillage_2f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/FrontierVillage_2F.png"
+	},
+	{
+		"name": "frontiervillage_3f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/FrontierVillage_3F.png"
+	},
+	{
+		"name": "frontiervillage_4f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/FrontierVillage_4F.png"
+	},
+	{
+		"name": "frontiervillage_5f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/FrontierVillage_5F.png"
+	},
+	{
+		"name": "frontiervillage_6f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/FrontierVillage_6F.png"
+	},
+	{
+		"name": "frontiervillage_7f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/FrontierVillage_7F.png"
+	},
+	{
+		"name": "frontiervillage_8f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/FrontierVillage_8F.png"
+	},
+	{
+		"name": "galahadfortress_gf",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/GalahadFortress_GF.png"
+	},
+	{
+		"name": "galahadfortress_b1f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/GalahadFortress_B1F.png"
+	},
+	{
+		"name": "galahadfortress_b2f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/GalahadFortress_B2F.png"
+	},
+	{
+		"name": "galahadfortress_b3f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/GalahadFortress_B3F.png"
+	},
+	{
+		"name": "galahadfortress_b4f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/GalahadFortress_B4F.png"
+	},
+	{
+		"name": "highentiatomb_gf",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/HighEntiaTomb_GF.png"
+	},
+	{
+		"name": "highentiatomb_b1f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/HighEntiaTomb_B1F.png"
+	},
+	{
+		"name": "highentiatomb_b2f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/HighEntiaTomb_B2F.png"
 	},
 	{
 		"name": "maknaforest",
@@ -211,12 +301,6 @@
 	},
 	{
 		"name": "prisonisland",
-		"location_size": 6,
-		"location_border_thickness": 1,
-		"img": "images/maps/PrisonIsland.png"
-	},
-	{
-		"name": "prisonislandendgame",
 		"location_size": 6,
 		"location_border_thickness": 1,
 		"img": "images/maps/PrisonIslandEndGame.png"
@@ -250,17 +334,5 @@
 		"location_size": 6,
 		"location_border_thickness": 1,
 		"img": "images/maps/ValakMountain.png"
-	},
-	{
-		"name": "map",
-		"location_size": 6,
-		"location_border_thickness": 1,
-		"img": "images/maps/map.png"
-	},
-	{
-		"name": "map_2",
-		"location_size": 6,
-		"location_border_thickness": 1,
-		"img": "images/maps/map_2.png"
 	}
 ]

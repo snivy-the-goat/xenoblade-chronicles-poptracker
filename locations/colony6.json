@@ -1,299 +1,277 @@
 [
-    {
-        "name": "colony6",
-        "chest_unopened_img": "/images/items/close.png",
-        "chest_opened_img": "/images/items/open.png",
-        "overlay_background": "#000000",
-        "access_rules": [
-            "$Colony6Access"
-        ],
-        "children": [
-            {
-                "name": "Collectopaedia",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Flower",
-                        "chest_unopened_img": "/images/items/collectopaedia/Flower.png",
-                        "chest_opened_img": "/images/items/collectopaedia/FlowerDone.png",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Animal",
-                        "chest_unopened_img": "/images/items/collectopaedia/Animal.png",
-                        "chest_opened_img": "/images/items/collectopaedia/AnimalDone.png",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Strange",
-                        "chest_unopened_img": "/images/items/collectopaedia/Strange.png",
-                        "chest_opened_img": "/images/items/collectopaedia/StrangeDone.png",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "colony6",
-                        "x": 20,
-                        "y": 15,
-                        "size": 20,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Supply Road",
-                "chest_unopened_img": "/images/mapicons/Landmark.png",
-                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Landmark",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "colony6",
-                        "x": 426,
-                        "y": 86,
-                        "size": 10,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Watchpoint Junction",
-                "chest_unopened_img": "/images/mapicons/Landmark.png",
-                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Landmark",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "colony6",
-                        "x": 390,
-                        "y": 167,
-                        "size": 10,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Drainage Outlet",
-                "chest_unopened_img": "/images/mapicons/Landmark.png",
-                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Landmark",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "colony6",
-                        "x": 170,
-                        "y": 403,
-                        "size": 10,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Freight Road",
-                "chest_unopened_img": "/images/mapicons/Landmark.png",
-                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    "$EtherMineAccess"
-                ],
-                "sections": [
-                    {
-                        "name": "Landmark",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "colony6",
-                        "x": 148,
-                        "y": 685,
-                        "size": 10,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Misty Path",
-                "chest_unopened_img": "/images/mapicons/Landmark.png",
-                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    "$EtherMineAccess"
-                ],
-                "sections": [
-                    {
-                        "name": "Landmark",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "colony6",
-                        "x": 319,
-                        "y": 981,
-                        "size": 10,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Reconstruction HQ",
-                "chest_unopened_img": "/images/mapicons/Landmark.png",
-                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    "$SatorlMarshAccess"
-                ],
-                "sections": [
-                    {
-                        "name": "Landmark",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "colony6",
-                        "x": 74,
-                        "y": 549,
-                        "size": 10,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Main Entrance (Colony 6)",
-                "chest_unopened_img": "/images/mapicons/Landmark.png",
-                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    "$SatorlMarshAccess"
-                ],
-                "sections": [
-                    {
-                        "name": "Landmark",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "colony6",
-                        "x": 236,
-                        "y": 507,
-                        "size": 10,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Graceful Holand",
-                "chest_unopened_img": "/images/mapicons/UM.png",
-                "chest_opened_img": "/images/mapicons/DeadUM.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    "$Level_18"
-                ],
-                "sections": [
-                    {
-                        "name": "Level 19",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "colony6",
-                        "x": 220,
-                        "y": 320,
-                        "size": 10,
-                        "shape": "diamond",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Drifter Jutard",
-                "chest_unopened_img": "/images/mapicons/UM.png",
-                "chest_opened_img": "/images/mapicons/DeadUM.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    "$EtherMineAccess, $Level_22"
-                ],
-                "sections": [
-                    {
-                        "name": "Level 25",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "colony6",
-                        "x": 211,
-                        "y": 685,
-                        "size": 10,
-                        "shape": "diamond",
-                        "orientation": "north"
-                    }
-                ]
-            }
-        ]
-    }
+	{
+		"name": "colony6",
+		"chest_unopened_img": "/images/items/close.png",
+		"chest_opened_img": "/images/items/open.png",
+		"overlay_background": "#000000",
+		"access_rules": ["$Colony6Access"],
+		"children": [
+			{
+				"name": "Collectopaedia",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Flower",
+						"chest_unopened_img": "/images/items/collectopaedia/Flower.png",
+						"chest_opened_img": "/images/items/collectopaedia/FlowerDone.png",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					},
+					{
+						"name": "Animal",
+						"chest_unopened_img": "/images/items/collectopaedia/Animal.png",
+						"chest_opened_img": "/images/items/collectopaedia/AnimalDone.png",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					},
+					{
+						"name": "Strange",
+						"chest_unopened_img": "/images/items/collectopaedia/Strange.png",
+						"chest_opened_img": "/images/items/collectopaedia/StrangeDone.png",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "colony6",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Supply Road",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "colony6",
+						"x": 426,
+						"y": 86,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Watchpoint Junction",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "colony6",
+						"x": 390,
+						"y": 167,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Drainage Outlet",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "colony6",
+						"x": 170,
+						"y": 403,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Freight Road",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": ["$EtherMineAccess"],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "colony6",
+						"x": 148,
+						"y": 685,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Misty Path",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": ["$EtherMineAccess"],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "colony6",
+						"x": 319,
+						"y": 981,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Reconstruction HQ",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": ["$SatorlMarshAccess"],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "colony6",
+						"x": 74,
+						"y": 549,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Main Entrance (Colony 6)",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": ["$SatorlMarshAccess"],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "colony6",
+						"x": 236,
+						"y": 507,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Graceful Holand",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": ["$Level_18"],
+				"sections": [
+					{
+						"name": "Level 19",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "colony6",
+						"x": 220,
+						"y": 320,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Drifter Jutard",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": ["$EtherMineAccess, $Level_22"],
+				"sections": [
+					{
+						"name": "Level 25",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "colony6",
+						"x": 211,
+						"y": 685,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			}
+		]
+	}
 ]

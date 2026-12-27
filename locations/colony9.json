@@ -1,728 +1,676 @@
 [
-    {
-        "name": "colony9",
-        "chest_unopened_img": "/images/items/close.png",
-        "chest_opened_img": "/images/items/open.png",
-        "overlay_background": "#000000",
-        "access_rules": [
-            "$Colony9Access"
-        ],
-        "children": [
-            {
-                "name": "Collectopaedia",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Veg",
-                        "chest_unopened_img": "/images/items/collectopaedia/Veg.png",
-                        "chest_opened_img": "/images/items/collectopaedia/VegDone.png",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Fruit",
-                        "chest_unopened_img": "/images/items/collectopaedia/Fruit.png",
-                        "chest_opened_img": "/images/items/collectopaedia/FruitDone.png",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Flower",
-                        "chest_unopened_img": "/images/items/collectopaedia/Flower.png",
-                        "chest_opened_img": "/images/items/collectopaedia/FlowerDone.png",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Bug",
-                        "chest_unopened_img": "/images/items/collectopaedia/Bug.png",
-                        "chest_opened_img": "/images/items/collectopaedia/BugDone.png",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Parts",
-                        "chest_unopened_img": "/images/items/collectopaedia/Parts.png",
-                        "chest_opened_img": "/images/items/collectopaedia/PartsDone.png",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Strange",
-                        "chest_unopened_img": "/images/items/collectopaedia/Strange.png",
-                        "chest_opened_img": "/images/items/collectopaedia/StrangeDone.png",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "colony9",
-                        "x": 20,
-                        "y": 15,
-                        "size": 20,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Gem Mans Stall",
-                "chest_unopened_img": "/images/mapicons/Landmark.png",
-                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Landmark",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "colony9",
-                        "x": 476,
-                        "y": 296,
-                        "size": 10,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Mechon Wreckage Site",
-                "chest_unopened_img": "/images/mapicons/Landmark.png",
-                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Landmark",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "colony9",
-                        "x": 188,
-                        "y": 77,
-                        "size": 10,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Main Entrance (Colony 9)",
-                "chest_unopened_img": "/images/mapicons/Landmark.png",
-                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Landmark",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "colony9",
-                        "x": 383,
-                        "y": 358,
-                        "size": 10,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Ether Light",
-                "chest_unopened_img": "/images/mapicons/Landmark.png",
-                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Landmark",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "colony9",
-                        "x": 463,
-                        "y": 354,
-                        "size": 10,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Central Plaza",
-                "chest_unopened_img": "/images/mapicons/Landmark.png",
-                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Landmark",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "colony9",
-                        "x": 600,
-                        "y": 302,
-                        "size": 10,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Fortress Entrance",
-                "chest_unopened_img": "/images/mapicons/Landmark.png",
-                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Landmark",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "colony9",
-                        "x": 593,
-                        "y": 227,
-                        "size": 10,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Tranquil Square",
-                "chest_unopened_img": "/images/mapicons/Landmark.png",
-                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Landmark",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "colony9",
-                        "x": 540,
-                        "y": 441,
-                        "size": 10,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Outlook Park",
-                "chest_unopened_img": "/images/mapicons/Landmark.png",
-                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Landmark",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "colony9",
-                        "x": 440,
-                        "y": 556,
-                        "size": 10,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Tephra Cave Entrance",
-                "chest_unopened_img": "/images/mapicons/Landmark.png",
-                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Landmark",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "colony9",
-                        "x": 76,
-                        "y": 297,
-                        "size": 10,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Cylinder Hangar",
-                "chest_unopened_img": "/images/mapicons/Landmark.png",
-                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    "$TephraCaveAccess"
-                ],
-                "sections": [
-                    {
-                        "name": "Landmark",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "colony9",
-                        "x": 77,
-                        "y": 103,
-                        "size": 10,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Evil Rhangrot",
-                "chest_unopened_img": "/images/mapicons/UM.png",
-                "chest_opened_img": "/images/mapicons/DeadUM.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Level 6",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "colony9",
-                        "x": 203,
-                        "y": 498,
-                        "size": 10,
-                        "shape": "diamond",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Itinerant Dorothea",
-                "chest_unopened_img": "/images/mapicons/UM.png",
-                "chest_opened_img": "/images/mapicons/DeadUM.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Level 6",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "colony9",
-                        "x": 276,
-                        "y": 514,
-                        "size": 10,
-                        "shape": "diamond",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Impenetrable Redrob",
-                "chest_unopened_img": "/images/mapicons/UM.png",
-                "chest_opened_img": "/images/mapicons/DeadUM.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    "$Level_38"
-                ],
-                "sections": [
-                    {
-                        "name": "Level 38",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "colony9",
-                        "x": 778,
-                        "y": 548,
-                        "size": 10,
-                        "shape": "diamond",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Verdant Bluchal",
-                "chest_unopened_img": "/images/mapicons/UM.png",
-                "chest_opened_img": "/images/mapicons/DeadUM.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Level 5",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "colony9",
-                        "x": 377,
-                        "y": 238,
-                        "size": 10,
-                        "shape": "diamond",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Lake Magdalena",
-                "chest_unopened_img": "/images/mapicons/UM.png",
-                "chest_opened_img": "/images/mapicons/DeadUM.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Level 6",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "colony9",
-                        "x": 426,
-                        "y": 549,
-                        "size": 10,
-                        "shape": "diamond",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Gentle Mother Armu",
-                "chest_unopened_img": "/images/mapicons/UM.png",
-                "chest_opened_img": "/images/mapicons/DeadUM.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    "$Level_37"
-                ],
-                "sections": [
-                    {
-                        "name": "Level 37",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "colony9",
-                        "x": 919,
-                        "y": 283,
-                        "size": 10,
-                        "shape": "diamond",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Gentle Rodriguez",
-                "chest_unopened_img": "/images/mapicons/UM.png",
-                "chest_opened_img": "/images/mapicons/DeadUM.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    "$Level_38"
-                ],
-                "sections": [
-                    {
-                        "name": "Level 40",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "colony9",
-                        "x": 1006,
-                        "y": 158,
-                        "size": 10,
-                        "shape": "diamond",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Flailing Bracken",
-                "chest_unopened_img": "/images/mapicons/UM.png",
-                "chest_opened_img": "/images/mapicons/DeadUM.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    "$Level_70"
-                ],
-                "sections": [
-                    {
-                        "name": "Level 73",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "colony9",
-                        "x": 789,
-                        "y": 52,
-                        "size": 10,
-                        "shape": "diamond",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Roguish Frengel",
-                "chest_unopened_img": "/images/mapicons/UM.png",
-                "chest_opened_img": "/images/mapicons/DeadUM.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    "$Level_38"
-                ],
-                "sections": [
-                    {
-                        "name": "Level 39",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "colony9",
-                        "x": 201,
-                        "y": 407,
-                        "size": 10,
-                        "shape": "diamond",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Dark Murakmor",
-                "chest_unopened_img": "/images/mapicons/UM.png",
-                "chest_opened_img": "/images/mapicons/DeadUM.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    "$Level_18"
-                ],
-                "sections": [
-                    {
-                        "name": "Level 18",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "colony9",
-                        "x": 576,
-                        "y": 613,
-                        "size": 10,
-                        "shape": "diamond",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Lakebed Orthlus",
-                "chest_unopened_img": "/images/mapicons/UM.png",
-                "chest_opened_img": "/images/mapicons/DeadUM.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    "$Level_38"
-                ],
-                "sections": [
-                    {
-                        "name": "Level 40",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "colony9",
-                        "x": 821,
-                        "y": 348,
-                        "size": 10,
-                        "shape": "diamond",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Enchanting Grune",
-                "chest_unopened_img": "/images/mapicons/UM.png",
-                "chest_opened_img": "/images/mapicons/DeadUM.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    "$Level_10"
-                ],
-                "sections": [
-                    {
-                        "name": "Level 13",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "colony9",
-                        "x": 162,
-                        "y": 326,
-                        "size": 10,
-                        "shape": "diamond",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Speedy Ramshyde",
-                "chest_unopened_img": "/images/mapicons/UM.png",
-                "chest_opened_img": "/images/mapicons/DeadUM.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    "$Level_10"
-                ],
-                "sections": [
-                    {
-                        "name": "Level 10",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "colony9",
-                        "x": 286,
-                        "y": 541,
-                        "size": 10,
-                        "shape": "diamond",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Shadeless Matrix",
-                "chest_unopened_img": "/images/mapicons/UM.png",
-                "chest_opened_img": "/images/mapicons/DeadUM.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    "$Level_44"
-                ],
-                "sections": [
-                    {
-                        "name": "Level 44",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "colony9",
-                        "x": 206,
-                        "y": 395,
-                        "size": 10,
-                        "shape": "diamond",
-                        "orientation": "north"
-                    }
-                ]
-            }
-        ]
-    }
+	{
+		"name": "colony9",
+		"chest_unopened_img": "/images/items/close.png",
+		"chest_opened_img": "/images/items/open.png",
+		"overlay_background": "#000000",
+		"access_rules": ["$Colony9Access"],
+		"children": [
+			{
+				"name": "Collectopaedia",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Veg",
+						"chest_unopened_img": "/images/items/collectopaedia/Veg.png",
+						"chest_opened_img": "/images/items/collectopaedia/VegDone.png",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					},
+					{
+						"name": "Fruit",
+						"chest_unopened_img": "/images/items/collectopaedia/Fruit.png",
+						"chest_opened_img": "/images/items/collectopaedia/FruitDone.png",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					},
+					{
+						"name": "Flower",
+						"chest_unopened_img": "/images/items/collectopaedia/Flower.png",
+						"chest_opened_img": "/images/items/collectopaedia/FlowerDone.png",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					},
+					{
+						"name": "Bug",
+						"chest_unopened_img": "/images/items/collectopaedia/Bug.png",
+						"chest_opened_img": "/images/items/collectopaedia/BugDone.png",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					},
+					{
+						"name": "Parts",
+						"chest_unopened_img": "/images/items/collectopaedia/Parts.png",
+						"chest_opened_img": "/images/items/collectopaedia/PartsDone.png",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					},
+					{
+						"name": "Strange",
+						"chest_unopened_img": "/images/items/collectopaedia/Strange.png",
+						"chest_opened_img": "/images/items/collectopaedia/StrangeDone.png",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "colony9",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Gem Mans Stall",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "colony9",
+						"x": 476,
+						"y": 296,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Mechon Wreckage Site",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "colony9",
+						"x": 188,
+						"y": 77,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Main Entrance (Colony 9)",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "colony9",
+						"x": 383,
+						"y": 358,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Ether Light",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "colony9",
+						"x": 463,
+						"y": 354,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Central Plaza",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "colony9",
+						"x": 600,
+						"y": 302,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Fortress Entrance",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "colony9",
+						"x": 593,
+						"y": 227,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Tranquil Square",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "colony9",
+						"x": 540,
+						"y": 441,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Outlook Park",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "colony9",
+						"x": 440,
+						"y": 556,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Tephra Cave Entrance",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "colony9",
+						"x": 76,
+						"y": 297,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Cylinder Hangar",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": ["$TephraCaveAccess"],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "colony9",
+						"x": 77,
+						"y": 103,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Evil Rhangrot",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Level 6",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "colony9",
+						"x": 203,
+						"y": 498,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Itinerant Dorothea",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Level 6",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "colony9",
+						"x": 276,
+						"y": 514,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Impenetrable Redrob",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": ["$Level_38"],
+				"sections": [
+					{
+						"name": "Level 38",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "colony9",
+						"x": 778,
+						"y": 548,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Verdant Bluchal",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Level 5",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "colony9",
+						"x": 377,
+						"y": 238,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Lake Magdalena",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Level 6",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "colony9",
+						"x": 426,
+						"y": 549,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Gentle Mother Armu",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": ["$Level_37"],
+				"sections": [
+					{
+						"name": "Level 37",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "colony9",
+						"x": 919,
+						"y": 283,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Gentle Rodriguez",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": ["$Level_38"],
+				"sections": [
+					{
+						"name": "Level 40",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "colony9",
+						"x": 1006,
+						"y": 158,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Flailing Bracken",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": ["$Level_70"],
+				"sections": [
+					{
+						"name": "Level 73",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "colony9",
+						"x": 789,
+						"y": 52,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Roguish Frengel",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": ["$Level_38"],
+				"sections": [
+					{
+						"name": "Level 39",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "colony9",
+						"x": 201,
+						"y": 407,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Dark Murakmor",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": ["$Level_18"],
+				"sections": [
+					{
+						"name": "Level 18",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "colony9",
+						"x": 576,
+						"y": 613,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Lakebed Orthlus",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": ["$Level_38"],
+				"sections": [
+					{
+						"name": "Level 40",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "colony9",
+						"x": 821,
+						"y": 348,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Enchanting Grune",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": ["$Level_10"],
+				"sections": [
+					{
+						"name": "Level 13",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "colony9",
+						"x": 162,
+						"y": 326,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Speedy Ramshyde",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": ["$Level_10"],
+				"sections": [
+					{
+						"name": "Level 10",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "colony9",
+						"x": 286,
+						"y": 541,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Shadeless Matrix",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": ["$Level_44"],
+				"sections": [
+					{
+						"name": "Level 44",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "colony9",
+						"x": 206,
+						"y": 395,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			}
+		]
+	}
 ]
