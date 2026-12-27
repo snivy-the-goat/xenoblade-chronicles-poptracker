@@ -1,6 +1,7 @@
 require("scripts.autotracking.item_mapping")
 require("scripts.autotracking.location_mapping")
 require("scripts.autotracking.settings_mapping")
+require("scripts.autotracking.player_tracking")
 
 CUR_INDEX = -1
 --SLOT_DATA = nil
@@ -309,9 +310,10 @@ function OnClear(slot_data)
             table.insert(ALL_LOCATIONS, #ALL_LOCATIONS + 1, value)
         end
 
+        TRACKING_ID = "xenoblade_chronicles_poptracker_"..TEAM_NUMBER.."_"..PLAYER_ID
         HINTS_ID = "_read_hints_"..TEAM_NUMBER.."_"..PLAYER_ID
-        Archipelago:SetNotify({HINTS_ID})
-        Archipelago:Get({HINTS_ID})
+        Archipelago:SetNotify({TRACKING_ID, HINTS_ID})
+        Archipelago:Get({TRACKING_ID, HINTS_ID})
     end
     ScriptHost:AddOnFrameHandler("load handler", OnFrameHandler)
     MANUAL_CHECKED = true
@@ -463,7 +465,20 @@ end
 ---@param old_value table<integer, APHintMessage>
 function OnNotify(key, value, old_value)
     print("OnNotify", key, value, old_value)
-    if value ~= old_value and key == HINTS_ID then
+    if value == nil or value == old_value then
+        return
+    end
+
+    if key == TRACKING_ID and has("auto_tab") then
+        tabs = PLAYER_TRACKING[tostring(value)]
+        if tabs then
+            for i, tab in ipairs(tabs) do
+                Tracker:UiHint("ActivateTab", tab)
+            end
+        end
+    end
+
+    if key == HINTS_ID then
         Tracker.BulkUpdate = true
         for _, hint in ipairs(value) do
             if hint.finding_player == Archipelago.PlayerNumber then
