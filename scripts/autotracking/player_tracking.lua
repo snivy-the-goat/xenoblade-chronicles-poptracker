@@ -77,7 +77,7 @@ local data = {
     {"Prison Island", 5, {"Prison Island", "4F"}},
     {"Prison Island", 6, {"Prison Island", "5F"}},
     {"Prison Island", 7, {"Prison Island", "6F"}},
-    {"Memory Space", 1, {"Memory Space"}},
+    {"Memory Space", 1, {"Memory Space"}}
 }
 
 local function createTracking(area, floor_num, tab_path)
