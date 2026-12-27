@@ -442,7 +442,7 @@
 											"type": "canvas",
 											"width": 500,
 											"height": 246,
-											"margin": "0,0",
+											"margin": "1,5",
 											"content": [
 												{
 													"type": "item",
@@ -846,7 +846,7 @@
 											"type": "canvas",
 											"width": 500,
 											"height": 246,
-											"margin": "0,0",
+											"margin": "1,5",
 											"content": [
 												{
 													"type": "item",

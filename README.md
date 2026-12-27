@@ -29,11 +29,12 @@ Notes:
 ## Roadmap
 
 - [ ] Import Definitive Edition Map Images.
-  - [ ] Add Vertical Layout Logic.
+  - [X] Add Vertical Layout Logic.
+  - [ ] Resolve template conflicts between wii location placements and DE maps
 - [ ] Implement AP connection.
 - [ ] Copy world logic.
   - [X] Up to 0.1.X
-  - [ ] Up to 0.2.X
+  - [X] Up to 0.2.X
 - [ ] Full Map Coverage.
 - [ ] Implement Player location tracking.
 
