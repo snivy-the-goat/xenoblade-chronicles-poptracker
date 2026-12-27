@@ -497,19 +497,7 @@ end
 ---@param key string Name of the key that was used to send the message
 ---@param value table<integer, APHintMessage>
 function OnNotifyLaunch(key, value)
-    if key == HINTS_ID then
-        Tracker.BulkUpdate = true
-        for _, hint in ipairs(value) do
-            if hint.finding_player == Archipelago.PlayerNumber then
-                if hint.status == 0 then
-                    UpdateHints(hint.location, 100+hint.item_flags)
-                else
-                    UpdateHints(hint.location, hint.status)
-                end
-            end
-        end
-        Tracker.BulkUpdate = false
-    end
+    OnNotify(key, value, nil)
 end
 
 -------------------
