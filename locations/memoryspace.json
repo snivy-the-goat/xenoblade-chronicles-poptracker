@@ -24,7 +24,16 @@
                         "item_count": 1
                     }
                 ],
-                "map_locations": []
+                "map_locations": [
+                    {
+                        "map": "memoryspace",
+                        "x": 119,
+                        "y": 285,
+                        "size": 10,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
             },
             {
                 "name": "Jupiter",
@@ -42,7 +51,16 @@
                         "item_count": 1
                     }
                 ],
-                "map_locations": []
+                "map_locations": [
+                    {
+                        "map": "memoryspace",
+                        "x": 246,
+                        "y": 264,
+                        "size": 10,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
             },
             {
                 "name": "Mars",
@@ -60,7 +78,16 @@
                         "item_count": 1
                     }
                 ],
-                "map_locations": []
+                "map_locations": [
+                    {
+                        "map": "memoryspace",
+                        "x": 237,
+                        "y": 138,
+                        "size": 10,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
             },
             {
                 "name": "Moon",
@@ -78,7 +105,16 @@
                         "item_count": 1
                     }
                 ],
-                "map_locations": []
+                "map_locations": [
+                    {
+                        "map": "memoryspace",
+                        "x": 144,
+                        "y": 163,
+                        "size": 10,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
             },
             {
                 "name": "Sentient Genesis",
@@ -96,7 +132,16 @@
                         "item_count": 1
                     }
                 ],
-                "map_locations": []
+                "map_locations": [
+                    {
+                        "map": "memoryspace",
+                        "x": 183,
+                        "y": 194,
+                        "size": 10,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
             }
         ]
     }

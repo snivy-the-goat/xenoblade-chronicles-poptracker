@@ -33,7 +33,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "prisonisland_gf",
+                                "x": 447,
+                                "y": 52,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Prison Gate",
@@ -51,7 +60,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "prisonisland_gf",
+                                "x": 287,
+                                "y": 195,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     }
                 ]
             },
@@ -80,7 +98,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "prisonisland_6f",
+                                "x": 192,
+                                "y": 103,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     }
                 ]
             }

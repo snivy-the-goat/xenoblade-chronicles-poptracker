@@ -287,11 +287,47 @@
 		"location_border_thickness": 1,
 		"img": "images/maps/MaknaForest.png"
 	},
-	{
-		"name": "mechonisfield",
+    {
+		"name": "mechonisfield_b1f",
 		"location_size": 6,
 		"location_border_thickness": 1,
-		"img": "images/maps/MechonisField.png"
+		"img": "images/maps/MechonisField_B1F.png"
+	},
+	{
+		"name": "mechonisfield_gf",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/MechonisField_GF.png"
+	},
+	{
+		"name": "mechonisfield_1f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/MechonisField_1F.png"
+	},
+	{
+		"name": "mechonisfield_2f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/MechonisField_2F.png"
+	},
+	{
+		"name": "mechonisfield_3f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/MechonisField_3F.png"
+	},
+	{
+		"name": "mechonisfield_4f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/MechonisField_4F.png"
+	},
+	{
+		"name": "mechonisfield_5f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/MechonisField_5F.png"
 	},
 	{
 		"name": "memoryspace",
@@ -300,10 +336,46 @@
 		"img": "images/maps/MemorySpace.png"
 	},
 	{
-		"name": "prisonisland",
+		"name": "prisonisland_gf",
 		"location_size": 6,
 		"location_border_thickness": 1,
-		"img": "images/maps/PrisonIslandEndGame.png"
+		"img": "images/maps/PrisonIsland_gf.png"
+	},
+    {
+		"name": "prisonisland_1f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/PrisonIsland_1F.png"
+	},
+	{
+		"name": "prisonisland_2f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/PrisonIsland_2F.png"
+	},
+	{
+		"name": "prisonisland_3f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/PrisonIsland_3F.png"
+	},
+	{
+		"name": "prisonisland_4f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/PrisonIsland_4F.png"
+	},
+	{
+		"name": "prisonisland_5f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/PrisonIsland_5F.png"
+	},
+	{
+		"name": "prisonisland_6f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/PrisonIsland_6F.png"
 	},
 	{
 		"name": "satorlmarsh",

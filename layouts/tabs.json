@@ -334,8 +334,58 @@
 			{
 				"title": "Mechonis Field",
 				"content": {
-					"type": "map",
-					"maps": ["mechonisfield"]
+					"type": "tabbed",
+					"tabs": [
+						{
+							"title": "B1F",
+							"content": {
+								"type": "map",
+								"maps": ["mechonisfield_b1f"]
+							}
+						},
+						{
+							"title": "GF",
+							"content": {
+								"type": "map",
+								"maps": ["mechonisfield_gf"]
+							}
+						},
+						{
+							"title": "1F",
+							"content": {
+								"type": "map",
+								"maps": ["mechonisfield_1f"]
+							}
+						},
+						{
+							"title": "2F",
+							"content": {
+								"type": "map",
+								"maps": ["mechonisfield_2f"]
+							}
+						},
+						{
+							"title": "3F",
+							"content": {
+								"type": "map",
+								"maps": ["mechonisfield_3f"]
+							}
+						},
+						{
+							"title": "4F",
+							"content": {
+								"type": "map",
+								"maps": ["mechonisfield_4f"]
+							}
+						},
+						{
+							"title": "5F",
+							"content": {
+								"type": "map",
+								"maps": ["mechonisfield_5f"]
+							}
+                        }
+					]
 				}
 			},
 			{
@@ -456,8 +506,59 @@
 			{
 				"title": "Prison Island",
 				"content": {
-					"type": "map",
-					"maps": ["prisonisland"]
+					"type": "tabbed",
+					"tabs": [
+
+						{
+							"title": "GF",
+							"content": {
+								"type": "map",
+								"maps": ["prisonisland_gf"]
+							}
+						},
+						{
+							"title": "1F",
+							"content": {
+								"type": "map",
+								"maps": ["prisonisland_1f"]
+							}
+						},
+						{
+							"title": "2F",
+							"content": {
+								"type": "map",
+								"maps": ["prisonisland_2f"]
+							}
+						},
+						{
+							"title": "3F",
+							"content": {
+								"type": "map",
+								"maps": ["prisonisland_3f"]
+							}
+						},
+						{
+							"title": "4F",
+							"content": {
+								"type": "map",
+								"maps": ["prisonisland_4f"]
+							}
+						},
+						{
+							"title": "5F",
+							"content": {
+								"type": "map",
+								"maps": ["prisonisland_5f"]
+							}
+						},
+						{
+							"title": "6F",
+							"content": {
+								"type": "map",
+								"maps": ["prisonisland_6f"]
+							}
+						}
+                    ]
 				}
 			},
 			{

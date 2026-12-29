@@ -13,56 +13,104 @@
 				"sections": [
 					{
 						"name": "Fruit",
-						"chest_unopened_img": "/images/items/collectopaedia/Fruit.png",
-						"chest_opened_img": "/images/items/collectopaedia/FruitDone.png",
 						"access_rules": [],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Fruit.png",
+						"chest_opened_img": "/images/items/collectopaedia/FruitDone.png",
 						"item_count": 1
 					},
 					{
 						"name": "Animal",
-						"chest_unopened_img": "/images/items/collectopaedia/Animal.png",
-						"chest_opened_img": "/images/items/collectopaedia/AnimalDone.png",
 						"access_rules": [],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Animal.png",
+						"chest_opened_img": "/images/items/collectopaedia/AnimalDone.png",
 						"item_count": 1
 					},
 					{
 						"name": "Bug",
-						"chest_unopened_img": "/images/items/collectopaedia/Bug.png",
-						"chest_opened_img": "/images/items/collectopaedia/BugDone.png",
 						"access_rules": [],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Bug.png",
+						"chest_opened_img": "/images/items/collectopaedia/BugDone.png",
 						"item_count": 1
 					},
 					{
 						"name": "Nature",
-						"chest_unopened_img": "/images/items/collectopaedia/Nature.png",
-						"chest_opened_img": "/images/items/collectopaedia/NatureDone.png",
 						"access_rules": [],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Nature.png",
+						"chest_opened_img": "/images/items/collectopaedia/NatureDone.png",
 						"item_count": 1
 					},
 					{
 						"name": "Parts",
-						"chest_unopened_img": "/images/items/collectopaedia/Parts.png",
-						"chest_opened_img": "/images/items/collectopaedia/PartsDone.png",
 						"access_rules": [],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Parts.png",
+						"chest_opened_img": "/images/items/collectopaedia/PartsDone.png",
 						"item_count": 1
 					},
 					{
 						"name": "Strange",
-						"chest_unopened_img": "/images/items/collectopaedia/Strange.png",
-						"chest_opened_img": "/images/items/collectopaedia/StrangeDone.png",
 						"access_rules": [],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Strange.png",
+						"chest_opened_img": "/images/items/collectopaedia/StrangeDone.png",
 						"item_count": 1
 					}
 				],
 				"map_locations": [
 					{
-						"map": "prisonisland",
+						"map": "prisonisland_gf",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					},
+					{
+						"map": "prisonisland_1f",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					},
+					{
+						"map": "prisonisland_2f",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					},
+					{
+						"map": "prisonisland_3f",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					},
+					{
+						"map": "prisonisland_4f",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					},
+					{
+						"map": "prisonisland_5f",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					},
+					{
+						"map": "prisonisland_6f",
 						"x": 20,
 						"y": 15,
 						"size": 15,
@@ -92,7 +140,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "prisonisland_gf",
+								"x": 380,
+								"y": 195,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Prison Gate (Sunken)",
@@ -108,7 +165,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "prisonisland_gf",
+								"x": 312,
+								"y": 195,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Abnormal Clone Barg",
@@ -124,7 +190,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "prisonisland_gf",
+								"x": 147,
+								"y": 264,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Majestic Clone Barg",
@@ -140,7 +215,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "prisonisland_gf",
+								"x": 232,
+								"y": 126,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Ageless Moabit",
@@ -156,7 +240,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "prisonisland_gf",
+								"x": 448,
+								"y": 50,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
 					}
 				]
 			},
@@ -181,7 +274,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "prisonisland_1f",
+								"x": 119,
+								"y": 170,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Cold Ageshu",
@@ -197,7 +299,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "prisonisland_1f",
+								"x": 196,
+								"y": 213,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Inferno Heinrich",
@@ -213,7 +324,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "prisonisland_1f",
+								"x": 195,
+								"y": 130,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
 					}
 				]
 			},
@@ -238,7 +358,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "prisonisland_3f",
+								"x": 151,
+								"y": 170,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
 					}
 				]
 			},
@@ -263,7 +392,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "prisonisland_4f",
+								"x": 209,
+								"y": 408,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
 					}
 				]
 			},
@@ -288,7 +426,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "prisonisland_5f",
+								"x": 288,
+								"y": 112,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Masterful Gigapur",
@@ -304,7 +451,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "prisonisland_5f",
+								"x": 110,
+								"y": 399,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
 					}
 				]
 			},
@@ -329,7 +485,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "prisonisland_6f",
+								"x": 217,
+								"y": 103,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
 					}
 				]
 			}

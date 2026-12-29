@@ -1,395 +1,637 @@
 [
-	{
-		"name": "mechonisfield",
-		"chest_unopened_img": "/images/items/close.png",
-		"chest_opened_img": "/images/items/open.png",
-		"overlay_background": "#000000",
-		"access_rules": ["$MechonisFieldAccess"],
-		"children": [
-			{
-				"name": "Collectopaedia",
-				"overlay_background": "#000000",
-				"access_rules": [" "],
-				"sections": [
-					{
-						"name": "Veg",
-						"chest_unopened_img": "/images/items/collectopaedia/Veg.png",
-						"chest_opened_img": "/images/items/collectopaedia/VegDone.png",
-						"access_rules": [],
-						"visibility_rules": [],
-						"item_count": 1
-					},
-					{
-						"name": "Flower",
-						"chest_unopened_img": "/images/items/collectopaedia/Flower.png",
-						"chest_opened_img": "/images/items/collectopaedia/FlowerDone.png",
-						"access_rules": [],
-						"visibility_rules": [],
-						"item_count": 1
-					},
-					{
-						"name": "Bug",
-						"chest_unopened_img": "/images/items/collectopaedia/Bug.png",
-						"chest_opened_img": "/images/items/collectopaedia/BugDone.png",
-						"access_rules": [],
-						"visibility_rules": [],
-						"item_count": 1
-					},
-					{
-						"name": "Nature",
-						"chest_unopened_img": "/images/items/collectopaedia/Nature.png",
-						"chest_opened_img": "/images/items/collectopaedia/NatureDone.png",
-						"access_rules": [],
-						"visibility_rules": [],
-						"item_count": 1
-					},
-					{
-						"name": "Parts",
-						"chest_unopened_img": "/images/items/collectopaedia/Parts.png",
-						"chest_opened_img": "/images/items/collectopaedia/PartsDone.png",
-						"access_rules": [],
-						"visibility_rules": [],
-						"item_count": 1
-					},
-					{
-						"name": "Strange",
-						"chest_unopened_img": "/images/items/collectopaedia/Strange.png",
-						"chest_opened_img": "/images/items/collectopaedia/StrangeDone.png",
-						"access_rules": [],
-						"visibility_rules": [],
-						"item_count": 1
-					}
-				],
-				"map_locations": [
-					{
-						"map": "mechonisfield",
-						"x": 20,
-						"y": 15,
-						"size": 15,
-						"shape": "trapezoid",
-						"orientation": "north"
-					}
-				]
-			},
-			{
-				"name": "bf1",
-				"chest_unopened_img": "/images/items/close.png",
-				"chest_opened_img": "/images/items/open.png",
-				"overlay_background": "#000000",
-				"access_rules": [" "],
-				"children": [
-					{
-						"name": "Commander Oracion",
-						"chest_unopened_img": "/images/mapicons/UM.png",
-						"chest_opened_img": "/images/mapicons/DeadUM.png",
-						"overlay_background": "#000000",
-						"access_rules": ["$Level_61"],
-						"sections": [
-							{
-								"name": "Level 61",
-								"access_rules": [],
-								"visibility_rules": [],
-								"item_count": 1
-							}
-						],
-						"map_locations": []
-					}
-				]
-			},
-			{
-				"name": "gf",
-				"chest_unopened_img": "/images/items/close.png",
-				"chest_opened_img": "/images/items/open.png",
-				"overlay_background": "#000000",
-				"access_rules": [" "],
-				"children": [
-					{
-						"name": "Left Leg Cooling Outlet",
-						"chest_unopened_img": "/images/mapicons/Landmark.png",
-						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
-						"overlay_background": "#000000",
-						"access_rules": [" "],
-						"sections": [
-							{
-								"name": "Landmark",
-								"access_rules": [],
-								"visibility_rules": [],
-								"item_count": 1
-							}
-						],
-						"map_locations": []
-					},
-					{
-						"name": "GF Main Power Switch",
-						"chest_unopened_img": "/images/mapicons/Landmark.png",
-						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
-						"overlay_background": "#000000",
-						"access_rules": [" "],
-						"sections": [
-							{
-								"name": "Landmark",
-								"access_rules": [],
-								"visibility_rules": [],
-								"item_count": 1
-							}
-						],
-						"map_locations": []
-					}
-				]
-			},
-			{
-				"name": "1f",
-				"chest_unopened_img": "/images/items/close.png",
-				"chest_opened_img": "/images/items/open.png",
-				"overlay_background": "#000000",
-				"access_rules": [" "],
-				"children": [
-					{
-						"name": "1F Main Power Switch",
-						"chest_unopened_img": "/images/mapicons/Landmark.png",
-						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
-						"overlay_background": "#000000",
-						"access_rules": [" "],
-						"sections": [
-							{
-								"name": "Landmark",
-								"access_rules": [],
-								"visibility_rules": [],
-								"item_count": 1
-							}
-						],
-						"map_locations": []
-					}
-				]
-			},
-			{
-				"name": "2f",
-				"chest_unopened_img": "/images/items/close.png",
-				"chest_opened_img": "/images/items/open.png",
-				"overlay_background": "#000000",
-				"access_rules": [" "],
-				"children": [
-					{
-						"name": "Destroyer Salvacion",
-						"chest_unopened_img": "/images/mapicons/UM.png",
-						"chest_opened_img": "/images/mapicons/DeadUM.png",
-						"overlay_background": "#000000",
-						"access_rules": ["$Level_57"],
-						"sections": [
-							{
-								"name": "Level 59",
-								"access_rules": [],
-								"visibility_rules": [],
-								"item_count": 1
-							}
-						],
-						"map_locations": []
-					}
-				]
-			},
-			{
-				"name": "3f",
-				"chest_unopened_img": "/images/items/close.png",
-				"chest_opened_img": "/images/items/open.png",
-				"overlay_background": "#000000",
-				"access_rules": [" "],
-				"children": [
-					{
-						"name": "3F Main Power Switch",
-						"chest_unopened_img": "/images/mapicons/Landmark.png",
-						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
-						"overlay_background": "#000000",
-						"access_rules": [" "],
-						"sections": [
-							{
-								"name": "Landmark",
-								"access_rules": [],
-								"visibility_rules": [],
-								"item_count": 1
-							}
-						],
-						"map_locations": []
-					},
-					{
-						"name": "Lower Bulkhead Bridge",
-						"chest_unopened_img": "/images/mapicons/Landmark.png",
-						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
-						"overlay_background": "#000000",
-						"access_rules": [" "],
-						"sections": [
-							{
-								"name": "Landmark",
-								"access_rules": [],
-								"visibility_rules": [],
-								"item_count": 1
-							}
-						],
-						"map_locations": []
-					},
-					{
-						"name": "Amorous Arca",
-						"chest_unopened_img": "/images/mapicons/UM.png",
-						"chest_opened_img": "/images/mapicons/DeadUM.png",
-						"overlay_background": "#000000",
-						"access_rules": ["$Level_57"],
-						"sections": [
-							{
-								"name": "Level 57",
-								"access_rules": [],
-								"visibility_rules": [],
-								"item_count": 1
-							}
-						],
-						"map_locations": []
-					}
-				]
-			},
-			{
-				"name": "4f",
-				"chest_unopened_img": "/images/items/close.png",
-				"chest_opened_img": "/images/items/open.png",
-				"overlay_background": "#000000",
-				"access_rules": [" "],
-				"children": [
-					{
-						"name": "Upper Bulkhead Bridge",
-						"chest_unopened_img": "/images/mapicons/Landmark.png",
-						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
-						"overlay_background": "#000000",
-						"access_rules": [" "],
-						"sections": [
-							{
-								"name": "Landmark",
-								"access_rules": [],
-								"visibility_rules": [],
-								"item_count": 1
-							}
-						],
-						"map_locations": []
-					},
-					{
-						"name": "4F Main Power Switch",
-						"chest_unopened_img": "/images/mapicons/Landmark.png",
-						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
-						"overlay_background": "#000000",
-						"access_rules": [" "],
-						"sections": [
-							{
-								"name": "Landmark",
-								"access_rules": [],
-								"visibility_rules": [],
-								"item_count": 1
-							}
-						],
-						"map_locations": []
-					},
-					{
-						"name": "Great Battle Scar",
-						"chest_unopened_img": "/images/mapicons/Landmark.png",
-						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
-						"overlay_background": "#000000",
-						"access_rules": [" "],
-						"sections": [
-							{
-								"name": "Landmark",
-								"access_rules": [],
-								"visibility_rules": [],
-								"item_count": 1
-							}
-						],
-						"map_locations": []
-					},
-					{
-						"name": "Machina Refuge",
-						"chest_unopened_img": "/images/mapicons/Landmark.png",
-						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
-						"overlay_background": "#000000",
-						"access_rules": [" "],
-						"sections": [
-							{
-								"name": "Landmark",
-								"access_rules": [],
-								"visibility_rules": [],
-								"item_count": 1
-							}
-						],
-						"map_locations": []
-					},
-					{
-						"name": "Revolutionary Bifrons",
-						"chest_unopened_img": "/images/mapicons/UM.png",
-						"chest_opened_img": "/images/mapicons/DeadUM.png",
-						"overlay_background": "#000000",
-						"access_rules": ["$Level_57"],
-						"sections": [
-							{
-								"name": "Level 60",
-								"access_rules": [],
-								"visibility_rules": [],
-								"item_count": 1
-							}
-						],
-						"map_locations": []
-					},
-					{
-						"name": "Infernal Crocell",
-						"chest_unopened_img": "/images/mapicons/UM.png",
-						"chest_opened_img": "/images/mapicons/DeadUM.png",
-						"overlay_background": "#000000",
-						"access_rules": ["$Level_57"],
-						"sections": [
-							{
-								"name": "Level 58",
-								"access_rules": [],
-								"visibility_rules": [],
-								"item_count": 1
-							}
-						],
-						"map_locations": []
-					}
-				]
-			},
-			{
-				"name": "5f",
-				"chest_unopened_img": "/images/items/close.png",
-				"chest_opened_img": "/images/items/open.png",
-				"overlay_background": "#000000",
-				"access_rules": [" "],
-				"children": [
-					{
-						"name": "1st Zebrai Bulkhead",
-						"chest_unopened_img": "/images/mapicons/Landmark.png",
-						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
-						"overlay_background": "#000000",
-						"access_rules": [" "],
-						"sections": [
-							{
-								"name": "Landmark",
-								"access_rules": [],
-								"visibility_rules": [],
-								"item_count": 1
-							}
-						],
-						"map_locations": []
-					},
-					{
-						"name": "2nd Gamalt Bulkhead",
-						"chest_unopened_img": "/images/mapicons/Landmark.png",
-						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
-						"overlay_background": "#000000",
-						"access_rules": [" "],
-						"sections": [
-							{
-								"name": "Landmark",
-								"access_rules": [],
-								"visibility_rules": [],
-								"item_count": 1
-							}
-						],
-						"map_locations": []
-					}
-				]
-			}
-		]
-	}
+    {
+        "name": "mechonisfield",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+            "$MechonisFieldAccess"
+        ],
+        "children": [
+            {
+                "name": "Collectopaedia",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Veg",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "chest_unopened_img": "/images/items/collectopaedia/Veg.png",
+                        "chest_opened_img": "/images/items/collectopaedia/VegDone.png",
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Flower",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "chest_unopened_img": "/images/items/collectopaedia/Flower.png",
+                        "chest_opened_img": "/images/items/collectopaedia/FlowerDone.png",
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Bug",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "chest_unopened_img": "/images/items/collectopaedia/Bug.png",
+                        "chest_opened_img": "/images/items/collectopaedia/BugDone.png",
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Nature",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "chest_unopened_img": "/images/items/collectopaedia/Nature.png",
+                        "chest_opened_img": "/images/items/collectopaedia/NatureDone.png",
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Parts",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "chest_unopened_img": "/images/items/collectopaedia/Parts.png",
+                        "chest_opened_img": "/images/items/collectopaedia/PartsDone.png",
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Strange",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "chest_unopened_img": "/images/items/collectopaedia/Strange.png",
+                        "chest_opened_img": "/images/items/collectopaedia/StrangeDone.png",
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "mechonisfield_b1f",
+                        "x": 20,
+                        "y": 15,
+                        "size": 15,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "mechonisfield_gf",
+                        "x": 20,
+                        "y": 15,
+                        "size": 15,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "mechonisfield_1f",
+                        "x": 20,
+                        "y": 15,
+                        "size": 15,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "mechonisfield_2f",
+                        "x": 20,
+                        "y": 15,
+                        "size": 15,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "mechonisfield_3f",
+                        "x": 20,
+                        "y": 15,
+                        "size": 15,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "mechonisfield_4f",
+                        "x": 20,
+                        "y": 15,
+                        "size": 15,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    },
+                    {
+                        "map": "mechonisfield_5f",
+                        "x": 20,
+                        "y": 15,
+                        "size": 15,
+                        "shape": "trapezoid",
+                        "orientation": "north"
+                    }
+                ]
+            },
+            {
+                "name": "bf1",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "children": [
+                    {
+                        "name": "Commander Oracion",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
+                        "overlay_background": "#000000",
+                        "access_rules": [
+                            "$Level_61"
+                        ],
+                        "sections": [
+                            {
+                                "name": "Level 61",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "mechonisfield_b1f",
+                                "x": 161,
+                                "y": 351,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "gf",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "children": [
+                    {
+                        "name": "Left Leg Cooling Outlet",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
+                        "overlay_background": "#000000",
+                        "access_rules": [
+                            " "
+                        ],
+                        "sections": [
+                            {
+                                "name": "Landmark",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "mechonisfield_gf",
+                                "x": 301,
+                                "y": 54,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "GF Main Power Switch",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
+                        "overlay_background": "#000000",
+                        "access_rules": [
+                            " "
+                        ],
+                        "sections": [
+                            {
+                                "name": "Landmark",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "mechonisfield_gf",
+                                "x": 116,
+                                "y": 250,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "1f",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "children": [
+                    {
+                        "name": "1F Main Power Switch",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
+                        "overlay_background": "#000000",
+                        "access_rules": [
+                            " "
+                        ],
+                        "sections": [
+                            {
+                                "name": "Landmark",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "mechonisfield_1f",
+                                "x": 127,
+                                "y": 180,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "2f",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "children": [
+                    {
+                        "name": "Destroyer Salvacion",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
+                        "overlay_background": "#000000",
+                        "access_rules": [
+                            "$Level_57"
+                        ],
+                        "sections": [
+                            {
+                                "name": "Level 59",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "mechonisfield_2f",
+                                "x": 140,
+                                "y": 86,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "3f",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "children": [
+                    {
+                        "name": "3F Main Power Switch",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
+                        "overlay_background": "#000000",
+                        "access_rules": [
+                            " "
+                        ],
+                        "sections": [
+                            {
+                                "name": "Landmark",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "mechonisfield_3f",
+                                "x": 87,
+                                "y": 121,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Lower Bulkhead Bridge",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
+                        "overlay_background": "#000000",
+                        "access_rules": [
+                            " "
+                        ],
+                        "sections": [
+                            {
+                                "name": "Landmark",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "mechonisfield_3f",
+                                "x": 168,
+                                "y": 121,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Amorous Arca",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
+                        "overlay_background": "#000000",
+                        "access_rules": [
+                            "$Level_57"
+                        ],
+                        "sections": [
+                            {
+                                "name": "Level 57",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "mechonisfield_3f",
+                                "x": 74,
+                                "y": 119,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "4f",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "children": [
+                    {
+                        "name": "Upper Bulkhead Bridge",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
+                        "overlay_background": "#000000",
+                        "access_rules": [
+                            " "
+                        ],
+                        "sections": [
+                            {
+                                "name": "Landmark",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "mechonisfield_4f",
+                                "x": 414,
+                                "y": 260,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "4F Main Power Switch",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
+                        "overlay_background": "#000000",
+                        "access_rules": [
+                            " "
+                        ],
+                        "sections": [
+                            {
+                                "name": "Landmark",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "mechonisfield_4f",
+                                "x": 213,
+                                "y": 259,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Great Battle Scar",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
+                        "overlay_background": "#000000",
+                        "access_rules": [
+                            " "
+                        ],
+                        "sections": [
+                            {
+                                "name": "Landmark",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "mechonisfield_4f",
+                                "x": 409,
+                                "y": 146,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Machina Refuge",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
+                        "overlay_background": "#000000",
+                        "access_rules": [
+                            " "
+                        ],
+                        "sections": [
+                            {
+                                "name": "Landmark",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "mechonisfield_4f",
+                                "x": 362,
+                                "y": 72,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Revolutionary Bifrons",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
+                        "overlay_background": "#000000",
+                        "access_rules": [
+                            "$Level_57"
+                        ],
+                        "sections": [
+                            {
+                                "name": "Level 60",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "mechonisfield_4f",
+                                "x": 242,
+                                "y": 234,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Infernal Crocell",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
+                        "overlay_background": "#000000",
+                        "access_rules": [
+                            "$Level_57"
+                        ],
+                        "sections": [
+                            {
+                                "name": "Level 58",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "mechonisfield_4f",
+                                "x": 307,
+                                "y": 285,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "5f",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "children": [
+                    {
+                        "name": "1st Zebrai Bulkhead",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
+                        "overlay_background": "#000000",
+                        "access_rules": [
+                            " "
+                        ],
+                        "sections": [
+                            {
+                                "name": "Landmark",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "mechonisfield_5f",
+                                "x": 149,
+                                "y": 232,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    },
+                    {
+                        "name": "2nd Gamalt Bulkhead",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
+                        "overlay_background": "#000000",
+                        "access_rules": [
+                            " "
+                        ],
+                        "sections": [
+                            {
+                                "name": "Landmark",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "mechonisfield_5f",
+                                "x": 148,
+                                "y": 687,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
 ]
