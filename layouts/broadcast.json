@@ -6,18 +6,7 @@
         "content": [
             {
                 "type": "layout",
-                "key": "recent_items"
-            },
-            {
-                "type": "array",
-                "orientation": "vertical",
-                "margin": "0,0",
-                "content": [
-                    {
-                        "type": "layout",
-                        "key": "shared_item_grid_vertical"
-                    }
-                ]
+                "key": "key_items"
             }
         ]
     }
