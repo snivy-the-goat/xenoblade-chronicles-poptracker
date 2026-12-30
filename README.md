@@ -6,37 +6,38 @@ This is a [PopTracker](https://github.com/black-sliver/PopTracker) pack for [Xen
 
 ### Known Issues
 
-- it's not implemented, the dev should probably do that smh
+- Changing the goal mode in the tracker does nothing.
 
 ### How to Report a Bug
 
 If there are any bugs encountered, please make a detailed issue on this repository (images are very helpful!) and ping me @snivy_the_goat on Discord in either the [AP Thread](https://discord.com/channels/731205301247803413/1375655446311866408) or [PopTracker Server](https://discord.com/channels/937157230963339364/937163388222599199) with a link to the issue.
 
-If I don't reply or forget about the issue (both are equally likely), feel free to ping me again (I usually deserve it). DMs about this tracker *will* be ignored unless I specifically as for a DM.
+If I don't reply or forget about the issue (both are equally likely), feel free to ping me again. DMs about this tracker _will_ be ignored unless I specifically ask for a DM.
 
 ## Compatibility Chart
 
 | apworld version | pack version |
 | :-------------: | :----------: |
 |      0.2.X      |    0.1.X     |
-| 0.1.X | UNSUPPORTED |
+|      0.1.X      | UNSUPPORTED  |
 
 A new row will be added to this chart every time a new apworld version requires a new pack version.
 
 Notes:
-- 0.1.X predates the release of this package. While it *theoretically* should be not cause issues, if problems arise with APWorld 0.1.X, they will not be resolved.
+
+- 0.1.X predates the release of this package. Due to changes in the items in 0.2.0, packs will _not_ work on AP connection to 0.1.X games.
+- APWorld updates will lead to new pack updates, but pack updates can happen independent of APWorld updates. Keep an eye on this chart to know what pack versions are needed when!
 
 ## Roadmap
 
-- [ ] Import Definitive Edition Map Images.
-  - [X] Add Vertical Layout Logic.
+- [ ] Import Definitive Edition Map Images
   - [ ] Resolve template conflicts between wii location placements and DE maps
-- [ ] Implement AP connection.
-- [ ] Copy world logic.
-  - [X] Up to 0.1.X
-  - [X] Up to 0.2.X
-- [ ] Full Map Coverage.
-- [ ] Implement Player location tracking.
+- [ ] Hide checks based on goal mode
+  - [ ] Add pack settings for sanities, and hide disabled sanities
+- [ ] Copy world logic
+  - [x] Up to 0.1.X
+  - [x] Up to 0.2.X
+  - [ ] Up to 0.3.X
 
 ## AI Disclosure
 
@@ -66,8 +67,8 @@ PRs and bug fixes are very welcome, and accepted contributors get added to [Cred
 Thank you so much to the following people for help!
 
 - [@WillBAnders](https://github.com/WillBAnders) for making the Xenoblade Chronicles APWorld!
-- @sparnova on Discord for editing the images to fit my aspirations and being my rubber duck during development!
-- [@skipperki1](https://github.com/skipperki1) for making the Xenoblade Chronicles Manual PopTracker pack, where the [Wii images](./images/) come from!
+- @sparnova on Discord for editing the map images to fit our aspirations and being my rubber duck during development!
+- [@skipperki1](https://github.com/skipperki1) for making the Xenoblade Chronicles Manual PopTracker pack, where the images are based off, and for providing support during development!
 - [Xenoblade Fandom Wiki](https://xenoblade.fandom.com/wiki/Xenoblade_Wiki) for:
   - [DE Map Images](./var_DEMaps/images/maps/)
 - Other pack devs for helping me create this one! We help each other just by making packs :)
@@ -77,7 +78,3 @@ Thank you so much to the following people for help!
 Original code and configuration in this repository are licensed under the [MIT License](LICENSE).
 
 This does not grant rights to third-party assets—such as Xenoblade Chronicles trademarks/artwork or sprites/icons from other packs—which remain subject to their respective owners and terms.
-
-# Development Status
-
-I am writing everything from scratch, so future additions are implemented easier. Please be patient!
