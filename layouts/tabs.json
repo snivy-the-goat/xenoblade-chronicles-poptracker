@@ -19,8 +19,37 @@
 			{
 				"title": "Tephra Cave",
 				"content": {
-					"type": "map",
-					"maps": ["tephracave"]
+					"type": "tabbed",
+					"tabs": [
+						{
+							"title": "GF",
+							"content": {
+								"type": "map",
+								"maps": ["tephracave_gf"]
+							}
+						},
+						{
+							"title": "1F",
+							"content": {
+								"type": "map",
+								"maps": ["tephracave_1f"]
+							}
+						},
+						{
+							"title": "2F",
+							"content": {
+								"type": "map",
+								"maps": ["tephracave_2f"]
+							}
+						},
+						{
+							"title": "3F",
+							"content": {
+								"type": "map",
+								"maps": ["tephracave_3f"]
+							}
+						}
+                    ]
 				}
 			},
 			{
@@ -255,8 +284,23 @@
 			{
 				"title": "Valak Mountain",
 				"content": {
-					"type": "map",
-					"maps": ["valakmountain"]
+					"type": "tabbed",
+					"tabs": [
+                        {
+                            "title": "Lower Level",
+                            "content": {
+                                "type": "map",
+                                "maps": ["valakmountain_ll"]
+                            }
+                        },
+                        {
+                            "title": "Upper Level",
+                            "content": {
+                                "type": "map",
+                                "maps": ["valakmountain_ul"]
+                            }
+                        }
+                    ]
 				}
 			},
 			{

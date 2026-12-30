@@ -13,56 +13,80 @@
 				"sections": [
 					{
 						"name": "Fruit",
-						"chest_unopened_img": "/images/items/collectopaedia/Fruit.png",
-						"chest_opened_img": "/images/items/collectopaedia/FruitDone.png",
 						"access_rules": [],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Fruit.png",
+						"chest_opened_img": "/images/items/collectopaedia/FruitDone.png",
 						"item_count": 1
 					},
 					{
 						"name": "Flower",
-						"chest_unopened_img": "/images/items/collectopaedia/Flower.png",
-						"chest_opened_img": "/images/items/collectopaedia/FlowerDone.png",
 						"access_rules": [],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Flower.png",
+						"chest_opened_img": "/images/items/collectopaedia/FlowerDone.png",
 						"item_count": 1
 					},
 					{
 						"name": "Animal",
-						"chest_unopened_img": "/images/items/collectopaedia/Animal.png",
-						"chest_opened_img": "/images/items/collectopaedia/AnimalDone.png",
 						"access_rules": [],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Animal.png",
+						"chest_opened_img": "/images/items/collectopaedia/AnimalDone.png",
 						"item_count": 1
 					},
 					{
 						"name": "Bug",
-						"chest_unopened_img": "/images/items/collectopaedia/Bug.png",
-						"chest_opened_img": "/images/items/collectopaedia/BugDone.png",
 						"access_rules": [],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Bug.png",
+						"chest_opened_img": "/images/items/collectopaedia/BugDone.png",
 						"item_count": 1
 					},
 					{
 						"name": "Nature",
-						"chest_unopened_img": "/images/items/collectopaedia/Nature.png",
-						"chest_opened_img": "/images/items/collectopaedia/NatureDone.png",
 						"access_rules": [],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Nature.png",
+						"chest_opened_img": "/images/items/collectopaedia/NatureDone.png",
 						"item_count": 1
 					},
 					{
 						"name": "Strange",
-						"chest_unopened_img": "/images/items/collectopaedia/Strange.png",
-						"chest_opened_img": "/images/items/collectopaedia/StrangeDone.png",
 						"access_rules": [],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Strange.png",
+						"chest_opened_img": "/images/items/collectopaedia/StrangeDone.png",
 						"item_count": 1
 					}
 				],
 				"map_locations": [
 					{
-						"map": "tephracave",
+						"map": "tephracave_gf",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					},
+					{
+						"map": "tephracave_1f",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					},
+					{
+						"map": "tephracave_2f",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					},
+					{
+						"map": "tephracave_3f",
 						"x": 20,
 						"y": 15,
 						"size": 15,
@@ -92,7 +116,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "tephracave_gf",
+								"x": 577,
+								"y": 568,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Mag Mell Ruins",
@@ -108,7 +141,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "tephracave_gf",
+								"x": 327,
+								"y": 301,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Rear Entrance",
@@ -124,7 +166,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "tephracave_gf",
+								"x": 530,
+								"y": 184,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Spring of Grief",
@@ -140,7 +191,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "tephracave_gf",
+								"x": 210,
+								"y": 267,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Cellar Bugworm",
@@ -156,7 +216,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "tephracave_gf",
+								"x": 370,
+								"y": 495,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Wallslide Gwynry",
@@ -172,7 +241,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "tephracave_gf",
+								"x": 428,
+								"y": 290,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Mining Patrichev",
@@ -188,7 +266,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "tephracave_gf",
+								"x": 422,
+								"y": 457,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Solid Konev",
@@ -204,7 +291,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "tephracave_gf",
+								"x": 180,
+								"y": 278,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Reckless Galdon",
@@ -220,7 +316,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "tephracave_gf",
+								"x": 297,
+								"y": 232,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Judicious Bunnitzol",
@@ -236,7 +341,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "tephracave_gf",
+								"x": 151,
+								"y": 121,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
 					}
 				]
 			},
@@ -261,7 +375,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "tephracave_1f",
+								"x": 307,
+								"y": 685,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Bafalgar Tomb",
@@ -277,7 +400,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "tephracave_1f",
+								"x": 389,
+								"y": 428,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Gluttonous Eugen",
@@ -293,7 +425,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "tephracave_1f",
+								"x": 284,
+								"y": 710,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Plump Sprahda",
@@ -309,7 +450,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "tephracave_1f",
+								"x": 331,
+								"y": 560,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
 					}
 				]
 			},
@@ -334,7 +484,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "tephracave_2f",
+								"x": 630,
+								"y": 282,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Musical Vanflare",
@@ -350,7 +509,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "tephracave_2f",
+								"x": 458,
+								"y": 64,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Dazzling Tolosnia",
@@ -366,7 +534,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "tephracave_2f",
+								"x": 464,
+								"y": 478,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Protective Torquidon",
@@ -382,7 +559,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "tephracave_2f",
+								"x": 608,
+								"y": 316,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Erratic Goliante",
@@ -398,7 +584,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "tephracave_2f",
+								"x": 643,
+								"y": 347,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Reckless Zanden",
@@ -414,7 +609,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "tephracave_2f",
+								"x": 358,
+								"y": 600,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Firework Geldesia",
@@ -430,7 +634,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "tephracave_2f",
+								"x": 361,
+								"y": 522,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
 					}
 				]
 			},
@@ -455,7 +668,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "tephracave_3f",
+								"x": 168,
+								"y": 150,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
 					}
 				]
 			}

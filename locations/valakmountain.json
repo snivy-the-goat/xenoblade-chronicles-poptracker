@@ -13,56 +13,64 @@
 				"sections": [
 					{
 						"name": "Veg",
-						"chest_unopened_img": "/images/items/collectopaedia/Veg.png",
-						"chest_opened_img": "/images/items/collectopaedia/VegDone.png",
 						"access_rules": [],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Veg.png",
+						"chest_opened_img": "/images/items/collectopaedia/VegDone.png",
 						"item_count": 1
 					},
 					{
 						"name": "Fruit",
-						"chest_unopened_img": "/images/items/collectopaedia/Fruit.png",
-						"chest_opened_img": "/images/items/collectopaedia/FruitDone.png",
 						"access_rules": [],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Fruit.png",
+						"chest_opened_img": "/images/items/collectopaedia/FruitDone.png",
 						"item_count": 1
 					},
 					{
 						"name": "Flower",
-						"chest_unopened_img": "/images/items/collectopaedia/Flower.png",
-						"chest_opened_img": "/images/items/collectopaedia/FlowerDone.png",
 						"access_rules": [],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Flower.png",
+						"chest_opened_img": "/images/items/collectopaedia/FlowerDone.png",
 						"item_count": 1
 					},
 					{
 						"name": "Animal",
-						"chest_unopened_img": "/images/items/collectopaedia/Animal.png",
-						"chest_opened_img": "/images/items/collectopaedia/AnimalDone.png",
 						"access_rules": [],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Animal.png",
+						"chest_opened_img": "/images/items/collectopaedia/AnimalDone.png",
 						"item_count": 1
 					},
 					{
 						"name": "Nature",
-						"chest_unopened_img": "/images/items/collectopaedia/Nature.png",
-						"chest_opened_img": "/images/items/collectopaedia/NatureDone.png",
 						"access_rules": [],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Nature.png",
+						"chest_opened_img": "/images/items/collectopaedia/NatureDone.png",
 						"item_count": 1
 					},
 					{
 						"name": "Strange",
-						"chest_unopened_img": "/images/items/collectopaedia/Strange.png",
-						"chest_opened_img": "/images/items/collectopaedia/StrangeDone.png",
 						"access_rules": [],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Strange.png",
+						"chest_opened_img": "/images/items/collectopaedia/StrangeDone.png",
 						"item_count": 1
 					}
 				],
 				"map_locations": [
 					{
-						"map": "valakmountain",
+						"map": "valakmountain_ll",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					},
+					{
+						"map": "valakmountain_ul",
 						"x": 20,
 						"y": 15,
 						"size": 15,
@@ -92,7 +100,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "valakmountain_ll",
+								"x": 743,
+								"y": 207,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Harict Chapel",
@@ -108,7 +125,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "valakmountain_ll",
+								"x": 504,
+								"y": 214,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Lava Cave",
@@ -124,7 +150,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "valakmountain_ll",
+								"x": 667,
+								"y": 92,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "La Luz Church",
@@ -140,7 +175,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "valakmountain_ll",
+								"x": 517,
+								"y": 425,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Nofol Tower",
@@ -156,7 +200,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "valakmountain_ll",
+								"x": 273,
+								"y": 368,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Bionis Wrist",
@@ -172,7 +225,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "valakmountain_ll",
+								"x": 73,
+								"y": 317,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Agile Barbatos",
@@ -188,7 +250,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "valakmountain_ll",
+								"x": 360,
+								"y": 195,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Banquet Vassago",
@@ -204,7 +275,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "valakmountain_ll",
+								"x": 780,
+								"y": 214,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Hidden Gamigin",
@@ -220,7 +300,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "valakmountain_ll",
+								"x": 402,
+								"y": 286,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Exposure Wolfol",
@@ -236,7 +325,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "valakmountain_ll",
+								"x": 723,
+								"y": 46,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Moonlight Paimon",
@@ -252,7 +350,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "valakmountain_ll",
+								"x": 737,
+								"y": 34,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Glorious Buer",
@@ -268,7 +375,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "valakmountain_ll",
+								"x": 480,
+								"y": 327,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Barbaric Sitri",
@@ -284,7 +400,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "valakmountain_ll",
+								"x": 771,
+								"y": 203,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Blizzard Belgazas",
@@ -300,7 +425,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "valakmountain_ll",
+								"x": 129,
+								"y": 316,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Conflagrant Raxeal",
@@ -316,7 +450,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "valakmountain_ll",
+								"x": 722,
+								"y": 28,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
 					}
 				]
 			},
@@ -341,7 +484,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "valakmountain_ul",
+								"x": 437,
+								"y": 412,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Mechonis Wound",
@@ -357,7 +509,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "valakmountain_ul",
+								"x": 266,
+								"y": 388,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Hollow Bone",
@@ -373,7 +534,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "valakmountain_ul",
+								"x": 146,
+								"y": 180,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Befalgar Pedestal",
@@ -389,7 +559,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "valakmountain_ul",
+								"x": 409,
+								"y": 446,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Three Sage Summit",
@@ -405,7 +584,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "valakmountain_ul",
+								"x": 138,
+								"y": 88,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Final Marcus",
@@ -421,7 +609,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "valakmountain_ul",
+								"x": 121,
+								"y": 77,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Vague Barbas",
@@ -437,7 +634,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "valakmountain_ul",
+								"x": 338,
+								"y": 501,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Wandering Amon",
@@ -453,7 +659,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "valakmountain_ul",
+								"x": 241,
+								"y": 58,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "North Star Gusion",
@@ -469,7 +684,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "valakmountain_ul",
+								"x": 69,
+								"y": 227,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
 					},
 					{
 						"name": "Avalanche Abaasy",
@@ -485,7 +709,16 @@
 								"item_count": 1
 							}
 						],
-						"map_locations": []
+						"map_locations": [
+							{
+								"map": "valakmountain_ul",
+								"x": 109,
+								"y": 77,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
 					}
 				]
 			}

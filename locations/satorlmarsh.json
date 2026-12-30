@@ -13,50 +13,50 @@
 				"sections": [
 					{
 						"name": "Veg",
-						"chest_unopened_img": "/images/items/collectopaedia/Veg.png",
-						"chest_opened_img": "/images/items/collectopaedia/VegDone.png",
 						"access_rules": [],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Veg.png",
+						"chest_opened_img": "/images/items/collectopaedia/VegDone.png",
 						"item_count": 1
 					},
 					{
 						"name": "Flower",
-						"chest_unopened_img": "/images/items/collectopaedia/Flower.png",
-						"chest_opened_img": "/images/items/collectopaedia/FlowerDone.png",
 						"access_rules": [],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Flower.png",
+						"chest_opened_img": "/images/items/collectopaedia/FlowerDone.png",
 						"item_count": 1
 					},
 					{
 						"name": "Animal",
-						"chest_unopened_img": "/images/items/collectopaedia/Animal.png",
-						"chest_opened_img": "/images/items/collectopaedia/AnimalDone.png",
 						"access_rules": [],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Animal.png",
+						"chest_opened_img": "/images/items/collectopaedia/AnimalDone.png",
 						"item_count": 1
 					},
 					{
 						"name": "Nature",
-						"chest_unopened_img": "/images/items/collectopaedia/Nature.png",
-						"chest_opened_img": "/images/items/collectopaedia/NatureDone.png",
 						"access_rules": [],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Nature.png",
+						"chest_opened_img": "/images/items/collectopaedia/NatureDone.png",
 						"item_count": 1
 					},
 					{
 						"name": "Parts",
-						"chest_unopened_img": "/images/items/collectopaedia/Parts.png",
-						"chest_opened_img": "/images/items/collectopaedia/PartsDone.png",
 						"access_rules": [],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Parts.png",
+						"chest_opened_img": "/images/items/collectopaedia/PartsDone.png",
 						"item_count": 1
 					},
 					{
 						"name": "Strange",
-						"chest_unopened_img": "/images/items/collectopaedia/Strange.png",
-						"chest_opened_img": "/images/items/collectopaedia/StrangeDone.png",
 						"access_rules": [],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Strange.png",
+						"chest_opened_img": "/images/items/collectopaedia/StrangeDone.png",
 						"item_count": 1
 					}
 				],
@@ -85,7 +85,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 22,
+						"y": 180,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Nopon Merchant Camp",
@@ -101,7 +110,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 114,
+						"y": 523,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Crown Tree",
@@ -117,7 +135,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 231,
+						"y": 747,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Silent Obelisk",
@@ -133,7 +160,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 534,
+						"y": 890,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Glowing Obelisk",
@@ -149,7 +185,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 744,
+						"y": 936,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Sororal Statues",
@@ -165,7 +210,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 840,
+						"y": 655,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Statue Summit",
@@ -181,7 +235,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 821,
+						"y": 597,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Shining Pond",
@@ -197,7 +260,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 429,
+						"y": 986,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Eternal Palsadia",
@@ -213,7 +285,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 604,
+						"y": 994,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Cautious Balteid",
@@ -229,7 +310,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 353,
+						"y": 802,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Amber Fischer",
@@ -245,7 +335,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 599,
+						"y": 677,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Swift Zektol",
@@ -261,7 +360,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 705,
+						"y": 1050,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Indomitable Daulton",
@@ -277,7 +385,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 898,
+						"y": 940,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Stormy Widardun",
@@ -293,7 +410,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 294,
+						"y": 553,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Reckless Godwin",
@@ -309,7 +435,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 627,
+						"y": 948,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Tumultuous Felix",
@@ -325,7 +460,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 568,
+						"y": 935,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Aggressive Cornelius",
@@ -341,7 +485,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 604,
+						"y": 1074,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Veteran Yozel",
@@ -357,7 +510,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 595,
+						"y": 843,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Sunlight Schvaik",
@@ -373,7 +535,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 521,
+						"y": 830,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Despotic Arsene",
@@ -389,7 +560,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 756,
+						"y": 860,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
 			}
 		]
 	}

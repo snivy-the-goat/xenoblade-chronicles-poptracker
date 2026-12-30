@@ -330,10 +330,28 @@
 		"img": "images/maps/MechonisField_5F.png"
 	},
 	{
-		"name": "memoryspace",
+        "name": "memoryspace",
 		"location_size": 6,
 		"location_border_thickness": 1,
 		"img": "images/maps/MemorySpace.png"
+    },
+    {
+        "name": "overview_1",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Overview_1.png"
+	},
+    {
+        "name": "overview_2",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Overview_2.png"
+	},
+    {
+        "name": "overview_3",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Overview_3.png"
 	},
 	{
 		"name": "prisonisland_gf",
@@ -384,27 +402,45 @@
 		"img": "images/maps/SatorlMarsh.png"
 	},
 	{
-		"name": "summary",
-		"location_size": 6,
-		"location_border_thickness": 1,
-		"img": "images/maps/Summary.png"
-	},
-	{
 		"name": "swordvalley",
 		"location_size": 6,
 		"location_border_thickness": 1,
 		"img": "images/maps/SwordValley.png"
 	},
 	{
-		"name": "tephracave",
+		"name": "tephracave_gf",
 		"location_size": 6,
 		"location_border_thickness": 1,
-		"img": "images/maps/TephraCave.png"
+		"img": "images/maps/TephraCave_GF.png"
+	},
+    {
+		"name": "tephracave_1f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/TephraCave_1F.png"
+    },
+    {
+		"name": "tephracave_2f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/TephraCave_2F.png"
+    },
+    {
+		"name": "tephracave_3f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/TephraCave_3F.png"
+    },
+	{
+		"name": "valakmountain_ll",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/ValakMountain_LL.png"
 	},
 	{
-		"name": "valakmountain",
+		"name": "valakmountain_ul",
 		"location_size": 6,
 		"location_border_thickness": 1,
-		"img": "images/maps/ValakMountain.png"
+		"img": "images/maps/ValakMountain_UL.png"
 	}
 ]

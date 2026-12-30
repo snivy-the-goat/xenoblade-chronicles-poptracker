@@ -13,42 +13,42 @@
 				"sections": [
 					{
 						"name": "Veg",
-						"chest_unopened_img": "/images/items/collectopaedia/Veg.png",
-						"chest_opened_img": "/images/items/collectopaedia/VegDone.png",
 						"access_rules": [],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Veg.png",
+						"chest_opened_img": "/images/items/collectopaedia/VegDone.png",
 						"item_count": 1
 					},
 					{
 						"name": "Fruit",
-						"chest_unopened_img": "/images/items/collectopaedia/Fruit.png",
-						"chest_opened_img": "/images/items/collectopaedia/FruitDone.png",
 						"access_rules": [],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Fruit.png",
+						"chest_opened_img": "/images/items/collectopaedia/FruitDone.png",
 						"item_count": 1
 					},
 					{
 						"name": "Flower",
-						"chest_unopened_img": "/images/items/collectopaedia/Flower.png",
-						"chest_opened_img": "/images/items/collectopaedia/FlowerDone.png",
 						"access_rules": [],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Flower.png",
+						"chest_opened_img": "/images/items/collectopaedia/FlowerDone.png",
 						"item_count": 1
 					},
 					{
 						"name": "Parts",
-						"chest_unopened_img": "/images/items/collectopaedia/Parts.png",
-						"chest_opened_img": "/images/items/collectopaedia/PartsDone.png",
 						"access_rules": [],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Parts.png",
+						"chest_opened_img": "/images/items/collectopaedia/PartsDone.png",
 						"item_count": 1
 					},
 					{
 						"name": "Strange",
-						"chest_unopened_img": "/images/items/collectopaedia/Strange.png",
-						"chest_opened_img": "/images/items/collectopaedia/StrangeDone.png",
 						"access_rules": [],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Strange.png",
+						"chest_opened_img": "/images/items/collectopaedia/StrangeDone.png",
 						"item_count": 1
 					}
 				],
@@ -77,7 +77,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "swordvalley",
+						"x": 1043,
+						"y": 115,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Supply Convoy",
@@ -93,7 +102,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "swordvalley",
+						"x": 956,
+						"y": 229,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Ged Fortress",
@@ -109,7 +127,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "swordvalley",
+						"x": 819,
+						"y": 278,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Dolgan Outpost",
@@ -125,7 +152,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "swordvalley",
+						"x": 630,
+						"y": 392,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Enalda Control Base",
@@ -141,7 +177,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "swordvalley",
+						"x": 463,
+						"y": 444,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Heavy Machine Depot",
@@ -157,7 +202,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "swordvalley",
+						"x": 285,
+						"y": 549,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Control Tower (Sword Valley)",
@@ -173,7 +227,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "swordvalley",
+						"x": 243,
+						"y": 620,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Radio Tower",
@@ -189,7 +252,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "swordvalley",
+						"x": 119,
+						"y": 669,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Fortress Rear Entrance",
@@ -205,7 +277,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "swordvalley",
+						"x": 237,
+						"y": 483,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Monado Wound",
@@ -221,7 +302,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "swordvalley",
+						"x": 285,
+						"y": 390,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Prudent Purson",
@@ -237,7 +327,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "swordvalley",
+						"x": 630,
+						"y": 373,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Tranquil Morax",
@@ -253,7 +352,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "swordvalley",
+						"x": 475,
+						"y": 462,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Defective Ipos",
@@ -269,7 +377,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "swordvalley",
+						"x": 430,
+						"y": 416,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Benevolent Aim",
@@ -285,7 +402,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "swordvalley",
+						"x": 312,
+						"y": 390,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Mischievious Naberius",
@@ -301,7 +427,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "swordvalley",
+						"x": 373,
+						"y": 209,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Fate Labolas",
@@ -317,7 +452,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "swordvalley",
+						"x": 172,
+						"y": 761,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Kamikaze Bune",
@@ -333,7 +477,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "swordvalley",
+						"x": 199,
+						"y": 577,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Lightning Ronove",
@@ -349,7 +502,16 @@
 						"item_count": 1
 					}
 				],
-				"map_locations": []
+				"map_locations": [
+					{
+						"map": "swordvalley",
+						"x": 121,
+						"y": 641,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
 			}
 		]
 	}
