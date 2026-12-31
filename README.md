@@ -1,45 +1,49 @@
 # Xenoblade Chronicles Wii PopTracker
 
-This is a [PopTracker](https://github.com/black-sliver/PopTracker) pack for Xenoblade Chronicles Archipelago.
+This is a [PopTracker](https://github.com/black-sliver/PopTracker) pack for [Xenoblade Chronicles Archipelago](https://github.com/WillBAnders/XenobladeChroniclesArchipelago/releases/latest).
 
 ## Bugs
 
 ### Known Issues
 
-- it's not implemented, the dev should probably do that smh
+- Changing the goal mode in the tracker does nothing.
 
 ### How to Report a Bug
 
 If there are any bugs encountered, please make a detailed issue on this repository (images are very helpful!) and ping me @snivy_the_goat on Discord in either the [AP Thread](https://discord.com/channels/731205301247803413/1375655446311866408) or [PopTracker Server](https://discord.com/channels/937157230963339364/937163388222599199) with a link to the issue.
 
-If I don't reply or forget about the issue (both are equally likely), feel free to ping me again (I usually deserve it).
-
-> **Backup contact only:** Only DM `@willbanders` in the [AP Thread](https://discord.com/channels/731205301247803413/1375655446311866408) if I'm completely unreachable for an extended stretch and you need a relay. They are **not** the maintainer of this pack, so please do not ping them for routine bug reports or status checks regarding this pack.
+If I don't reply or forget about the issue (both are equally likely), feel free to ping me again. DMs about this tracker _will_ be ignored unless I specifically ask for a DM.
 
 ## Compatibility Chart
 
 | apworld version | pack version |
 | :-------------: | :----------: |
-|      0.1.X      |    0.1.X     |
+|      0.2.X      |    0.1.X     |
+|      0.1.X      | UNSUPPORTED  |
 
 A new row will be added to this chart every time a new apworld version requires a new pack version.
 
-### Versioning
+Notes:
 
-- Major version: New tracker features due to changes in APWorld logic/features.
-- Medium version: New tracker updates independent of APWorld updates.
-- Minor version: Important bugfixes that were too critical (or I was too impatient) to wait for the next Major/Medium release.
+- 0.1.X predates the release of this package. Due to changes in the items in 0.2.0, packs will _not_ work on AP connection to 0.1.X games.
+- APWorld updates will lead to new pack updates, but pack updates can happen independent of APWorld updates. Keep an eye on this chart to know what pack versions are needed when!
 
 ## Roadmap
 
-- [ ] Import Definitive Edition Map Images.
-- [ ] Implement autotracking.
-- [ ] Copy world logic.
-- [ ] Full Map Coverage.
+- [ ] Import Definitive Edition Map Images
+  - [ ] Resolve template conflicts between wii location placements and DE maps
+- [ ] Hide checks based on goal mode
+  - [ ] Add pack settings for sanities, and hide disabled sanities
+- [ ] Copy world logic
+  - [x] Up to 0.1.X
+  - [x] Up to 0.2.X
+  - [ ] Up to 0.3.X
 
 ## AI Disclosure
 
-AI was used to clean up code and documentation, including this README. The initial drafts were made by my hand without AI, then sent to Claude for review. Anything suggested (in pseudocode) was reviewed thoroughly before implementing.
+AI was used to clean up code and documentation, including this README. The initial drafts were made by my hand without AI, then sent to Claude for review. Anything suggested (in pseudocode) was thoroughly reviewed before implementing.
+
+AI was also used to automate repetitive tasks, like duplicating code and organization, which were thoroughly reviewed before using.
 
 ## Contributing
 
@@ -63,9 +67,10 @@ PRs and bug fixes are very welcome, and accepted contributors get added to [Cred
 Thank you so much to the following people for help!
 
 - [@WillBAnders](https://github.com/WillBAnders) for making the Xenoblade Chronicles APWorld!
-- [@skipperki1](https://github.com/skipperki1) for making the Xenoblade Chronicles Manual PopTracker pack, where the item and NPC images come from!
+- @sparnova on Discord for editing the map images to fit our aspirations and being my rubber duck during development!
+- [@skipperki1](https://github.com/skipperki1) for making the Xenoblade Chronicles Manual PopTracker pack, where the images are based off, and for providing support during development!
 - [Xenoblade Fandom Wiki](https://xenoblade.fandom.com/wiki/Xenoblade_Wiki) for:
-  - [Map Images](./images/maps/*)
+  - [DE Map Images](./var_DEMaps/images/maps/)
 - Other pack devs for helping me create this one! We help each other just by making packs :)
 
 ## License
@@ -73,10 +78,3 @@ Thank you so much to the following people for help!
 Original code and configuration in this repository are licensed under the [MIT License](LICENSE).
 
 This does not grant rights to third-party assets—such as Xenoblade Chronicles trademarks/artwork or sprites/icons from other packs—which remain subject to their respective owners and terms.
-
-# to delete, just here for my reference during development
-
-Check out PopTrackers Documentation on
-packs [here](https://github.com/black-sliver/PopTracker/blob/master/doc/PACKS.md).
-
-Still having trouble realizing your pack and looking for help or just want more information about everything PopTracker? Check out the ['Unofficial' PopTracker Discord Server](https://discord.com/invite/gwThqMCPgK)!

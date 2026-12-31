@@ -1,0 +1,34 @@
+[
+    {
+        "name": "Goal",
+        "type": "progressive",
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Defeat Metal Face",
+                "img": "images/settings/metal_face.png",
+                "codes": "goal_condition, defeat_metal_face",
+                "inherit_codes": false
+            },
+            {
+                "name": "Defeat Yaldabaoth",
+                "img": "images/settings/yaldabaoth.png",
+                "codes": "goal_condition, defeat_yaldabaoth",
+                "inherit_codes": false
+            },
+            {
+                "name": "Defeat Zanza",
+                "img": "images/settings/zanza.png",
+                "codes": "goal_condition, defeat_zanza",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Auto Tab",
+        "type": "toggle",
+        "img": "images/settings/auto_tab.png",
+        "initial_active_state": true,
+        "codes": "auto_tab"
+    }
+]

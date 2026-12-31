@@ -1,0 +1,411 @@
+[
+	{
+		"name": "frontiervillage",
+		"chest_unopened_img": "/images/items/close.png",
+		"chest_opened_img": "/images/items/open.png",
+		"overlay_background": "#000000",
+		"access_rules": ["$FrontierVillageAccess"],
+		"children": [
+			{
+				"name": "Collectopaedia",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Fruit",
+						"access_rules": [],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Fruit.png",
+						"chest_opened_img": "/images/items/collectopaedia/FruitDone.png",
+						"item_count": 1
+					},
+					{
+						"name": "Bug",
+						"access_rules": [],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Bug.png",
+						"chest_opened_img": "/images/items/collectopaedia/BugDone.png",
+						"item_count": 1
+					},
+					{
+						"name": "Strange",
+						"access_rules": [],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Strange.png",
+						"chest_opened_img": "/images/items/collectopaedia/StrangeDone.png",
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "frontiervillage_b1f",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					},
+					{
+						"map": "frontiervillage_gf",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					},
+					{
+						"map": "frontiervillage_1f",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					},
+					{
+						"map": "frontiervillage_2f",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					},
+					{
+						"map": "frontiervillage_3f",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					},
+					{
+						"map": "frontiervillage_4f",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					},
+					{
+						"map": "frontiervillage_5f",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					},
+					{
+						"map": "frontiervillage_6f",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					},
+					{
+						"map": "frontiervillage_7f",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					},
+					{
+						"map": "frontiervillage_8f",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "bf1",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"children": [
+					{
+						"name": "Entry Bridge",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "frontiervillage_b1f",
+								"x": 301,
+								"y": 85,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					}
+				]
+			},
+			{
+				"name": "gf",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"children": [
+					{
+						"name": "Nopon Tower",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "frontiervillage_gf",
+								"x": 124,
+								"y": 142,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Sacred Altar",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "frontiervillage_gf",
+								"x": 106,
+								"y": 302,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					}
+				]
+			},
+			{
+				"name": "4f",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"children": [
+					{
+						"name": "Pollen Works",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "frontiervillage_4f",
+								"x": 138,
+								"y": 131,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Rikis House",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "frontiervillage_4f",
+								"x": 44,
+								"y": 88,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					}
+				]
+			},
+			{
+				"name": "6f",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"children": [
+					{
+						"name": "Chiefs Residence",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "frontiervillage_6f",
+								"x": 119,
+								"y": 81,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					}
+				]
+			},
+			{
+				"name": "7f",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"children": [
+					{
+						"name": "Prophecy Hut",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "frontiervillage_7f",
+								"x": 148,
+								"y": 131,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					}
+				]
+			},
+			{
+				"name": "8f",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"children": [
+					{
+						"name": "Contemplation Terrace",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "frontiervillage_8f",
+								"x": 100,
+								"y": 138,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Frenzied Bana",
+						"chest_unopened_img": "/images/items/close.png",
+						"chest_opened_img": "/images/items/open.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$Level_77"],
+						"sections": [
+							{
+								"name": "Level 78",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "frontiervillage",
+								"x": 1530,
+								"y": 2049,
+								"size": 6,
+								"shape": "rect",
+								"orientation": "north"
+							},
+							{
+								"map": "frontiervillage_8f",
+								"x": 116,
+								"y": 115,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+]

@@ -1,0 +1,3602 @@
+[
+	{
+		"name": "overview",
+		"chest_unopened_img": "/images/items/close.png",
+		"chest_opened_img": "/images/items/open.png",
+		"overlay_background": "#000000",
+		"access_rules": [
+			" "
+		],
+		"children": [
+			{
+				"name": "Agniratha - Collectopaedia",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Fruit",
+						"ref": "agniratha/Collectopaedia/Fruit"
+					},
+					{
+						"name": "Flower",
+						"ref": "agniratha/Collectopaedia/Flower"
+					},
+					{
+						"name": "Bug",
+						"ref": "agniratha/Collectopaedia/Bug"
+					},
+					{
+						"name": "Nature",
+						"ref": "agniratha/Collectopaedia/Nature"
+					},
+					{
+						"name": "Parts",
+						"ref": "agniratha/Collectopaedia/Parts"
+					},
+					{
+						"name": "Strange",
+						"ref": "agniratha/Collectopaedia/Strange"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_3",
+                        "x": 423,
+                        "y": 520,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Agniratha - Landmarks",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Factory Transporter",
+						"ref": "agniratha/gf/Factory Transporter/Landmark"
+					},
+					{
+						"name": "Central Tower",
+						"ref": "agniratha/gf/Central Tower/Landmark"
+					},
+					{
+						"name": "1st Control Platform",
+						"ref": "agniratha/2f/1st Control Platform/Landmark"
+					},
+					{
+						"name": "4th Control Platform",
+						"ref": "agniratha/2f/4th Control Platform/Landmark"
+					},
+					{
+						"name": "Meyneth Statue",
+						"ref": "agniratha/2f/Meyneth Statue/Landmark"
+					},
+					{
+						"name": "2nd Control Platform",
+						"ref": "agniratha/3f/2nd Control Platform/Landmark"
+					},
+					{
+						"name": "3rd Control Platform",
+						"ref": "agniratha/3f/3rd Control Platform/Landmark"
+					},
+					{
+						"name": "Shrine Transporter",
+						"ref": "agniratha/3f/Shrine Transporter/Landmark"
+					},
+					{
+						"name": "Meyneth Shrine",
+						"ref": "agniratha/3f/Meyneth Shrine/Landmark"
+					},
+					{
+						"name": "Seven Sage Cloister",
+						"ref": "agniratha/3f/Seven Sage Cloister/Landmark"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_3",
+                        "x": 423,
+                        "y": 301,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Agniratha - Unique Monsters",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Vagabond Allocer",
+						"ref": "agniratha/1f/Vagabond Allocer/Level 63"
+					},
+					{
+						"name": "Wrathful Orobas",
+						"ref": "agniratha/1f/Wrathful Orobas/Level 67"
+					},
+					{
+						"name": "Experienced Tristan",
+						"ref": "agniratha/2f/Experienced Tristan/Level 64"
+					},
+					{
+						"name": "Wise Gremory",
+						"ref": "agniratha/2f/Wise Gremory/Level 68"
+					},
+					{
+						"name": "Meditative Varla",
+						"ref": "agniratha/2f/Meditative Varla/Level 65"
+					},
+					{
+						"name": "Destructive Bors",
+						"ref": "agniratha/2f/Destructive Bors/Level 64"
+					},
+					{
+						"name": "Soothed Aglovale",
+						"ref": "agniratha/3f/Soothed Aglovale/Level 65"
+					},
+					{
+						"name": "Sentimental Flamral",
+						"ref": "agniratha/3f/Sentimental Flamral/Level 66"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_3",
+                        "x": 423,
+                        "y": 374,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Alcamoth - Collectopaedia",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Fruit",
+						"ref": "alcamoth/Collectopaedia/Fruit"
+					},
+					{
+						"name": "Flower",
+						"ref": "alcamoth/Collectopaedia/Flower"
+					},
+					{
+						"name": "Strange",
+						"ref": "alcamoth/Collectopaedia/Strange"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_1",
+                        "x": 736,
+                        "y": 520,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Alcamoth - Landmarks",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Main Entrance (Alcamoth)",
+						"ref": "alcamoth/gf/Main Entrance (Alcamoth)/Landmark"
+					},
+					{
+						"name": "Fountain of Hope",
+						"ref": "alcamoth/gf/Fountain of Hope/Landmark"
+					},
+					{
+						"name": "Fountain of Eternity",
+						"ref": "alcamoth/gf/Fountain of Eternity/Landmark"
+					},
+					{
+						"name": "Imperial Palace",
+						"ref": "alcamoth/1f/Imperial Palace/Landmark"
+					},
+					{
+						"name": "Ascension Hall",
+						"ref": "alcamoth/1f/Ascension Hall/Landmark"
+					},
+					{
+						"name": "Whitewing Palace",
+						"ref": "alcamoth/2f/Whitewing Palace/Landmark"
+					},
+					{
+						"name": "Imperial Villa",
+						"ref": "alcamoth/2f/Imperial Villa/Landmark"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_1",
+                        "x": 736,
+                        "y": 301,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Bionis Interior - Collectopaedia",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Veg",
+						"ref": "bionisinterior2/Collectopaedia/Veg"
+					},
+					{
+						"name": "Animal",
+						"ref": "bionisinterior2/Collectopaedia/Animal"
+					},
+					{
+						"name": "Strange",
+						"ref": "bionisinterior2/Collectopaedia/Strange"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_3",
+                        "x": 481,
+                        "y": 520,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+            },
+			{
+                "name": "Bionis Interior 2 - Landmarks",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+                    " "
+				],
+				"sections": [
+                    {
+                        "name": "Terminal Trachea",
+                        "ref": "bionisinterior1/ll/Terminal Trachea/Landmark"
+                    },
+                    {
+                        "name": "Upper Trachea",
+                        "ref": "bionisinterior1/ul/Upper Trachea/Landmark"
+                    },
+					{
+						"name": "Interior Landing Site",
+						"ref": "bionisinterior2/ll/Interior Landing Site/Landmark"
+					},
+					{
+						"name": "Spinal Nerve Tower",
+						"ref": "bionisinterior2/ll/Spinal Nerve Tower/Landmark"
+					},
+					{
+						"name": "Pars Sympathica Tower",
+						"ref": "bionisinterior2/ll/Pars Sympathica Tower/Landmark"
+					},
+					{
+						"name": "Terminal Nerve Tower",
+						"ref": "bionisinterior2/ll/Terminal Nerve Tower/Landmark"
+					},
+					{
+						"name": "Heart Entrance",
+						"ref": "bionisinterior2/ul/Heart Entrance/Landmark"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_3",
+                        "x": 481,
+                        "y": 301,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Bionis Interior - Unique Monsters",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Clandestine Apety",
+						"ref": "bionisinterior2/ll/Clandestine Apety/Level 74"
+					},
+					{
+						"name": "Active Impulso",
+						"ref": "bionisinterior2/ll/Active Impulso/Level 72"
+					},
+					{
+						"name": "Vivid Anstan",
+						"ref": "bionisinterior2/ll/Vivid Anstan/Level 75"
+					},
+					{
+						"name": "Mystical Klesida",
+						"ref": "bionisinterior2/ll/Mystical Klesida/Level 72"
+					},
+					{
+						"name": "Victorious Gross",
+						"ref": "bionisinterior2/ll/Victorious Gross/Level 73"
+					},
+					{
+						"name": "Officer Robusto",
+						"ref": "bionisinterior2/ll/Officer Robusto/Level 75"
+					},
+					{
+						"name": "Ghostly Mahatos",
+						"ref": "bionisinterior2/ll/Ghostly Mahatos/Level 76"
+					},
+					{
+						"name": "Dark King Barbarus",
+						"ref": "bionisinterior2/ll/Dark King Barbarus/Level 77"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_3",
+                        "x": 481,
+                        "y": 374,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Bionis Leg - Collectopaedia",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Veg",
+						"ref": "bionisleg/Collectopaedia/Veg"
+					},
+					{
+						"name": "Fruit",
+						"ref": "bionisleg/Collectopaedia/Fruit"
+					},
+					{
+						"name": "Bug",
+						"ref": "bionisleg/Collectopaedia/Bug"
+					},
+					{
+						"name": "Nature",
+						"ref": "bionisleg/Collectopaedia/Nature"
+					},
+					{
+						"name": "Parts",
+						"ref": "bionisleg/Collectopaedia/Parts"
+					},
+					{
+						"name": "Strange",
+						"ref": "bionisleg/Collectopaedia/Strange"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_1",
+                        "x": 332,
+                        "y": 520,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Bionis Leg - Landmarks",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Ragrinar Canyon Path",
+						"ref": "bionisleg/ll/Ragrinar Canyon Path/Landmark"
+					},
+					{
+						"name": "Jabos Rock Rest Area",
+						"ref": "bionisleg/ll/Jabos Rock Rest Area/Landmark"
+					},
+					{
+						"name": "Kamos Guidepost",
+						"ref": "bionisleg/ll/Kamos Guidepost/Landmark"
+					},
+					{
+						"name": "Refugee Camp",
+						"ref": "bionisleg/ll/Refugee Camp/Landmark"
+					},
+					{
+						"name": "Raguel Bridge South",
+						"ref": "bionisleg/ll/Raguel Bridge South/Landmark"
+					},
+					{
+						"name": "Raguel Bridge North",
+						"ref": "bionisleg/ll/Raguel Bridge North/Landmark"
+					},
+					{
+						"name": "Spiral Valley",
+						"ref": "bionisleg/ul/Spiral Valley/Landmark"
+					},
+					{
+						"name": "Zax Guidepost",
+						"ref": "bionisleg/ul/Zax Guidepost/Landmark"
+					},
+					{
+						"name": "Bask Cave Passage",
+						"ref": "bionisleg/ul/Bask Cave Passage/Landmark"
+					},
+					{
+						"name": "Observation Platform",
+						"ref": "bionisleg/ul/Observation Platform/Landmark"
+					},
+					{
+						"name": "Believers Paradise",
+						"ref": "bionisleg/ul/Believers Paradise/Landmark"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_1",
+                        "x": 332,
+                        "y": 301,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Bionis Leg - Unique Monsters",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Napping Volfen",
+						"ref": "bionisleg/ll/Napping Volfen/Level 17"
+					},
+					{
+						"name": "Vagrant Alfead",
+						"ref": "bionisleg/ll/Vagrant Alfead/Level 16"
+					},
+					{
+						"name": "Armoured Rockwell",
+						"ref": "bionisleg/ll/Armoured Rockwell/Level 82"
+					},
+					{
+						"name": "Violent Andante",
+						"ref": "bionisleg/ll/Violent Andante/Level 16"
+					},
+					{
+						"name": "White Eduardo",
+						"ref": "bionisleg/ll/White Eduardo/Level 17"
+					},
+					{
+						"name": "Clifftop Bayern",
+						"ref": "bionisleg/ll/Clifftop Bayern/Level 32"
+					},
+					{
+						"name": "Mysterious Barnaby",
+						"ref": "bionisleg/ll/Mysterious Barnaby/Level 75"
+					},
+					{
+						"name": "Sniper Paramecia",
+						"ref": "bionisleg/ll/Sniper Paramecia/Level 15"
+					},
+					{
+						"name": "Territorial Rotbart",
+						"ref": "bionisleg/ll/Territorial Rotbart/Level 81"
+					},
+					{
+						"name": "Field Altrich",
+						"ref": "bionisleg/ll/Field Altrich/Level 76"
+					},
+					{
+						"name": "Canyon Valencia",
+						"ref": "bionisleg/ul/Canyon Valencia/Level 78"
+					},
+					{
+						"name": "Night Cardamon",
+						"ref": "bionisleg/ul/Night Cardamon/Level 18"
+					},
+					{
+						"name": "Trainer Harmelon",
+						"ref": "bionisleg/ul/Trainer Harmelon/Level 15"
+					},
+					{
+						"name": "Immovable Gonzalez",
+						"ref": "bionisleg/ul/Immovable Gonzalez/Level 90"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_1",
+                        "x": 332,
+                        "y": 374,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Central Factory - Collectopaedia",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Veg",
+						"ref": "centralfactory/Collectopaedia/Veg"
+					},
+					{
+						"name": "Animal",
+						"ref": "centralfactory/Collectopaedia/Animal"
+					},
+					{
+						"name": "Bug",
+						"ref": "centralfactory/Collectopaedia/Bug"
+					},
+					{
+						"name": "Nature",
+						"ref": "centralfactory/Collectopaedia/Nature"
+					},
+					{
+						"name": "Parts",
+						"ref": "centralfactory/Collectopaedia/Parts"
+					},
+					{
+						"name": "Strange",
+						"ref": "centralfactory/Collectopaedia/Strange"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_3",
+                        "x": 365,
+                        "y": 520,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Central Factory - Landmarks",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Port Terminal",
+						"ref": "centralfactory/gf/Port Terminal/Landmark"
+					},
+					{
+						"name": "Control Tower (Central Factory)",
+						"ref": "centralfactory/gf/Control Tower (Central Factory)/Landmark"
+					},
+					{
+						"name": "Central Warehouse Lift",
+						"ref": "centralfactory/2f/Central Warehouse Lift/Landmark"
+					},
+					{
+						"name": "Factory Vent",
+						"ref": "centralfactory/2f/Factory Vent/Landmark"
+					},
+					{
+						"name": "Tower Boarding Gate",
+						"ref": "centralfactory/3f/Tower Boarding Gate/Landmark"
+					},
+					{
+						"name": "Regeneration Control",
+						"ref": "centralfactory/3f/Regeneration Control/Landmark"
+					},
+					{
+						"name": "Agniratha Transporter",
+						"ref": "centralfactory/4f/Agniratha Transporter/Landmark"
+					},
+					{
+						"name": "Ventilation Conduit",
+						"ref": "centralfactory/5f/Ventilation Conduit/Landmark"
+					},
+					{
+						"name": "Bridge to Apocrypha",
+						"ref": "centralfactory/5f/Bridge to Apocrypha/Landmark"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_3",
+                        "x": 365,
+                        "y": 301,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Central Factory - Unique Monsters",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Temporal Gawain",
+						"ref": "centralfactory/gf/Temporal Gawain/Level 65"
+					},
+					{
+						"name": "Faithful Lancelot",
+						"ref": "centralfactory/gf/Faithful Lancelot/Level 59"
+					},
+					{
+						"name": "Beautiful Vagul",
+						"ref": "centralfactory/gf/Beautiful Vagul/Level 60"
+					},
+					{
+						"name": "Mild Florence",
+						"ref": "centralfactory/1f/Mild Florence/Level 58"
+					},
+					{
+						"name": "Venerable Focalor",
+						"ref": "centralfactory/2f/Venerable Focalor/Level 64"
+					},
+					{
+						"name": "Synchronised Gaheris",
+						"ref": "centralfactory/2f/Synchronised Gaheris/Level 61"
+					},
+					{
+						"name": "Sinful Lamorak",
+						"ref": "centralfactory/3f/Sinful Lamorak/Level 63"
+					},
+					{
+						"name": "Balanced Palamedes",
+						"ref": "centralfactory/3f/Balanced Palamedes/Level 62"
+					},
+					{
+						"name": "Magestic Mordred",
+						"ref": "centralfactory/3f/Magestic Mordred/Level 70"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_3",
+                        "x": 365,
+                        "y": 374,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Colony 6 - Collectopaedia",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Flower",
+						"ref": "colony6/Collectopaedia/Flower"
+					},
+					{
+						"name": "Animal",
+						"ref": "colony6/Collectopaedia/Animal"
+					},
+					{
+						"name": "Strange",
+						"ref": "colony6/Collectopaedia/Strange"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_1",
+                        "x": 390,
+                        "y": 520,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Colony 6 - Landmarks",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Supply Road",
+						"ref": "colony6/Supply Road/Landmark"
+					},
+					{
+						"name": "Watchpoint Junction",
+						"ref": "colony6/Watchpoint Junction/Landmark"
+					},
+					{
+						"name": "Drainage Outlet",
+						"ref": "colony6/Drainage Outlet/Landmark"
+					},
+					{
+						"name": "Freight Road",
+						"ref": "colony6/Freight Road/Landmark"
+					},
+					{
+						"name": "Misty Path",
+						"ref": "colony6/Misty Path/Landmark"
+					},
+					{
+						"name": "Reconstruction HQ",
+						"ref": "colony6/Reconstruction HQ/Landmark"
+					},
+					{
+						"name": "Main Entrance (Colony 6)",
+						"ref": "colony6/Main Entrance (Colony 6)/Landmark"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_1",
+                        "x": 390,
+                        "y": 301,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Colony 6 - Unique Monsters",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Graceful Holand",
+						"ref": "colony6/Graceful Holand/Level 19"
+					},
+					{
+						"name": "Drifter Jutard",
+						"ref": "colony6/Drifter Jutard/Level 25"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_1",
+                        "x": 390,
+                        "y": 374,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Colony 9 - Collectopaedia",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Veg",
+						"ref": "colony9/Collectopaedia/Veg"
+					},
+					{
+						"name": "Fruit",
+						"ref": "colony9/Collectopaedia/Fruit"
+					},
+					{
+						"name": "Flower",
+						"ref": "colony9/Collectopaedia/Flower"
+					},
+					{
+						"name": "Bug",
+						"ref": "colony9/Collectopaedia/Bug"
+					},
+					{
+						"name": "Parts",
+						"ref": "colony9/Collectopaedia/Parts"
+					},
+					{
+						"name": "Strange",
+						"ref": "colony9/Collectopaedia/Strange"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_1",
+                        "x": 216,
+                        "y": 520,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Colony 9 - Landmarks",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Gem Mans Stall",
+						"ref": "colony9/Gem Mans Stall/Landmark"
+					},
+					{
+						"name": "Mechon Wreckage Site",
+						"ref": "colony9/Mechon Wreckage Site/Landmark"
+					},
+					{
+						"name": "Main Entrance (Colony 9)",
+						"ref": "colony9/Main Entrance (Colony 9)/Landmark"
+					},
+					{
+						"name": "Ether Light",
+						"ref": "colony9/Ether Light/Landmark"
+					},
+					{
+						"name": "Central Plaza",
+						"ref": "colony9/Central Plaza/Landmark"
+					},
+					{
+						"name": "Fortress Entrance",
+						"ref": "colony9/Fortress Entrance/Landmark"
+					},
+					{
+						"name": "Tranquil Square",
+						"ref": "colony9/Tranquil Square/Landmark"
+					},
+					{
+						"name": "Outlook Park",
+						"ref": "colony9/Outlook Park/Landmark"
+					},
+					{
+						"name": "Tephra Cave Entrance",
+						"ref": "colony9/Tephra Cave Entrance/Landmark"
+					},
+					{
+						"name": "Cylinder Hangar",
+						"ref": "colony9/Cylinder Hangar/Landmark"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_1",
+                        "x": 216,
+                        "y": 301,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Colony 9 - Unique Monsters",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Evil Rhangrot",
+						"ref": "colony9/Evil Rhangrot/Level 6"
+					},
+					{
+						"name": "Itinerant Dorothea",
+						"ref": "colony9/Itinerant Dorothea/Level 6"
+					},
+					{
+						"name": "Impenetrable Redrob",
+						"ref": "colony9/Impenetrable Redrob/Level 38"
+					},
+					{
+						"name": "Verdant Bluchal",
+						"ref": "colony9/Verdant Bluchal/Level 5"
+					},
+					{
+						"name": "Lake Magdalena",
+						"ref": "colony9/Lake Magdalena/Level 6"
+					},
+					{
+						"name": "Gentle Mother Armu",
+						"ref": "colony9/Gentle Mother Armu/Level 37"
+					},
+					{
+						"name": "Gentle Rodriguez",
+						"ref": "colony9/Gentle Rodriguez/Level 40"
+					},
+					{
+						"name": "Flailing Bracken",
+						"ref": "colony9/Flailing Bracken/Level 73"
+					},
+					{
+						"name": "Roguish Frengel",
+						"ref": "colony9/Roguish Frengel/Level 39"
+					},
+					{
+						"name": "Dark Murakmor",
+						"ref": "colony9/Dark Murakmor/Level 18"
+					},
+					{
+						"name": "Lakebed Orthlus",
+						"ref": "colony9/Lakebed Orthlus/Level 40"
+					},
+					{
+						"name": "Enchanting Grune",
+						"ref": "colony9/Enchanting Grune/Level 13"
+					},
+					{
+						"name": "Speedy Ramshyde",
+						"ref": "colony9/Speedy Ramshyde/Level 10"
+					},
+					{
+						"name": "Shadeless Matrix",
+						"ref": "colony9/Shadeless Matrix/Level 44"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_1",
+                        "x": 216,
+                        "y": 374,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Eryth Sea - Collectopaedia",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Veg",
+						"ref": "erythsea/Collectopaedia/Veg"
+					},
+					{
+						"name": "Flower",
+						"ref": "erythsea/Collectopaedia/Flower"
+					},
+					{
+						"name": "Animal",
+						"ref": "erythsea/Collectopaedia/Animal"
+					},
+					{
+						"name": "Nature",
+						"ref": "erythsea/Collectopaedia/Nature"
+					},
+					{
+						"name": "Strange",
+						"ref": "erythsea/Collectopaedia/Strange"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_1",
+                        "x": 678,
+                        "y": 520,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Eryth Sea - Landmarks",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Latael Shore",
+						"ref": "erythsea/Latael Shore/Landmark"
+					},
+					{
+						"name": "Centre Gate",
+						"ref": "erythsea/Centre Gate/Landmark"
+					},
+					{
+						"name": "High Entia Tomb",
+						"ref": "erythsea/High Entia Tomb/Landmark"
+					},
+					{
+						"name": "Syrath Lighthouse",
+						"ref": "erythsea/Syrath Lighthouse/Landmark"
+					},
+					{
+						"name": "Faras Cave",
+						"ref": "erythsea/Faras Cave/Landmark"
+					},
+					{
+						"name": "Central Seal Island",
+						"ref": "erythsea/Central Seal Island/Landmark"
+					},
+					{
+						"name": "Soltnar Seal Island",
+						"ref": "erythsea/Soltnar Seal Island/Landmark"
+					},
+					{
+						"name": "Khatorl Seal Island",
+						"ref": "erythsea/Khatorl Seal Island/Landmark"
+					},
+					{
+						"name": "Ether Plant",
+						"ref": "erythsea/Ether Plant/Landmark"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_1",
+                        "x": 678,
+                        "y": 301,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Eryth Sea - Unique Monsters",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Turbulent Belmo",
+						"ref": "erythsea/Turbulent Belmo/Level 36"
+					},
+					{
+						"name": "Clamorous Dablon",
+						"ref": "erythsea/Clamorous Dablon/Level 92"
+					},
+					{
+						"name": "Proper Bandaz",
+						"ref": "erythsea/Proper Bandaz/Level 39"
+					},
+					{
+						"name": "Stormy Belagon",
+						"ref": "erythsea/Stormy Belagon/Level 87"
+					},
+					{
+						"name": "Bizarre Ragoel",
+						"ref": "erythsea/Bizarre Ragoel/Level 88"
+					},
+					{
+						"name": "Funeral Gozra",
+						"ref": "erythsea/Funeral Gozra/Level 42"
+					},
+					{
+						"name": "Flabbergasted Jerome",
+						"ref": "erythsea/Flabbergasted Jerome/Level 38"
+					},
+					{
+						"name": "Lightspeed Sonid",
+						"ref": "erythsea/Lightspeed Sonid/Level 44"
+					},
+					{
+						"name": "Cumulus Danaemos",
+						"ref": "erythsea/Cumulus Danaemos/Level 41"
+					},
+					{
+						"name": "Sacred Zagamei",
+						"ref": "erythsea/Sacred Zagamei/Level 89"
+					},
+					{
+						"name": "Subterranean Zomar",
+						"ref": "erythsea/Subterranean Zomar/Level 40"
+					},
+					{
+						"name": "Peeling Kircheis",
+						"ref": "erythsea/Peeling Kircheis/Level 38"
+					},
+					{
+						"name": "Tempestuous Edegia",
+						"ref": "erythsea/Tempestuous Edegia/Level 39"
+					},
+					{
+						"name": "Deadly Medorlo",
+						"ref": "erythsea/Deadly Medorlo/Level 93"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_1",
+                        "x": 678,
+                        "y": 374,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Ether Mine - Collectopaedia",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Animal",
+						"ref": "ethermine/Collectopaedia/Animal"
+					},
+					{
+						"name": "Bug",
+						"ref": "ethermine/Collectopaedia/Bug"
+					},
+					{
+						"name": "Nature",
+						"ref": "ethermine/Collectopaedia/Nature"
+					},
+					{
+						"name": "Parts",
+						"ref": "ethermine/Collectopaedia/Parts"
+					},
+					{
+						"name": "Strange",
+						"ref": "ethermine/Collectopaedia/Strange"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_1",
+                        "x": 446,
+                        "y": 520,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Ether Mine - Landmarks",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Central Pit - Base Level",
+						"ref": "ethermine/b4f/Central Pit - Base Level/Landmark"
+					},
+					{
+						"name": "Personnel Lift 3",
+						"ref": "ethermine/b3f/Personnel Lift 3/Landmark"
+					},
+					{
+						"name": "Freight Elevator",
+						"ref": "ethermine/b3f/Freight Elevator/Landmark"
+					},
+					{
+						"name": "Regulation Piston",
+						"ref": "ethermine/b1f/Regulation Piston/Landmark"
+					},
+					{
+						"name": "Drainage Tunnel",
+						"ref": "ethermine/gf/Drainage Tunnel/Landmark"
+					},
+					{
+						"name": "Drainage Control Room",
+						"ref": "ethermine/gf/Drainage Control Room/Landmark"
+					},
+					{
+						"name": "Mining Base",
+						"ref": "ethermine/gf/Mining Base/Landmark"
+					},
+					{
+						"name": "Central Pit - Entrance",
+						"ref": "ethermine/gf/Central Pit - Entrance/Landmark"
+					},
+					{
+						"name": "Personnel Lift 2",
+						"ref": "ethermine/gf/Personnel Lift 2/Landmark"
+					},
+					{
+						"name": "Glowmoss Lake",
+						"ref": "ethermine/gf/Glowmoss Lake/Landmark"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_1",
+                        "x": 446,
+                        "y": 301,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Ether Mine - Unique Monsters",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Elegant Marin",
+						"ref": "ethermine/gf/Elegant Marin/Level 29"
+					},
+					{
+						"name": "Vengeful Daulton",
+						"ref": "ethermine/gf/Vengeful Daulton/Level 22"
+					},
+					{
+						"name": "Dark Kisling",
+						"ref": "ethermine/gf/Dark Kisling/Level 20"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_1",
+                        "x": 446,
+                        "y": 374,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Fallen Arm - Collectopaedia",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Veg",
+						"ref": "fallenarm/Collectopaedia/Veg"
+					},
+					{
+						"name": "Fruit",
+						"ref": "fallenarm/Collectopaedia/Fruit"
+					},
+					{
+						"name": "Animal",
+						"ref": "fallenarm/Collectopaedia/Animal"
+					},
+					{
+						"name": "Nature",
+						"ref": "fallenarm/Collectopaedia/Nature"
+					},
+					{
+						"name": "Parts",
+						"ref": "fallenarm/Collectopaedia/Parts"
+					},
+					{
+						"name": "Strange",
+						"ref": "fallenarm/Collectopaedia/Strange"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_3",
+                        "x": 252,
+                        "y": 520,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Fallen Arm - Landmarks",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Wreckage Beach",
+						"ref": "fallenarm/ll/Wreckage Beach/Landmark"
+					},
+					{
+						"name": "Ulna Passage",
+						"ref": "fallenarm/ll/Ulna Passage/Landmark"
+					},
+					{
+						"name": "Inlet Beach",
+						"ref": "fallenarm/ll/Inlet Beach/Landmark"
+					},
+					{
+						"name": "Junks",
+						"ref": "fallenarm/ll/Junks/Landmark"
+					},
+					{
+						"name": "Giant Mechon Debris",
+						"ref": "fallenarm/ll/Giant Mechon Debris/Landmark"
+					},
+					{
+						"name": "Black Wreckage",
+						"ref": "fallenarm/ll/Black Wreckage/Landmark"
+					},
+					{
+						"name": "Connecting Bridge",
+						"ref": "fallenarm/ll/Connecting Bridge/Landmark"
+					},
+					{
+						"name": "Digit 2 Plain",
+						"ref": "fallenarm/ll/Digit 2 Plain/Landmark"
+					},
+					{
+						"name": "Radiocarpea",
+						"ref": "fallenarm/ul/Radiocarpea/Landmark"
+					},
+					{
+						"name": "Rotating Bulkhead",
+						"ref": "fallenarm/ul/Rotating Bulkhead/Landmark"
+					},
+					{
+						"name": "Distant Fingertip",
+						"ref": "fallenarm/ul/Distant Fingertip/Landmark"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_3",
+                        "x": 252,
+                        "y": 301,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Fallen Arm - Unique Monsters",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Prosperous Zepar",
+						"ref": "fallenarm/ll/Prosperous Zepar/Level 56"
+					},
+					{
+						"name": "Affluent Beleth",
+						"ref": "fallenarm/ll/Affluent Beleth/Level 57"
+					},
+					{
+						"name": "Aged Leraje",
+						"ref": "fallenarm/ll/Aged Leraje/Level 56"
+					},
+					{
+						"name": "Powerful Eligos",
+						"ref": "fallenarm/ll/Powerful Eligos/Level 80"
+					},
+					{
+						"name": "Splendid Botis",
+						"ref": "fallenarm/ll/Splendid Botis/Level 58"
+					},
+					{
+						"name": "Evil Bathin",
+						"ref": "fallenarm/ll/Evil Bathin/Level 54"
+					},
+					{
+						"name": "Ancient Daedala",
+						"ref": "fallenarm/ll/Ancient Daedala/Level 105"
+					},
+					{
+						"name": "Wicked Sallos",
+						"ref": "fallenarm/ul/Wicked Sallos/Level 95"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_3",
+                        "x": 252,
+                        "y": 374,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Frontier Village - Collectopaedia",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Fruit",
+						"ref": "frontiervillage/Collectopaedia/Fruit"
+					},
+					{
+						"name": "Bug",
+						"ref": "frontiervillage/Collectopaedia/Bug"
+					},
+					{
+						"name": "Strange",
+						"ref": "frontiervillage/Collectopaedia/Strange"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_1",
+                        "x": 619,
+                        "y": 520,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Frontier Village - Landmarks",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Entry Bridge",
+						"ref": "frontiervillage/bf1/Entry Bridge/Landmark"
+					},
+					{
+						"name": "Nopon Tower",
+						"ref": "frontiervillage/gf/Nopon Tower/Landmark"
+					},
+					{
+						"name": "Sacred Altar",
+						"ref": "frontiervillage/gf/Sacred Altar/Landmark"
+					},
+					{
+						"name": "Pollen Works",
+						"ref": "frontiervillage/4f/Pollen Works/Landmark"
+					},
+					{
+						"name": "Rikis House",
+						"ref": "frontiervillage/4f/Rikis House/Landmark"
+					},
+					{
+						"name": "Chiefs Residence",
+						"ref": "frontiervillage/6f/Chiefs Residence/Landmark"
+					},
+					{
+						"name": "Prophecy Hut",
+						"ref": "frontiervillage/7f/Prophecy Hut/Landmark"
+					},
+					{
+						"name": "Contemplation Terrace",
+						"ref": "frontiervillage/8f/Contemplation Terrace/Landmark"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_1",
+                        "x": 619,
+                        "y": 301,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Frontier Village - Unique Monsters",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Frenzied Bana",
+						"ref": "frontiervillage/8f/Frenzied Bana/Level 78"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_1",
+                        "x": 619,
+                        "y": 374,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Galahad Fortress - Collectopaedia",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Bug",
+						"ref": "galahadfortress/Collectopaedia/Bug"
+					},
+					{
+						"name": "Parts",
+						"ref": "galahadfortress/Collectopaedia/Parts"
+					},
+					{
+						"name": "Strange",
+						"ref": "galahadfortress/Collectopaedia/Strange"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_3",
+                        "x": 194,
+                        "y": 520,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Galahad Fortress - Landmarks",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Fortress Depths",
+						"ref": "galahadfortress/bf4/Fortress Depths/Landmark"
+					},
+					{
+						"name": "Ether Blast Furnace",
+						"ref": "galahadfortress/bf2/Ether Blast Furnace/Landmark"
+					},
+					{
+						"name": "Preparation Bay",
+						"ref": "galahadfortress/bf2/Preparation Bay/Landmark"
+					},
+					{
+						"name": "Main Control Room",
+						"ref": "galahadfortress/bf1/Main Control Room/Landmark"
+					},
+					{
+						"name": "Ether Influx Conduit",
+						"ref": "galahadfortress/gf/Ether Influx Conduit/Landmark"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_3",
+                        "x": 194,
+                        "y": 301,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Galahad Fortress - Unique Monsters",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Glorious Jurom",
+						"ref": "galahadfortress/bf2/Glorious Jurom/Level 55"
+					},
+					{
+						"name": "Glacier Acon",
+						"ref": "galahadfortress/bf1/Glacier Acon/Level 52"
+					},
+					{
+						"name": "Precious Retrato",
+						"ref": "galahadfortress/gf/Precious Retrato/Level 53"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_3",
+                        "x": 194,
+                        "y": 374,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "High Entia Tomb - Collectopaedia",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Bug",
+						"ref": "highentiatomb/Collectopaedia/Bug"
+					},
+					{
+						"name": "Parts",
+						"ref": "highentiatomb/Collectopaedia/Parts"
+					},
+					{
+						"name": "Strange",
+						"ref": "highentiatomb/Collectopaedia/Strange"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_1",
+                        "x": 794,
+                        "y": 520,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "High Entia Tomb - Landmarks",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Tomb Approach",
+						"ref": "highentiatomb/gf/Tomb Approach/Landmark"
+					},
+					{
+						"name": "Sealed Chamber",
+						"ref": "highentiatomb/gf/Sealed Chamber/Landmark"
+					},
+					{
+						"name": "Ceremony Hall",
+						"ref": "highentiatomb/1f/Ceremony Hall/Landmark"
+					},
+					{
+						"name": "Tomb Robber Pool",
+						"ref": "highentiatomb/1f/Tomb Robber Pool/Landmark"
+					},
+					{
+						"name": "Valley of Emperors",
+						"ref": "highentiatomb/2f/Valley of Emperors/Landmark"
+					},
+					{
+						"name": "Tower of Trials - Bridge",
+						"ref": "highentiatomb/2f/Tower of Trials - Bridge/Landmark"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_1",
+                        "x": 794,
+                        "y": 301,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "High Entia Tomb - Unique Monsters",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Furious Jozan",
+						"ref": "highentiatomb/gf/Furious Jozan/Level 96"
+					},
+					{
+						"name": "Calm Anzabi",
+						"ref": "highentiatomb/2f/Calm Anzabi/Level 38"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_1",
+                        "x": 794,
+                        "y": 374,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Makna Forest - Collectopaedia",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Veg",
+						"ref": "maknaforest/Collectopaedia/Veg"
+					},
+					{
+						"name": "Fruit",
+						"ref": "maknaforest/Collectopaedia/Fruit"
+					},
+					{
+						"name": "Flower",
+						"ref": "maknaforest/Collectopaedia/Flower"
+					},
+					{
+						"name": "Animal",
+						"ref": "maknaforest/Collectopaedia/Animal"
+					},
+					{
+						"name": "Bug",
+						"ref": "maknaforest/Collectopaedia/Bug"
+					},
+					{
+						"name": "Strange",
+						"ref": "maknaforest/Collectopaedia/Strange"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_1",
+                        "x": 561,
+                        "y": 520,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Makna Forest - Landmarks",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Makna Path",
+						"ref": "maknaforest/Makna Path/Landmark"
+					},
+					{
+						"name": "Agni Tablet",
+						"ref": "maknaforest/Agni Tablet/Landmark"
+					},
+					{
+						"name": "Waypoint Beacon",
+						"ref": "maknaforest/Waypoint Beacon/Landmark"
+					},
+					{
+						"name": "Lakeside",
+						"ref": "maknaforest/Lakeside/Landmark"
+					},
+					{
+						"name": "Divine Sanctuary",
+						"ref": "maknaforest/Divine Sanctuary/Landmark"
+					},
+					{
+						"name": "Seahorse Islet",
+						"ref": "maknaforest/Seahorse Islet/Landmark"
+					},
+					{
+						"name": "Nopon Arch",
+						"ref": "maknaforest/Nopon Arch/Landmark"
+					},
+					{
+						"name": "Twisted Tree Gate",
+						"ref": "maknaforest/Twisted Tree Gate/Landmark"
+					},
+					{
+						"name": "Village Entrance",
+						"ref": "maknaforest/Village Entrance/Landmark"
+					},
+					{
+						"name": "Windmill Pavilion",
+						"ref": "maknaforest/Windmill Pavilion/Landmark"
+					},
+					{
+						"name": "Glowmoss Trihenge",
+						"ref": "maknaforest/Glowmoss Trihenge/Landmark"
+					},
+					{
+						"name": "Sparkling Pool",
+						"ref": "maknaforest/Sparkling Pool/Landmark"
+					},
+					{
+						"name": "Pod Landing Site",
+						"ref": "maknaforest/Pod Landing Site/Landmark"
+					},
+					{
+						"name": "Valak Pass",
+						"ref": "maknaforest/Valak Pass/Landmark"
+					},
+					{
+						"name": "King Agnis Tomb",
+						"ref": "maknaforest/King Agnis Tomb/Landmark"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_1",
+                        "x": 561,
+                        "y": 301,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Makna Forest - Unique Monsters",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Agile Albatro",
+						"ref": "maknaforest/Agile Albatro/Level 33"
+					},
+					{
+						"name": "Lazy Bluco",
+						"ref": "maknaforest/Lazy Bluco/Level 34"
+					},
+					{
+						"name": "Shimmering Forte",
+						"ref": "maknaforest/Shimmering Forte/Level 33"
+					},
+					{
+						"name": "Obsessive Galgaron",
+						"ref": "maknaforest/Obsessive Galgaron/Level 35"
+					},
+					{
+						"name": "Breezy Zolos",
+						"ref": "maknaforest/Breezy Zolos/Level 37"
+					},
+					{
+						"name": "Magnificent Digalus",
+						"ref": "maknaforest/Magnificent Digalus/Level 99"
+					},
+					{
+						"name": "Illustrious Golteus",
+						"ref": "maknaforest/Illustrious Golteus/Level 98"
+					},
+					{
+						"name": "Unreliable Rezno",
+						"ref": "maknaforest/Unreliable Rezno/Level 96"
+					},
+					{
+						"name": "Elder Gragus",
+						"ref": "maknaforest/Elder Gragus/Level 34"
+					},
+					{
+						"name": "Brutal Gravar",
+						"ref": "maknaforest/Brutal Gravar/Level 46"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_1",
+                        "x": 561,
+                        "y": 374,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Mechonis Field - Collectopaedia",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Veg",
+						"ref": "mechonisfield/Collectopaedia/Veg"
+					},
+					{
+						"name": "Flower",
+						"ref": "mechonisfield/Collectopaedia/Flower"
+					},
+					{
+						"name": "Bug",
+						"ref": "mechonisfield/Collectopaedia/Bug"
+					},
+					{
+						"name": "Nature",
+						"ref": "mechonisfield/Collectopaedia/Nature"
+					},
+					{
+						"name": "Parts",
+						"ref": "mechonisfield/Collectopaedia/Parts"
+					},
+					{
+						"name": "Strange",
+						"ref": "mechonisfield/Collectopaedia/Strange"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_3",
+                        "x": 308,
+                        "y": 520,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Mechonis Field - Landmarks",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Left Leg Cooling Outlet",
+						"ref": "mechonisfield/gf/Left Leg Cooling Outlet/Landmark"
+					},
+					{
+						"name": "GF Main Power Switch",
+						"ref": "mechonisfield/gf/GF Main Power Switch/Landmark"
+					},
+					{
+						"name": "1F Main Power Switch",
+						"ref": "mechonisfield/1f/1F Main Power Switch/Landmark"
+					},
+					{
+						"name": "3F Main Power Switch",
+						"ref": "mechonisfield/3f/3F Main Power Switch/Landmark"
+					},
+					{
+						"name": "Lower Bulkhead Bridge",
+						"ref": "mechonisfield/3f/Lower Bulkhead Bridge/Landmark"
+					},
+					{
+						"name": "Upper Bulkhead Bridge",
+						"ref": "mechonisfield/4f/Upper Bulkhead Bridge/Landmark"
+					},
+					{
+						"name": "4F Main Power Switch",
+						"ref": "mechonisfield/4f/4F Main Power Switch/Landmark"
+					},
+					{
+						"name": "Great Battle Scar",
+						"ref": "mechonisfield/4f/Great Battle Scar/Landmark"
+					},
+					{
+						"name": "Machina Refuge",
+						"ref": "mechonisfield/4f/Machina Refuge/Landmark"
+					},
+					{
+						"name": "1st Zebrai Bulkhead",
+						"ref": "mechonisfield/5f/1st Zebrai Bulkhead/Landmark"
+					},
+					{
+						"name": "2nd Gamalt Bulkhead",
+						"ref": "mechonisfield/5f/2nd Gamalt Bulkhead/Landmark"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_3",
+                        "x": 308,
+                        "y": 301,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Mechonis Field - Unique Monsters",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Commander Oracion",
+						"ref": "mechonisfield/bf1/Commander Oracion/Level 61"
+					},
+					{
+						"name": "Destroyer Salvacion",
+						"ref": "mechonisfield/2f/Destroyer Salvacion/Level 59"
+					},
+					{
+						"name": "Amorous Arca",
+						"ref": "mechonisfield/3f/Amorous Arca/Level 57"
+					},
+					{
+						"name": "Revolutionary Bifrons",
+						"ref": "mechonisfield/4f/Revolutionary Bifrons/Level 60"
+					},
+					{
+						"name": "Infernal Crocell",
+						"ref": "mechonisfield/4f/Infernal Crocell/Level 58"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_3",
+                        "x": 308,
+                        "y": 374,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Memory Space - Landmarks",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Saturn",
+						"ref": "memoryspace/Saturn/Landmark"
+					},
+					{
+						"name": "Jupiter",
+						"ref": "memoryspace/Jupiter/Landmark"
+					},
+					{
+						"name": "Mars",
+						"ref": "memoryspace/Mars/Landmark"
+					},
+					{
+						"name": "Moon",
+						"ref": "memoryspace/Moon/Landmark"
+					},
+					{
+						"name": "Sentient Genesis",
+						"ref": "memoryspace/Sentient Genesis/Landmark"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_3",
+                        "x": 598,
+                        "y": 301,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Story Bosses",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Mechon M82",
+						"access_rules": [
+							""
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Common Caterpile",
+						"access_rules": [
+							"$Colony9Access"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Ancient Machines",
+						"access_rules": [
+							"$TephraCaveAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Mechon M63",
+						"access_rules": [
+							"$TephraCaveAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Mechon M51",
+						"access_rules": [
+							"$TephraCaveAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Mechon M72",
+						"access_rules": [
+							"$TephraCaveAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Mechon M82",
+						"access_rules": [
+							"$TephraCaveAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Metal Face (Colony 9)",
+						"access_rules": [
+							"$TephraCaveAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Director Arachnos",
+						"access_rules": [
+							"$TephraCaveAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Arachno Queen",
+						"access_rules": [
+							"$TephraCaveAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "BerserkArduns",
+						"access_rules": [
+							"$BionisLegAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Mechon M71",
+						"access_rules": [
+							"$BionisLegAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Mysterious Face",
+						"access_rules": [
+							"$BionisLegAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Mechon M53X",
+						"access_rules": [
+							"$EtherMineAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Xord",
+						"access_rules": [
+							"$EtherMineAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Xord (Freight Elevator)",
+						"access_rules": [
+							"$EtherMineAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Mechon M64X",
+						"access_rules": [
+							"$EtherMineAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Satorl Guardian",
+						"access_rules": [
+							"$SatorlMarshAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Puera Telethia",
+						"access_rules": [
+							"$MaknaForestAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Leone Telethia",
+						"access_rules": [
+							"$FrontierVillageAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Bionite Order Entia",
+						"access_rules": [
+							"$HighEntiaTombAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Nero Andos",
+						"access_rules": [
+							"$HighEntiaTombAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Hover Astas",
+						"access_rules": [
+							"$HighEntiaTombAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Orluga Rufus",
+						"access_rules": [
+							"$HighEntiaTombAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Tyrea",
+						"access_rules": [
+							"$HighEntiaTombAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Solidum Telethia",
+						"access_rules": [
+							"$HighEntiaTombAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Skyray",
+						"access_rules": [
+							"$HighEntiaTombAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Metal Face (Prison Island)",
+						"access_rules": [
+							"$PrisonIsland1Access"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Mumkhar (Valak Mountain)",
+						"access_rules": [
+							"$ValakMountainAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Mumkhar (Sword Valley)",
+						"access_rules": [
+							"$SwordValleyAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Face Nemesis",
+						"access_rules": [
+							"$GalahadFortressAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Gold Face",
+						"access_rules": [
+							"$GalahadFortressAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "M83 Predator Unit",
+						"access_rules": [
+							"$FallenArmAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Offensive Seeker Unit",
+						"access_rules": [
+							"$FallenArmAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Jade Face",
+						"access_rules": [
+							"$MechonisFieldAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "M88 - RAPIDs",
+						"access_rules": [
+							"$AgnirathaAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Gadolt",
+						"access_rules": [
+							"$AgnirathaAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Egil",
+						"access_rules": [
+							"$AgnirathaAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Yaldabaoth (Agniratha)",
+						"access_rules": [
+							"$AgnirathaAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Apocrypha Generator",
+						"access_rules": [
+							"$AgnirathaAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Yaldabaoth (Mechonis Core)",
+						"access_rules": [
+							"$MechonisCoreAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Zanza (Mechonis Core)",
+						"access_rules": [
+							"$MechonisCoreAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Sureny Telethia (Mechonis Core)",
+						"access_rules": [
+							"$MechonisCoreAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Sureny Telethia (Junks)",
+						"access_rules": [
+							"$MechonisCoreAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Sero Telethia",
+						"access_rules": [
+							"$MechonisCoreAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Sureny Telethia (Colony 6)",
+						"access_rules": [
+							"$MechonisCoreAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Sani Telethia",
+						"access_rules": [
+							"$MechonisCoreAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Disciple Lorithia",
+						"access_rules": [
+							"$BionisInterior2Access"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Obelis Obart",
+						"access_rules": [
+							"$PrisonIsland2Access"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Demon Pavlovsk",
+						"access_rules": [
+							"$PrisonIsland2Access"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Master Obart",
+						"access_rules": [
+							"$PrisonIsland2Access"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Dragon King Alcar",
+						"access_rules": [
+							"$PrisonIsland2Access"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Disciple Dickson",
+						"access_rules": [
+							"$PrisonIsland2Access"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					},
+					{
+						"name": "Zanza (Memory Space)",
+						"access_rules": [
+							"$MemorySpaceAccess"
+						],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_1",
+                        "x": 333,
+                        "y": 88,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Prison Island - Collectopaedia",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Fruit",
+						"ref": "prisonisland2/Collectopaedia/Fruit"
+					},
+					{
+						"name": "Animal",
+						"ref": "prisonisland2/Collectopaedia/Animal"
+					},
+					{
+						"name": "Bug",
+						"ref": "prisonisland2/Collectopaedia/Bug"
+					},
+					{
+						"name": "Nature",
+						"ref": "prisonisland2/Collectopaedia/Nature"
+					},
+					{
+						"name": "Parts",
+						"ref": "prisonisland2/Collectopaedia/Parts"
+					},
+					{
+						"name": "Strange",
+						"ref": "prisonisland2/Collectopaedia/Strange"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_3",
+                        "x": 540,
+                        "y": 520,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Prison Island - Landmarks",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+                    {
+                        "name": "High Entia Transporter",
+                        "ref": "prisonisland1/gf/High Entia Transporter/Landmark"
+                    },
+                    {
+                        "name": "Prison Gate",
+                        "ref": "prisonisland1/gf/Prison Gate/Landmark"
+                    },
+                    {
+                        "name": "Prison Terrace",
+                        "ref": "prisonisland1/6f/Prison Terrace/Landmark"
+                    },
+					{
+						"name": "Bridge of Grief",
+						"ref": "prisonisland2/gf/Bridge of Grief/Landmark"
+					},
+					{
+						"name": "Prison Gate (Sunken)",
+						"ref": "prisonisland2/gf/Prison Gate (Sunken)/Landmark"
+					},
+					{
+						"name": "Empty Throne",
+						"ref": "prisonisland2/3f/Empty Throne/Landmark"
+					},
+					{
+						"name": "Gondorl Cathedral",
+						"ref": "prisonisland2/5f/Gondorl Cathedral/Landmark"
+					},
+					{
+						"name": "Prison Terrace (Sunken)",
+						"ref": "prisonisland2/6f/Prison Terrace (Sunken)/Landmark"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_3",
+                        "x": 540,
+                        "y": 301,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Prison Island - Unique Monsters",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Abnormal Clone Barg",
+						"ref": "prisonisland2/gf/Abnormal Clone Barg/Level 77"
+					},
+					{
+						"name": "Majestic Clone Barg",
+						"ref": "prisonisland2/gf/Majestic Clone Barg/Level 77"
+					},
+					{
+						"name": "Ageless Moabit",
+						"ref": "prisonisland2/gf/Ageless Moabit/Level 75"
+					},
+					{
+						"name": "Serene Imlaly",
+						"ref": "prisonisland2/1f/Serene Imlaly/Level 76"
+					},
+					{
+						"name": "Cold Ageshu",
+						"ref": "prisonisland2/1f/Cold Ageshu/Level 77"
+					},
+					{
+						"name": "Inferno Heinrich",
+						"ref": "prisonisland2/1f/Inferno Heinrich/Level 76"
+					},
+					{
+						"name": "Fiendish Auburn",
+						"ref": "prisonisland2/4f/Fiendish Auburn/Level 78"
+					},
+					{
+						"name": "Masterful Gigapur",
+						"ref": "prisonisland2/5f/Masterful Gigapur/Level 77"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_3",
+                        "x": 540,
+                        "y": 374,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Satorl Marsh - Collectopaedia",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Veg",
+						"ref": "satorlmarsh/Collectopaedia/Veg"
+					},
+					{
+						"name": "Flower",
+						"ref": "satorlmarsh/Collectopaedia/Flower"
+					},
+					{
+						"name": "Animal",
+						"ref": "satorlmarsh/Collectopaedia/Animal"
+					},
+					{
+						"name": "Nature",
+						"ref": "satorlmarsh/Collectopaedia/Nature"
+					},
+					{
+						"name": "Parts",
+						"ref": "satorlmarsh/Collectopaedia/Parts"
+					},
+					{
+						"name": "Strange",
+						"ref": "satorlmarsh/Collectopaedia/Strange"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_1",
+                        "x": 503,
+                        "y": 520,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Satorl Marsh - Landmarks",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Kelsher Wetland",
+						"ref": "satorlmarsh/Kelsher Wetland/Landmark"
+					},
+					{
+						"name": "Nopon Merchant Camp",
+						"ref": "satorlmarsh/Nopon Merchant Camp/Landmark"
+					},
+					{
+						"name": "Crown Tree",
+						"ref": "satorlmarsh/Crown Tree/Landmark"
+					},
+					{
+						"name": "Silent Obelisk",
+						"ref": "satorlmarsh/Silent Obelisk/Landmark"
+					},
+					{
+						"name": "Glowing Obelisk",
+						"ref": "satorlmarsh/Glowing Obelisk/Landmark"
+					},
+					{
+						"name": "Sororal Statues",
+						"ref": "satorlmarsh/Sororal Statues/Landmark"
+					},
+					{
+						"name": "Statue Summit",
+						"ref": "satorlmarsh/Statue Summit/Landmark"
+					},
+					{
+						"name": "Shining Pond",
+						"ref": "satorlmarsh/Shining Pond/Landmark"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_1",
+                        "x": 503,
+                        "y": 301,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Satorl Marsh - Unique Monsters",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Eternal Palsadia",
+						"ref": "satorlmarsh/Eternal Palsadia/Level 91"
+					},
+					{
+						"name": "Cautious Balteid",
+						"ref": "satorlmarsh/Cautious Balteid/Level 26"
+					},
+					{
+						"name": "Amber Fischer",
+						"ref": "satorlmarsh/Amber Fischer/Level 27"
+					},
+					{
+						"name": "Swift Zektol",
+						"ref": "satorlmarsh/Swift Zektol/Level 28"
+					},
+					{
+						"name": "Indomitable Daulton",
+						"ref": "satorlmarsh/Indomitable Daulton/Level 85"
+					},
+					{
+						"name": "Stormy Widardun",
+						"ref": "satorlmarsh/Stormy Widardun/Level 25"
+					},
+					{
+						"name": "Reckless Godwin",
+						"ref": "satorlmarsh/Reckless Godwin/Level 31"
+					},
+					{
+						"name": "Tumultuous Felix",
+						"ref": "satorlmarsh/Tumultuous Felix/Level 27"
+					},
+					{
+						"name": "Aggressive Cornelius",
+						"ref": "satorlmarsh/Aggressive Cornelius/Level 28"
+					},
+					{
+						"name": "Veteran Yozel",
+						"ref": "satorlmarsh/Veteran Yozel/Level 83"
+					},
+					{
+						"name": "Sunlight Schvaik",
+						"ref": "satorlmarsh/Sunlight Schvaik/Level 30"
+					},
+					{
+						"name": "Despotic Arsene",
+						"ref": "satorlmarsh/Despotic Arsene/Level 108"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_1",
+                        "x": 503,
+                        "y": 374,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Sword Valley - Collectopaedia",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Veg",
+						"ref": "swordvalley/Collectopaedia/Veg"
+					},
+					{
+						"name": "Fruit",
+						"ref": "swordvalley/Collectopaedia/Fruit"
+					},
+					{
+						"name": "Flower",
+						"ref": "swordvalley/Collectopaedia/Flower"
+					},
+					{
+						"name": "Parts",
+						"ref": "swordvalley/Collectopaedia/Parts"
+					},
+					{
+						"name": "Strange",
+						"ref": "swordvalley/Collectopaedia/Strange"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_3",
+                        "x": 136,
+                        "y": 520,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Sword Valley - Landmarks",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Bionis Thumb",
+						"ref": "swordvalley/Bionis Thumb/Landmark"
+					},
+					{
+						"name": "Supply Convoy",
+						"ref": "swordvalley/Supply Convoy/Landmark"
+					},
+					{
+						"name": "Ged Fortress",
+						"ref": "swordvalley/Ged Fortress/Landmark"
+					},
+					{
+						"name": "Dolgan Outpost",
+						"ref": "swordvalley/Dolgan Outpost/Landmark"
+					},
+					{
+						"name": "Enalda Control Base",
+						"ref": "swordvalley/Enalda Control Base/Landmark"
+					},
+					{
+						"name": "Heavy Machine Depot",
+						"ref": "swordvalley/Heavy Machine Depot/Landmark"
+					},
+					{
+						"name": "Control Tower (Sword Valley)",
+						"ref": "swordvalley/Control Tower (Sword Valley)/Landmark"
+					},
+					{
+						"name": "Radio Tower",
+						"ref": "swordvalley/Radio Tower/Landmark"
+					},
+					{
+						"name": "Fortress Rear Entrance",
+						"ref": "swordvalley/Fortress Rear Entrance/Landmark"
+					},
+					{
+						"name": "Monado Wound",
+						"ref": "swordvalley/Monado Wound/Landmark"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_3",
+                        "x": 136,
+                        "y": 301,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Sword Valley - Unique Monsters",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Prudent Purson",
+						"ref": "swordvalley/Prudent Purson/Level 49"
+					},
+					{
+						"name": "Tranquil Morax",
+						"ref": "swordvalley/Tranquil Morax/Level 50"
+					},
+					{
+						"name": "Defective Ipos",
+						"ref": "swordvalley/Defective Ipos/Level 50"
+					},
+					{
+						"name": "Benevolent Aim",
+						"ref": "swordvalley/Benevolent Aim/Level 51"
+					},
+					{
+						"name": "Mischievious Naberius",
+						"ref": "swordvalley/Mischievious Naberius/Level 57"
+					},
+					{
+						"name": "Fate Labolas",
+						"ref": "swordvalley/Fate Labolas/Level 51"
+					},
+					{
+						"name": "Kamikaze Bune",
+						"ref": "swordvalley/Kamikaze Bune/Level 53"
+					},
+					{
+						"name": "Lightning Ronove",
+						"ref": "swordvalley/Lightning Ronove/Level 55"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_3",
+                        "x": 136,
+                        "y": 374,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Tephra Cave - Collectopaedia",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Fruit",
+						"ref": "tephracave/Collectopaedia/Fruit"
+					},
+					{
+						"name": "Flower",
+						"ref": "tephracave/Collectopaedia/Flower"
+					},
+					{
+						"name": "Animal",
+						"ref": "tephracave/Collectopaedia/Animal"
+					},
+					{
+						"name": "Bug",
+						"ref": "tephracave/Collectopaedia/Bug"
+					},
+					{
+						"name": "Nature",
+						"ref": "tephracave/Collectopaedia/Nature"
+					},
+					{
+						"name": "Strange",
+						"ref": "tephracave/Collectopaedia/Strange"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_1",
+                        "x": 274,
+                        "y": 520,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Tephra Cave - Landmarks",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Tephra Path",
+						"ref": "tephracave/gf/Tephra Path/Landmark"
+					},
+					{
+						"name": "Mag Mell Ruins",
+						"ref": "tephracave/gf/Mag Mell Ruins/Landmark"
+					},
+					{
+						"name": "Rear Entrance",
+						"ref": "tephracave/gf/Rear Entrance/Landmark"
+					},
+					{
+						"name": "Spring of Grief",
+						"ref": "tephracave/gf/Spring of Grief/Landmark"
+					},
+					{
+						"name": "Vilia Lake",
+						"ref": "tephracave/1f/Vilia Lake/Landmark"
+					},
+					{
+						"name": "Bafalgar Tomb",
+						"ref": "tephracave/1f/Bafalgar Tomb/Landmark"
+					},
+					{
+						"name": "HeavenlyWindow",
+						"ref": "tephracave/2f/HeavenlyWindow/Landmark"
+					},
+					{
+						"name": "Leg Pass",
+						"ref": "tephracave/3f/Leg Pass/Landmark"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_1",
+                        "x": 274,
+                        "y": 301,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Tephra Cave - Unique Monsters",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Cellar Bugworm",
+						"ref": "tephracave/gf/Cellar Bugworm/Level 10"
+					},
+					{
+						"name": "Wallslide Gwynry",
+						"ref": "tephracave/gf/Wallslide Gwynry/Level 9"
+					},
+					{
+						"name": "Mining Patrichev",
+						"ref": "tephracave/gf/Mining Patrichev/Level 8"
+					},
+					{
+						"name": "Solid Konev",
+						"ref": "tephracave/gf/Solid Konev/Level 10"
+					},
+					{
+						"name": "Reckless Galdon",
+						"ref": "tephracave/gf/Reckless Galdon/Level 95"
+					},
+					{
+						"name": "Judicious Bunnitzol",
+						"ref": "tephracave/gf/Judicious Bunnitzol/Level 94"
+					},
+					{
+						"name": "Gluttonous Eugen",
+						"ref": "tephracave/1f/Gluttonous Eugen/Level 11"
+					},
+					{
+						"name": "Plump Sprahda",
+						"ref": "tephracave/1f/Plump Sprahda/Level 92"
+					},
+					{
+						"name": "Musical Vanflare",
+						"ref": "tephracave/2f/Musical Vanflare/Level 93"
+					},
+					{
+						"name": "Dazzling Tolosnia",
+						"ref": "tephracave/2f/Dazzling Tolosnia/Level 97"
+					},
+					{
+						"name": "Protective Torquidon",
+						"ref": "tephracave/2f/Protective Torquidon/Level 96"
+					},
+					{
+						"name": "Erratic Goliante",
+						"ref": "tephracave/2f/Erratic Goliante/Level 97"
+					},
+					{
+						"name": "Reckless Zanden",
+						"ref": "tephracave/2f/Reckless Zanden/Level 98"
+					},
+					{
+						"name": "Firework Geldesia",
+						"ref": "tephracave/2f/Firework Geldesia/Level 98"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_1",
+                        "x": 274,
+                        "y": 374,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Valak Mountain - Collectopaedia",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Veg",
+						"ref": "valakmountain/Collectopaedia/Veg"
+					},
+					{
+						"name": "Fruit",
+						"ref": "valakmountain/Collectopaedia/Fruit"
+					},
+					{
+						"name": "Flower",
+						"ref": "valakmountain/Collectopaedia/Flower"
+					},
+					{
+						"name": "Animal",
+						"ref": "valakmountain/Collectopaedia/Animal"
+					},
+					{
+						"name": "Nature",
+						"ref": "valakmountain/Collectopaedia/Nature"
+					},
+					{
+						"name": "Strange",
+						"ref": "valakmountain/Collectopaedia/Strange"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_3",
+                        "x": 78,
+                        "y": 520,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Valak Mountain - Landmarks",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Nopon Camp",
+						"ref": "valakmountain/ll/Nopon Camp/Landmark"
+					},
+					{
+						"name": "Harict Chapel",
+						"ref": "valakmountain/ll/Harict Chapel/Landmark"
+					},
+					{
+						"name": "Lava Cave",
+						"ref": "valakmountain/ll/Lava Cave/Landmark"
+					},
+					{
+						"name": "La Luz Church",
+						"ref": "valakmountain/ll/La Luz Church/Landmark"
+					},
+					{
+						"name": "Nofol Tower",
+						"ref": "valakmountain/ll/Nofol Tower/Landmark"
+					},
+					{
+						"name": "Bionis Wrist",
+						"ref": "valakmountain/ll/Bionis Wrist/Landmark"
+					},
+					{
+						"name": "Zokhed Pass",
+						"ref": "valakmountain/ul/Zokhed Pass/Landmark"
+					},
+					{
+						"name": "Mechonis Wound",
+						"ref": "valakmountain/ul/Mechonis Wound/Landmark"
+					},
+					{
+						"name": "Hollow Bone",
+						"ref": "valakmountain/ul/Hollow Bone/Landmark"
+					},
+					{
+						"name": "Befalgar Pedestal",
+						"ref": "valakmountain/ul/Befalgar Pedestal/Landmark"
+					},
+					{
+						"name": "Three Sage Summit",
+						"ref": "valakmountain/ul/Three Sage Summit/Landmark"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_3",
+                        "x": 78,
+                        "y": 301,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			},
+			{
+				"name": "Valak Mountain - Unique Monsters",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [
+					" "
+				],
+				"sections": [
+					{
+						"name": "Agile Barbatos",
+						"ref": "valakmountain/ll/Agile Barbatos/Level 47"
+					},
+					{
+						"name": "Banquet Vassago",
+						"ref": "valakmountain/ll/Banquet Vassago/Level 48"
+					},
+					{
+						"name": "Hidden Gamigin",
+						"ref": "valakmountain/ll/Hidden Gamigin/Level 49"
+					},
+					{
+						"name": "Exposure Wolfol",
+						"ref": "valakmountain/ll/Exposure Wolfol/Level 97"
+					},
+					{
+						"name": "Moonlight Paimon",
+						"ref": "valakmountain/ll/Moonlight Paimon/Level 46"
+					},
+					{
+						"name": "Glorious Buer",
+						"ref": "valakmountain/ll/Glorious Buer/Level 45"
+					},
+					{
+						"name": "Barbaric Sitri",
+						"ref": "valakmountain/ll/Barbaric Sitri/Level 47"
+					},
+					{
+						"name": "Blizzard Belgazas",
+						"ref": "valakmountain/ll/Blizzard Belgazas/Level 114"
+					},
+					{
+						"name": "Conflagrant Raxeal",
+						"ref": "valakmountain/ll/Conflagrant Raxeal/Level 45"
+					},
+					{
+						"name": "Final Marcus",
+						"ref": "valakmountain/ul/Final Marcus/Level 100"
+					},
+					{
+						"name": "Vague Barbas",
+						"ref": "valakmountain/ul/Vague Barbas/Level 46"
+					},
+					{
+						"name": "Wandering Amon",
+						"ref": "valakmountain/ul/Wandering Amon/Level 98"
+					},
+					{
+						"name": "North Star Gusion",
+						"ref": "valakmountain/ul/North Star Gusion/Level 50"
+					},
+					{
+						"name": "Avalanche Abaasy",
+						"ref": "valakmountain/ul/Avalanche Abaasy/Level 120"
+					}
+				],
+				"map_locations": [
+                    {
+                        "map": "overview_3",
+                        "x": 78,
+                        "y": 374,
+                        "size": 20,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
+			}
+		]
+	}
+]

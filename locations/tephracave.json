@@ -1,0 +1,686 @@
+[
+	{
+		"name": "tephracave",
+		"chest_unopened_img": "/images/items/close.png",
+		"chest_opened_img": "/images/items/open.png",
+		"overlay_background": "#000000",
+		"access_rules": ["$TephraCaveAccess"],
+		"children": [
+			{
+				"name": "Collectopaedia",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Fruit",
+						"access_rules": [],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Fruit.png",
+						"chest_opened_img": "/images/items/collectopaedia/FruitDone.png",
+						"item_count": 1
+					},
+					{
+						"name": "Flower",
+						"access_rules": [],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Flower.png",
+						"chest_opened_img": "/images/items/collectopaedia/FlowerDone.png",
+						"item_count": 1
+					},
+					{
+						"name": "Animal",
+						"access_rules": [],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Animal.png",
+						"chest_opened_img": "/images/items/collectopaedia/AnimalDone.png",
+						"item_count": 1
+					},
+					{
+						"name": "Bug",
+						"access_rules": [],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Bug.png",
+						"chest_opened_img": "/images/items/collectopaedia/BugDone.png",
+						"item_count": 1
+					},
+					{
+						"name": "Nature",
+						"access_rules": [],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Nature.png",
+						"chest_opened_img": "/images/items/collectopaedia/NatureDone.png",
+						"item_count": 1
+					},
+					{
+						"name": "Strange",
+						"access_rules": [],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Strange.png",
+						"chest_opened_img": "/images/items/collectopaedia/StrangeDone.png",
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "tephracave_gf",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					},
+					{
+						"map": "tephracave_1f",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					},
+					{
+						"map": "tephracave_2f",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					},
+					{
+						"map": "tephracave_3f",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "gf",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"children": [
+					{
+						"name": "Tephra Path",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "tephracave_gf",
+								"x": 577,
+								"y": 568,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Mag Mell Ruins",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "tephracave_gf",
+								"x": 327,
+								"y": 301,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Rear Entrance",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "tephracave_gf",
+								"x": 530,
+								"y": 184,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Spring of Grief",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "tephracave_gf",
+								"x": 210,
+								"y": 267,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Cellar Bugworm",
+						"chest_unopened_img": "/images/mapicons/UM.png",
+						"chest_opened_img": "/images/mapicons/DeadUM.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$Level_10"],
+						"sections": [
+							{
+								"name": "Level 10",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "tephracave_gf",
+								"x": 370,
+								"y": 495,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Wallslide Gwynry",
+						"chest_unopened_img": "/images/mapicons/UM.png",
+						"chest_opened_img": "/images/mapicons/DeadUM.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Level 9",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "tephracave_gf",
+								"x": 428,
+								"y": 290,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Mining Patrichev",
+						"chest_unopened_img": "/images/mapicons/UM.png",
+						"chest_opened_img": "/images/mapicons/DeadUM.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Level 8",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "tephracave_gf",
+								"x": 422,
+								"y": 457,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Solid Konev",
+						"chest_unopened_img": "/images/mapicons/UM.png",
+						"chest_opened_img": "/images/mapicons/DeadUM.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$Level_10"],
+						"sections": [
+							{
+								"name": "Level 10",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "tephracave_gf",
+								"x": 180,
+								"y": 278,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Reckless Galdon",
+						"chest_unopened_img": "/images/mapicons/UM.png",
+						"chest_opened_img": "/images/mapicons/DeadUM.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$Level_85, $MechonisCoreAccess"],
+						"sections": [
+							{
+								"name": "Level 95",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "tephracave_gf",
+								"x": 297,
+								"y": 232,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Judicious Bunnitzol",
+						"chest_unopened_img": "/images/mapicons/UM.png",
+						"chest_opened_img": "/images/mapicons/DeadUM.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$Level_85, $MechonisCoreAccess"],
+						"sections": [
+							{
+								"name": "Level 94",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "tephracave_gf",
+								"x": 151,
+								"y": 121,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
+					}
+				]
+			},
+			{
+				"name": "1f",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"children": [
+					{
+						"name": "Vilia Lake",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "tephracave_1f",
+								"x": 307,
+								"y": 685,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Bafalgar Tomb",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$MechonisCoreAccess"],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "tephracave_1f",
+								"x": 389,
+								"y": 428,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Gluttonous Eugen",
+						"chest_unopened_img": "/images/mapicons/UM.png",
+						"chest_opened_img": "/images/mapicons/DeadUM.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$Level_10"],
+						"sections": [
+							{
+								"name": "Level 11",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "tephracave_1f",
+								"x": 284,
+								"y": 710,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Plump Sprahda",
+						"chest_unopened_img": "/images/mapicons/UM.png",
+						"chest_opened_img": "/images/mapicons/DeadUM.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$Level_85, $MechonisCoreAccess"],
+						"sections": [
+							{
+								"name": "Level 92",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "tephracave_1f",
+								"x": 331,
+								"y": 560,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
+					}
+				]
+			},
+			{
+				"name": "2f",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"children": [
+					{
+						"name": "HeavenlyWindow",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$MechonisCoreAccess"],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "tephracave_2f",
+								"x": 630,
+								"y": 282,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Musical Vanflare",
+						"chest_unopened_img": "/images/mapicons/UM.png",
+						"chest_opened_img": "/images/mapicons/DeadUM.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$Level_85, $MechonisCoreAccess"],
+						"sections": [
+							{
+								"name": "Level 93",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "tephracave_2f",
+								"x": 458,
+								"y": 64,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Dazzling Tolosnia",
+						"chest_unopened_img": "/images/mapicons/UM.png",
+						"chest_opened_img": "/images/mapicons/DeadUM.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$Level_85, $MechonisCoreAccess"],
+						"sections": [
+							{
+								"name": "Level 97",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "tephracave_2f",
+								"x": 464,
+								"y": 478,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Protective Torquidon",
+						"chest_unopened_img": "/images/mapicons/UM.png",
+						"chest_opened_img": "/images/mapicons/DeadUM.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$Level_85, $MechonisCoreAccess"],
+						"sections": [
+							{
+								"name": "Level 96",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "tephracave_2f",
+								"x": 608,
+								"y": 316,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Erratic Goliante",
+						"chest_unopened_img": "/images/mapicons/UM.png",
+						"chest_opened_img": "/images/mapicons/DeadUM.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$Level_85, $MechonisCoreAccess"],
+						"sections": [
+							{
+								"name": "Level 97",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "tephracave_2f",
+								"x": 643,
+								"y": 347,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Reckless Zanden",
+						"chest_unopened_img": "/images/mapicons/UM.png",
+						"chest_opened_img": "/images/mapicons/DeadUM.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$Level_85, $MechonisCoreAccess"],
+						"sections": [
+							{
+								"name": "Level 98",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "tephracave_2f",
+								"x": 358,
+								"y": 600,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Firework Geldesia",
+						"chest_unopened_img": "/images/mapicons/UM.png",
+						"chest_opened_img": "/images/mapicons/DeadUM.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$Level_85, $MechonisCoreAccess"],
+						"sections": [
+							{
+								"name": "Level 98",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "tephracave_2f",
+								"x": 361,
+								"y": 522,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
+					}
+				]
+			},
+			{
+				"name": "3f",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"children": [
+					{
+						"name": "Leg Pass",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "tephracave_3f",
+								"x": 168,
+								"y": 150,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+]

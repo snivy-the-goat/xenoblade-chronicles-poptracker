@@ -1,0 +1,576 @@
+[
+	{
+		"name": "satorlmarsh",
+		"chest_unopened_img": "/images/items/close.png",
+		"chest_opened_img": "/images/items/open.png",
+		"overlay_background": "#000000",
+		"access_rules": ["$SatorlMarshAccess"],
+		"children": [
+			{
+				"name": "Collectopaedia",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Veg",
+						"access_rules": [],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Veg.png",
+						"chest_opened_img": "/images/items/collectopaedia/VegDone.png",
+						"item_count": 1
+					},
+					{
+						"name": "Flower",
+						"access_rules": [],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Flower.png",
+						"chest_opened_img": "/images/items/collectopaedia/FlowerDone.png",
+						"item_count": 1
+					},
+					{
+						"name": "Animal",
+						"access_rules": [],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Animal.png",
+						"chest_opened_img": "/images/items/collectopaedia/AnimalDone.png",
+						"item_count": 1
+					},
+					{
+						"name": "Nature",
+						"access_rules": [],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Nature.png",
+						"chest_opened_img": "/images/items/collectopaedia/NatureDone.png",
+						"item_count": 1
+					},
+					{
+						"name": "Parts",
+						"access_rules": [],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Parts.png",
+						"chest_opened_img": "/images/items/collectopaedia/PartsDone.png",
+						"item_count": 1
+					},
+					{
+						"name": "Strange",
+						"access_rules": [],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Strange.png",
+						"chest_opened_img": "/images/items/collectopaedia/StrangeDone.png",
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Kelsher Wetland",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 22,
+						"y": 180,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Nopon Merchant Camp",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 114,
+						"y": 523,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Crown Tree",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 231,
+						"y": 747,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Silent Obelisk",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 534,
+						"y": 890,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Glowing Obelisk",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 744,
+						"y": 936,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Sororal Statues",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 840,
+						"y": 655,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Statue Summit",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 821,
+						"y": 597,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Shining Pond",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 429,
+						"y": 986,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Eternal Palsadia",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": ["$Level_85"],
+				"sections": [
+					{
+						"name": "Level 91",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 604,
+						"y": 994,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Cautious Balteid",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": ["$Level_22"],
+				"sections": [
+					{
+						"name": "Level 26",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 353,
+						"y": 802,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Amber Fischer",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": ["$Level_22"],
+				"sections": [
+					{
+						"name": "Level 27",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 599,
+						"y": 677,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Swift Zektol",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": ["$Level_22"],
+				"sections": [
+					{
+						"name": "Level 28",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 705,
+						"y": 1050,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Indomitable Daulton",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": ["$Level_85"],
+				"sections": [
+					{
+						"name": "Level 85",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 898,
+						"y": 940,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Stormy Widardun",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": ["$Level_22"],
+				"sections": [
+					{
+						"name": "Level 25",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 294,
+						"y": 553,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Reckless Godwin",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": ["$Level_31"],
+				"sections": [
+					{
+						"name": "Level 31",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 627,
+						"y": 948,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Tumultuous Felix",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": ["$Level_22"],
+				"sections": [
+					{
+						"name": "Level 27",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 568,
+						"y": 935,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Aggressive Cornelius",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": ["$Level_22"],
+				"sections": [
+					{
+						"name": "Level 28",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 604,
+						"y": 1074,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Veteran Yozel",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": ["$Level_77"],
+				"sections": [
+					{
+						"name": "Level 83",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 595,
+						"y": 843,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Sunlight Schvaik",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": ["$Level_22"],
+				"sections": [
+					{
+						"name": "Level 30",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 521,
+						"y": 830,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Despotic Arsene",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": ["$Level_99"],
+				"sections": [
+					{
+						"name": "Level 108",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "satorlmarsh",
+						"x": 756,
+						"y": 860,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			}
+		]
+	}
+]

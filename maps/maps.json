@@ -1,0 +1,446 @@
+[
+	{
+		"name": "agniratha_1f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/Agniratha_1F.png"
+	},
+	{
+		"name": "agniratha_2f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/Agniratha_2F.png"
+	},
+	{
+		"name": "agniratha_3f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/Agniratha_3F.png"
+	},
+	{
+		"name": "agniratha_gf",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/Agniratha_GF.png"
+	},
+	{
+		"name": "agniratha_mc",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/Agniratha_MC.png"
+	},
+	{
+		"name": "alcamoth_1f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/Alcamoth_1F.png"
+	},
+	{
+		"name": "alcamoth_2f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/Alcamoth_2F.png"
+	},
+	{
+		"name": "alcamoth_gf",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/Alcamoth_GF.png"
+	},
+	{
+		"name": "areaaffinitymap",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/AreaAffinityMap.png"
+	},
+	{
+		"name": "bionisinterior_ll",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/BionisInterior_LL.png"
+	},
+	{
+		"name": "bionisinterior_ul",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/BionisInterior_UL.png"
+	},
+	{
+		"name": "bionisleg_ll",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/BionisLeg_LL.png"
+	},
+	{
+		"name": "bionisleg_ul",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/BionisLeg_UL.png"
+	},
+	{
+		"name": "centralfactory_1f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/CentralFactory_1F.png"
+	},
+	{
+		"name": "centralfactory_2f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/CentralFactory_2F.png"
+	},
+	{
+		"name": "centralfactory_3f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/CentralFactory_3F.png"
+	},
+	{
+		"name": "centralfactory_4f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/CentralFactory_4F.png"
+	},
+	{
+		"name": "centralfactory_5f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/CentralFactory_5F.png"
+	},
+	{
+		"name": "centralfactory_gf",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/CentralFactory_GF.png"
+	},
+	{
+		"name": "colony6",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/Colony6.png"
+	},
+	{
+		"name": "colony9",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/Colony9.png"
+	},
+	{
+		"name": "erythsea",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/ErythSea.png"
+	},
+	{
+		"name": "ethermine_gf",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/EtherMine_GF.png"
+	},
+    {
+        "name": "ethermine_b1f",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/EtherMine_B1F.png"
+    },
+    {
+        "name": "ethermine_b2f",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/EtherMine_B2F.png"
+    },
+    {
+        "name": "ethermine_b3f",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/EtherMine_B3F.png"
+    },
+    {
+        "name": "ethermine_b4f",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/EtherMine_B4F.png"
+    },
+	{
+		"name": "fallenarm_ll",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/FallenArm_LL.png"
+	},
+    {
+        "name": "fallenarm_ul",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/FallenArm_UL.png"
+    },
+	{
+		"name": "frontiervillage_b1f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/FrontierVillage_B1F.png"
+	},
+	{
+		"name": "frontiervillage_gf",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/FrontierVillage_GF.png"
+	},
+	{
+		"name": "frontiervillage_1f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/FrontierVillage_1F.png"
+	},
+	{
+		"name": "frontiervillage_2f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/FrontierVillage_2F.png"
+	},
+	{
+		"name": "frontiervillage_3f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/FrontierVillage_3F.png"
+	},
+	{
+		"name": "frontiervillage_4f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/FrontierVillage_4F.png"
+	},
+	{
+		"name": "frontiervillage_5f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/FrontierVillage_5F.png"
+	},
+	{
+		"name": "frontiervillage_6f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/FrontierVillage_6F.png"
+	},
+	{
+		"name": "frontiervillage_7f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/FrontierVillage_7F.png"
+	},
+	{
+		"name": "frontiervillage_8f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/FrontierVillage_8F.png"
+	},
+	{
+		"name": "galahadfortress_gf",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/GalahadFortress_GF.png"
+	},
+	{
+		"name": "galahadfortress_b1f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/GalahadFortress_B1F.png"
+	},
+	{
+		"name": "galahadfortress_b2f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/GalahadFortress_B2F.png"
+	},
+	{
+		"name": "galahadfortress_b3f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/GalahadFortress_B3F.png"
+	},
+	{
+		"name": "galahadfortress_b4f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/GalahadFortress_B4F.png"
+	},
+	{
+		"name": "highentiatomb_gf",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/HighEntiaTomb_GF.png"
+	},
+	{
+		"name": "highentiatomb_b1f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/HighEntiaTomb_B1F.png"
+	},
+	{
+		"name": "highentiatomb_b2f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/HighEntiaTomb_B2F.png"
+	},
+	{
+		"name": "maknaforest",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/MaknaForest.png"
+	},
+    {
+		"name": "mechonisfield_b1f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/MechonisField_B1F.png"
+	},
+	{
+		"name": "mechonisfield_gf",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/MechonisField_GF.png"
+	},
+	{
+		"name": "mechonisfield_1f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/MechonisField_1F.png"
+	},
+	{
+		"name": "mechonisfield_2f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/MechonisField_2F.png"
+	},
+	{
+		"name": "mechonisfield_3f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/MechonisField_3F.png"
+	},
+	{
+		"name": "mechonisfield_4f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/MechonisField_4F.png"
+	},
+	{
+		"name": "mechonisfield_5f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/MechonisField_5F.png"
+	},
+	{
+        "name": "memoryspace",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/MemorySpace.png"
+    },
+    {
+        "name": "overview_1",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Overview_1.png"
+	},
+    {
+        "name": "overview_2",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Overview_2.png"
+	},
+    {
+        "name": "overview_3",
+        "location_size": 6,
+        "location_border_thickness": 1,
+        "img": "images/maps/Overview_3.png"
+	},
+	{
+		"name": "prisonisland_gf",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/PrisonIsland_gf.png"
+	},
+    {
+		"name": "prisonisland_1f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/PrisonIsland_1F.png"
+	},
+	{
+		"name": "prisonisland_2f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/PrisonIsland_2F.png"
+	},
+	{
+		"name": "prisonisland_3f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/PrisonIsland_3F.png"
+	},
+	{
+		"name": "prisonisland_4f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/PrisonIsland_4F.png"
+	},
+	{
+		"name": "prisonisland_5f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/PrisonIsland_5F.png"
+	},
+	{
+		"name": "prisonisland_6f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/PrisonIsland_6F.png"
+	},
+	{
+		"name": "satorlmarsh",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/SatorlMarsh.png"
+	},
+	{
+		"name": "swordvalley",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/SwordValley.png"
+	},
+	{
+		"name": "tephracave_gf",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/TephraCave_GF.png"
+	},
+    {
+		"name": "tephracave_1f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/TephraCave_1F.png"
+    },
+    {
+		"name": "tephracave_2f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/TephraCave_2F.png"
+    },
+    {
+		"name": "tephracave_3f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/TephraCave_3F.png"
+    },
+	{
+		"name": "valakmountain_ll",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/ValakMountain_LL.png"
+	},
+	{
+		"name": "valakmountain_ul",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/ValakMountain_UL.png"
+	}
+]

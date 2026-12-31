@@ -1,0 +1,45 @@
+{
+	"tracker_default": {
+		"type": "container",
+		"background": "#00000000",
+		"content": {
+			"type": "dock",
+			"content": [
+				{
+					"type": "dock",
+                    "dock": "left",
+					"dropshadow": true,
+					"content": [
+						{
+							"type": "dock",
+                            "dropshadow": true,
+							"content": [
+                                {
+                                    "type": "layout",
+                                    "h_alignment": "center",
+                                    "v_alignment": "center",
+									"key": "tabbed_items_vertical"
+								}
+							]
+						}
+                    ]
+                },
+                {
+                    "type": "dock",
+                    "dropshadow": true,
+                    "content": [
+						{
+                            "type": "dock",
+							"content": [
+								{
+									"type": "layout",
+									"key": "tabbed_maps"
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	}
+}

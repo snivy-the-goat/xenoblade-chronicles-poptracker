@@ -1,0 +1,503 @@
+[
+	{
+		"name": "prisonisland2",
+		"chest_unopened_img": "/images/items/close.png",
+		"chest_opened_img": "/images/items/open.png",
+		"overlay_background": "#000000",
+		"access_rules": ["$PrisonIsland2Access"],
+		"children": [
+			{
+				"name": "Collectopaedia",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Fruit",
+						"access_rules": [],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Fruit.png",
+						"chest_opened_img": "/images/items/collectopaedia/FruitDone.png",
+						"item_count": 1
+					},
+					{
+						"name": "Animal",
+						"access_rules": [],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Animal.png",
+						"chest_opened_img": "/images/items/collectopaedia/AnimalDone.png",
+						"item_count": 1
+					},
+					{
+						"name": "Bug",
+						"access_rules": [],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Bug.png",
+						"chest_opened_img": "/images/items/collectopaedia/BugDone.png",
+						"item_count": 1
+					},
+					{
+						"name": "Nature",
+						"access_rules": [],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Nature.png",
+						"chest_opened_img": "/images/items/collectopaedia/NatureDone.png",
+						"item_count": 1
+					},
+					{
+						"name": "Parts",
+						"access_rules": [],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Parts.png",
+						"chest_opened_img": "/images/items/collectopaedia/PartsDone.png",
+						"item_count": 1
+					},
+					{
+						"name": "Strange",
+						"access_rules": [],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Strange.png",
+						"chest_opened_img": "/images/items/collectopaedia/StrangeDone.png",
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "prisonisland_gf",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					},
+					{
+						"map": "prisonisland_1f",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					},
+					{
+						"map": "prisonisland_2f",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					},
+					{
+						"map": "prisonisland_3f",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					},
+					{
+						"map": "prisonisland_4f",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					},
+					{
+						"map": "prisonisland_5f",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					},
+					{
+						"map": "prisonisland_6f",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "gf",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"children": [
+					{
+						"name": "Bridge of Grief",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "prisonisland_gf",
+								"x": 380,
+								"y": 195,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Prison Gate (Sunken)",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "prisonisland_gf",
+								"x": 312,
+								"y": 195,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Abnormal Clone Barg",
+						"chest_unopened_img": "/images/mapicons/UM.png",
+						"chest_opened_img": "/images/mapicons/DeadUM.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$Level_77"],
+						"sections": [
+							{
+								"name": "Level 77",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "prisonisland_gf",
+								"x": 147,
+								"y": 264,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Majestic Clone Barg",
+						"chest_unopened_img": "/images/mapicons/UM.png",
+						"chest_opened_img": "/images/mapicons/DeadUM.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$Level_77"],
+						"sections": [
+							{
+								"name": "Level 77",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "prisonisland_gf",
+								"x": 232,
+								"y": 126,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Ageless Moabit",
+						"chest_unopened_img": "/images/mapicons/UM.png",
+						"chest_opened_img": "/images/mapicons/DeadUM.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$Level_70"],
+						"sections": [
+							{
+								"name": "Level 75",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "prisonisland_gf",
+								"x": 448,
+								"y": 50,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
+					}
+				]
+			},
+			{
+				"name": "1f",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"children": [
+					{
+						"name": "Serene Imlaly",
+						"chest_unopened_img": "/images/mapicons/UM.png",
+						"chest_opened_img": "/images/mapicons/DeadUM.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$Level_70"],
+						"sections": [
+							{
+								"name": "Level 76",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "prisonisland_1f",
+								"x": 119,
+								"y": 170,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Cold Ageshu",
+						"chest_unopened_img": "/images/mapicons/UM.png",
+						"chest_opened_img": "/images/mapicons/DeadUM.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$Level_77"],
+						"sections": [
+							{
+								"name": "Level 77",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "prisonisland_1f",
+								"x": 196,
+								"y": 213,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Inferno Heinrich",
+						"chest_unopened_img": "/images/mapicons/UM.png",
+						"chest_opened_img": "/images/mapicons/DeadUM.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$Level_70"],
+						"sections": [
+							{
+								"name": "Level 76",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "prisonisland_1f",
+								"x": 195,
+								"y": 130,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
+					}
+				]
+			},
+			{
+				"name": "3f",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"children": [
+					{
+						"name": "Empty Throne",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "prisonisland_3f",
+								"x": 151,
+								"y": 170,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					}
+				]
+			},
+			{
+				"name": "4f",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"children": [
+					{
+						"name": "Fiendish Auburn",
+						"chest_unopened_img": "/images/mapicons/UM.png",
+						"chest_opened_img": "/images/mapicons/DeadUM.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$Level_77"],
+						"sections": [
+							{
+								"name": "Level 78",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "prisonisland_4f",
+								"x": 209,
+								"y": 408,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
+					}
+				]
+			},
+			{
+				"name": "5f",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"children": [
+					{
+						"name": "Gondorl Cathedral",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "prisonisland_5f",
+								"x": 288,
+								"y": 112,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					},
+					{
+						"name": "Masterful Gigapur",
+						"chest_unopened_img": "/images/mapicons/UM.png",
+						"chest_opened_img": "/images/mapicons/DeadUM.png",
+						"overlay_background": "#000000",
+						"access_rules": ["$Level_77"],
+						"sections": [
+							{
+								"name": "Level 77",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "prisonisland_5f",
+								"x": 110,
+								"y": 399,
+								"size": 10,
+								"shape": "diamond",
+								"orientation": "north"
+							}
+						]
+					}
+				]
+			},
+			{
+				"name": "6f",
+				"chest_unopened_img": "/images/items/close.png",
+				"chest_opened_img": "/images/items/open.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"children": [
+					{
+						"name": "Prison Terrace (Sunken)",
+						"chest_unopened_img": "/images/mapicons/Landmark.png",
+						"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+						"overlay_background": "#000000",
+						"access_rules": [" "],
+						"sections": [
+							{
+								"name": "Landmark",
+								"access_rules": [],
+								"visibility_rules": [],
+								"item_count": 1
+							}
+						],
+						"map_locations": [
+							{
+								"map": "prisonisland_6f",
+								"x": 217,
+								"y": 103,
+								"size": 10,
+								"shape": "rect",
+								"orientation": "north"
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+]
