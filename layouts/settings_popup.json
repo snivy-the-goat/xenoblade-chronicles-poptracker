@@ -26,8 +26,8 @@
 						"h_alignment": "left",
 						"item_h_alignment": "center",
 						"item_v_alignment": "center",
-						"item_height": 36,
-						"item_width": 36,
+						"item_height": 72,
+						"item_width": 72,
 						"rows": [["goal_condition"]]
 					}
 				]
@@ -43,8 +43,8 @@
 						"h_alignment": "left",
 						"item_h_alignment": "center",
 						"item_v_alignment": "center",
-						"item_height": 36,
-						"item_width": 36,
+						"item_height": 72,
+						"item_width": 72,
 						"rows": [["auto_tab"]]
 					}
 				]
