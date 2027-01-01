@@ -1,0 +1,12 @@
+{
+    "versions": [
+        {
+            "package_version": "0.1.0",
+            "download_url": "https://github.com/snivy-the-goat/xenoblade-chronicles-poptracker/releases/download/v0.1.0/xenoblade-chronicles-poptracker-0.1.0.zip",
+            "sha256": "feb2049af1fab408d36845a88724a07f5e52486b78481b6d5953634b80b54383",
+            "changelog": [
+                "Initial release."
+            ]
+        }
+    ]
+}
