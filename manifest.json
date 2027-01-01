@@ -20,6 +20,6 @@
 			"flags": ["ap"]
 		}
 	},
-	"versions_url": "https://raw.githubusercontent.com/snivy-the-goat/xenoblade-chronicles-wii-archipelago/main/versions.json",
+	"versions_url": "https://raw.githubusercontent.com/snivy-the-goat/xenoblade-chronicles-poptracker/versions/versions.json",
 	"description": "A tracker for Xenoblade Chronicles Wii Archipelago."
 }
