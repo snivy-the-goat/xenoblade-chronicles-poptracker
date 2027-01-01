@@ -277,6 +277,7 @@
 				"chest_opened_img": "/images/mapicons/DeadUM.png",
 				"overlay_background": "#000000",
 				"access_rules": ["^$Level_85"],
+				"visibility_rules": ["$MetalFaceGoal, $YaldabaothGoal"],
 				"sections": [
 					{
 						"name": "Level 91",
@@ -377,6 +378,7 @@
 				"chest_opened_img": "/images/mapicons/DeadUM.png",
 				"overlay_background": "#000000",
 				"access_rules": ["^$Level_85"],
+				"visibility_rules": ["$MetalFaceGoal, $YaldabaothGoal"],
 				"sections": [
 					{
 						"name": "Level 85",
@@ -502,6 +504,7 @@
 				"chest_opened_img": "/images/mapicons/DeadUM.png",
 				"overlay_background": "#000000",
 				"access_rules": ["^$Level_77"],
+				"visibility_rules": ["$MetalFaceGoal, $YaldabaothGoal"],
 				"sections": [
 					{
 						"name": "Level 83",
@@ -552,6 +555,7 @@
 				"chest_opened_img": "/images/mapicons/DeadUM.png",
 				"overlay_background": "#000000",
 				"access_rules": ["^$Level_99"],
+				"visibility_rules": ["$MetalFaceGoal, $YaldabaothGoal"],
 				"sections": [
 					{
 						"name": "Level 108",

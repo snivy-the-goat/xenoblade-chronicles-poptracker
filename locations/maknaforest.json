@@ -1,755 +1,709 @@
 [
-    {
-        "name": "maknaforest",
-        "chest_unopened_img": "/images/items/close.png",
-        "chest_opened_img": "/images/items/open.png",
-        "overlay_background": "#000000",
-        "access_rules": [
-            "$MaknaForestAccess"
-        ],
-        "children": [
-            {
-                "name": "Collectopaedia",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Veg",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "chest_unopened_img": "/images/items/collectopaedia/Veg.png",
-                        "chest_opened_img": "/images/items/collectopaedia/VegDone.png",
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Fruit",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "chest_unopened_img": "/images/items/collectopaedia/Fruit.png",
-                        "chest_opened_img": "/images/items/collectopaedia/FruitDone.png",
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Flower",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "chest_unopened_img": "/images/items/collectopaedia/Flower.png",
-                        "chest_opened_img": "/images/items/collectopaedia/FlowerDone.png",
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Animal",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "chest_unopened_img": "/images/items/collectopaedia/Animal.png",
-                        "chest_opened_img": "/images/items/collectopaedia/AnimalDone.png",
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Bug",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "chest_unopened_img": "/images/items/collectopaedia/Bug.png",
-                        "chest_opened_img": "/images/items/collectopaedia/BugDone.png",
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Strange",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "chest_unopened_img": "/images/items/collectopaedia/Strange.png",
-                        "chest_opened_img": "/images/items/collectopaedia/StrangeDone.png",
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "maknaforest",
-                        "x": 20,
-                        "y": 15,
-                        "size": 15,
-                        "shape": "trapezoid",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Makna Path",
-                "chest_unopened_img": "/images/mapicons/Landmark.png",
-                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Landmark",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "maknaforest",
-                        "x": 200,
-                        "y": 292,
-                        "size": 10,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Agni Tablet",
-                "chest_unopened_img": "/images/mapicons/Landmark.png",
-                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Landmark",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "maknaforest",
-                        "x": 262,
-                        "y": 356,
-                        "size": 10,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Waypoint Beacon",
-                "chest_unopened_img": "/images/mapicons/Landmark.png",
-                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Landmark",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "maknaforest",
-                        "x": 371,
-                        "y": 379,
-                        "size": 10,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Lakeside",
-                "chest_unopened_img": "/images/mapicons/Landmark.png",
-                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Landmark",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "maknaforest",
-                        "x": 210,
-                        "y": 351,
-                        "size": 10,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Divine Sanctuary",
-                "chest_unopened_img": "/images/mapicons/Landmark.png",
-                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Landmark",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "maknaforest",
-                        "x": 294,
-                        "y": 500,
-                        "size": 10,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Seahorse Islet",
-                "chest_unopened_img": "/images/mapicons/Landmark.png",
-                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Landmark",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "maknaforest",
-                        "x": 518,
-                        "y": 68,
-                        "size": 10,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Nopon Arch",
-                "chest_unopened_img": "/images/mapicons/Landmark.png",
-                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Landmark",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "maknaforest",
-                        "x": 515,
-                        "y": 210,
-                        "size": 10,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Twisted Tree Gate",
-                "chest_unopened_img": "/images/mapicons/Landmark.png",
-                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Landmark",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "maknaforest",
-                        "x": 665,
-                        "y": 226,
-                        "size": 10,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Village Entrance",
-                "chest_unopened_img": "/images/mapicons/Landmark.png",
-                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Landmark",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "maknaforest",
-                        "x": 698,
-                        "y": 327,
-                        "size": 10,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Windmill Pavilion",
-                "chest_unopened_img": "/images/mapicons/Landmark.png",
-                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Landmark",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "maknaforest",
-                        "x": 760,
-                        "y": 441,
-                        "size": 10,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Glowmoss Trihenge",
-                "chest_unopened_img": "/images/mapicons/Landmark.png",
-                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Landmark",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "maknaforest",
-                        "x": 822,
-                        "y": 466,
-                        "size": 10,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Sparkling Pool",
-                "chest_unopened_img": "/images/mapicons/Landmark.png",
-                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Landmark",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "maknaforest",
-                        "x": 555,
-                        "y": 281,
-                        "size": 10,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Pod Landing Site",
-                "chest_unopened_img": "/images/mapicons/Landmark.png",
-                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    "$PrisonIsland1Access"
-                ],
-                "sections": [
-                    {
-                        "name": "Landmark",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "maknaforest",
-                        "x": 332,
-                        "y": 182,
-                        "size": 10,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Valak Pass",
-                "chest_unopened_img": "/images/mapicons/Landmark.png",
-                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    "$PrisonIsland1Access"
-                ],
-                "sections": [
-                    {
-                        "name": "Landmark",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "maknaforest",
-                        "x": 265,
-                        "y": 151,
-                        "size": 10,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "King Agnis Tomb",
-                "chest_unopened_img": "/images/mapicons/Landmark.png",
-                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    "$PrisonIsland1Access"
-                ],
-                "sections": [
-                    {
-                        "name": "Landmark",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "maknaforest",
-                        "x": 276,
-                        "y": 211,
-                        "size": 10,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Agile Albatro",
-                "chest_unopened_img": "/images/mapicons/UM.png",
-                "chest_opened_img": "/images/mapicons/DeadUM.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    "^$Level_31"
-                ],
-                "sections": [
-                    {
-                        "name": "Level 33",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "maknaforest",
-                        "x": 410,
-                        "y": 228,
-                        "size": 10,
-                        "shape": "diamond",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Lazy Bluco",
-                "chest_unopened_img": "/images/mapicons/UM.png",
-                "chest_opened_img": "/images/mapicons/DeadUM.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    "^$Level_31"
-                ],
-                "sections": [
-                    {
-                        "name": "Level 34",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "maknaforest",
-                        "x": 897,
-                        "y": 406,
-                        "size": 10,
-                        "shape": "diamond",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Shimmering Forte",
-                "chest_unopened_img": "/images/mapicons/UM.png",
-                "chest_opened_img": "/images/mapicons/DeadUM.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    "^$Level_31"
-                ],
-                "sections": [
-                    {
-                        "name": "Level 33",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "maknaforest",
-                        "x": 633,
-                        "y": 203,
-                        "size": 10,
-                        "shape": "diamond",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Obsessive Galgaron",
-                "chest_unopened_img": "/images/mapicons/UM.png",
-                "chest_opened_img": "/images/mapicons/DeadUM.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    "^$Level_31"
-                ],
-                "sections": [
-                    {
-                        "name": "Level 35",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "maknaforest",
-                        "x": 781,
-                        "y": 568,
-                        "size": 10,
-                        "shape": "diamond",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Breezy Zolos",
-                "chest_unopened_img": "/images/mapicons/UM.png",
-                "chest_opened_img": "/images/mapicons/DeadUM.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    "^$Level_37"
-                ],
-                "sections": [
-                    {
-                        "name": "Level 37",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "maknaforest",
-                        "x": 767,
-                        "y": 380,
-                        "size": 10,
-                        "shape": "diamond",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Magnificent Digalus",
-                "chest_unopened_img": "/images/mapicons/UM.png",
-                "chest_opened_img": "/images/mapicons/DeadUM.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    "^$Level_99"
-                ],
-                "sections": [
-                    {
-                        "name": "Level 99",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "maknaforest",
-                        "x": 929,
-                        "y": 458,
-                        "size": 10,
-                        "shape": "diamond",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Illustrious Golteus",
-                "chest_unopened_img": "/images/mapicons/UM.png",
-                "chest_opened_img": "/images/mapicons/DeadUM.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    "^$Level_85"
-                ],
-                "sections": [
-                    {
-                        "name": "Level 98",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "maknaforest",
-                        "x": 871,
-                        "y": 514,
-                        "size": 10,
-                        "shape": "diamond",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Unreliable Rezno",
-                "chest_unopened_img": "/images/mapicons/UM.png",
-                "chest_opened_img": "/images/mapicons/DeadUM.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    "^$Level_85"
-                ],
-                "sections": [
-                    {
-                        "name": "Level 96",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "maknaforest",
-                        "x": 214,
-                        "y": 469,
-                        "size": 10,
-                        "shape": "diamond",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Elder Gragus",
-                "chest_unopened_img": "/images/mapicons/UM.png",
-                "chest_opened_img": "/images/mapicons/DeadUM.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    "^$Level_31"
-                ],
-                "sections": [
-                    {
-                        "name": "Level 34",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "maknaforest",
-                        "x": 502,
-                        "y": 218,
-                        "size": 10,
-                        "shape": "diamond",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Brutal Gravar",
-                "chest_unopened_img": "/images/mapicons/UM.png",
-                "chest_opened_img": "/images/mapicons/DeadUM.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    "^$Level_44, $PrisonIsland1Access"
-                ],
-                "sections": [
-                    {
-                        "name": "Level 46",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "maknaforest",
-                        "x": 246,
-                        "y": 257,
-                        "size": 10,
-                        "shape": "diamond",
-                        "orientation": "north"
-                    }
-                ]
-            }
-        ]
-    }
+	{
+		"name": "maknaforest",
+		"chest_unopened_img": "/images/items/close.png",
+		"chest_opened_img": "/images/items/open.png",
+		"overlay_background": "#000000",
+		"access_rules": ["$MaknaForestAccess"],
+		"children": [
+			{
+				"name": "Collectopaedia",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Veg",
+						"access_rules": [],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Veg.png",
+						"chest_opened_img": "/images/items/collectopaedia/VegDone.png",
+						"item_count": 1
+					},
+					{
+						"name": "Fruit",
+						"access_rules": [],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Fruit.png",
+						"chest_opened_img": "/images/items/collectopaedia/FruitDone.png",
+						"item_count": 1
+					},
+					{
+						"name": "Flower",
+						"access_rules": [],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Flower.png",
+						"chest_opened_img": "/images/items/collectopaedia/FlowerDone.png",
+						"item_count": 1
+					},
+					{
+						"name": "Animal",
+						"access_rules": [],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Animal.png",
+						"chest_opened_img": "/images/items/collectopaedia/AnimalDone.png",
+						"item_count": 1
+					},
+					{
+						"name": "Bug",
+						"access_rules": [],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Bug.png",
+						"chest_opened_img": "/images/items/collectopaedia/BugDone.png",
+						"item_count": 1
+					},
+					{
+						"name": "Strange",
+						"access_rules": [],
+						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/collectopaedia/Strange.png",
+						"chest_opened_img": "/images/items/collectopaedia/StrangeDone.png",
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "maknaforest",
+						"x": 20,
+						"y": 15,
+						"size": 15,
+						"shape": "trapezoid",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Makna Path",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "maknaforest",
+						"x": 200,
+						"y": 292,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Agni Tablet",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "maknaforest",
+						"x": 262,
+						"y": 356,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Waypoint Beacon",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "maknaforest",
+						"x": 371,
+						"y": 379,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Lakeside",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "maknaforest",
+						"x": 210,
+						"y": 351,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Divine Sanctuary",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "maknaforest",
+						"x": 294,
+						"y": 500,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Seahorse Islet",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "maknaforest",
+						"x": 518,
+						"y": 68,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Nopon Arch",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "maknaforest",
+						"x": 515,
+						"y": 210,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Twisted Tree Gate",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "maknaforest",
+						"x": 665,
+						"y": 226,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Village Entrance",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "maknaforest",
+						"x": 698,
+						"y": 327,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Windmill Pavilion",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "maknaforest",
+						"x": 760,
+						"y": 441,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Glowmoss Trihenge",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "maknaforest",
+						"x": 822,
+						"y": 466,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Sparkling Pool",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "maknaforest",
+						"x": 555,
+						"y": 281,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Pod Landing Site",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": ["$PrisonIsland1Access"],
+				"visibility_rules": ["$MetalFaceGoal"],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "maknaforest",
+						"x": 332,
+						"y": 182,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Valak Pass",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": ["$PrisonIsland1Access"],
+
+				"visibility_rules": ["$MetalFaceGoal"],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "maknaforest",
+						"x": 265,
+						"y": 151,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "King Agnis Tomb",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": ["$PrisonIsland1Access"],
+				"visibility_rules": ["$MetalFaceGoal"],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "maknaforest",
+						"x": 276,
+						"y": 211,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Agile Albatro",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": ["^$Level_31"],
+				"sections": [
+					{
+						"name": "Level 33",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "maknaforest",
+						"x": 410,
+						"y": 228,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Lazy Bluco",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": ["^$Level_31"],
+				"sections": [
+					{
+						"name": "Level 34",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "maknaforest",
+						"x": 897,
+						"y": 406,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Shimmering Forte",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": ["^$Level_31"],
+				"sections": [
+					{
+						"name": "Level 33",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "maknaforest",
+						"x": 633,
+						"y": 203,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Obsessive Galgaron",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": ["^$Level_31"],
+				"sections": [
+					{
+						"name": "Level 35",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "maknaforest",
+						"x": 781,
+						"y": 568,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Breezy Zolos",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": ["^$Level_37"],
+				"sections": [
+					{
+						"name": "Level 37",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "maknaforest",
+						"x": 767,
+						"y": 380,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Magnificent Digalus",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": ["^$Level_99"],
+				"visibility_rules": ["$MetalFaceGoal, $YaldabaothGoal"],
+				"sections": [
+					{
+						"name": "Level 99",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "maknaforest",
+						"x": 929,
+						"y": 458,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Illustrious Golteus",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": ["^$Level_85"],
+				"visibility_rules": ["$MetalFaceGoal, $YaldabaothGoal"],
+				"sections": [
+					{
+						"name": "Level 98",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "maknaforest",
+						"x": 871,
+						"y": 514,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Unreliable Rezno",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": ["^$Level_85"],
+				"visibility_rules": ["$MetalFaceGoal, $YaldabaothGoal"],
+				"sections": [
+					{
+						"name": "Level 96",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "maknaforest",
+						"x": 214,
+						"y": 469,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Elder Gragus",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": ["^$Level_31"],
+				"sections": [
+					{
+						"name": "Level 34",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "maknaforest",
+						"x": 502,
+						"y": 218,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Brutal Gravar",
+				"chest_unopened_img": "/images/mapicons/UM.png",
+				"chest_opened_img": "/images/mapicons/DeadUM.png",
+				"overlay_background": "#000000",
+				"access_rules": ["^$Level_44, $PrisonIsland1Access"],
+				"visibility_rules": ["$MetalFaceGoal"],
+				"sections": [
+					{
+						"name": "Level 46",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "maknaforest",
+						"x": 246,
+						"y": 257,
+						"size": 10,
+						"shape": "diamond",
+						"orientation": "north"
+					}
+				]
+			}
+		]
+	}
 ]

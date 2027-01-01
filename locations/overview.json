@@ -4,18 +4,14 @@
 		"chest_unopened_img": "/images/items/close.png",
 		"chest_opened_img": "/images/items/open.png",
 		"overlay_background": "#000000",
-		"access_rules": [
-			" "
-		],
+		"access_rules": [" "],
 		"children": [
 			{
 				"name": "Agniratha - Collectopaedia",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Fruit",
@@ -43,24 +39,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_3",
-                        "x": 423,
-                        "y": 520,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_3",
+						"x": 423,
+						"y": 520,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Agniratha - Landmarks",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Factory Transporter",
@@ -104,24 +98,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_3",
-                        "x": 423,
-                        "y": 301,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_3",
+						"x": 423,
+						"y": 301,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Agniratha - Unique Monsters",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Vagabond Allocer",
@@ -157,24 +149,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_3",
-                        "x": 423,
-                        "y": 374,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_3",
+						"x": 423,
+						"y": 374,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Alcamoth - Collectopaedia",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Fruit",
@@ -190,24 +180,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_1",
-                        "x": 736,
-                        "y": 520,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_1",
+						"x": 736,
+						"y": 520,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Alcamoth - Landmarks",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Main Entrance (Alcamoth)",
@@ -239,24 +227,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_1",
-                        "x": 736,
-                        "y": 301,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_1",
+						"x": 736,
+						"y": 301,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Bionis Interior - Collectopaedia",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Veg",
@@ -272,33 +258,31 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_3",
-                        "x": 481,
-                        "y": 520,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            },
+					{
+						"map": "overview_3",
+						"x": 481,
+						"y": 520,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
 			{
-                "name": "Bionis Interior 2 - Landmarks",
+				"name": "Bionis Interior 2 - Landmarks",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-                    " "
-				],
+				"access_rules": [" "],
 				"sections": [
-                    {
-                        "name": "Terminal Trachea",
-                        "ref": "bionisinterior1/ll/Terminal Trachea/Landmark"
-                    },
-                    {
-                        "name": "Upper Trachea",
-                        "ref": "bionisinterior1/ul/Upper Trachea/Landmark"
-                    },
+					{
+						"name": "Terminal Trachea",
+						"ref": "bionisinterior1/ll/Terminal Trachea/Landmark"
+					},
+					{
+						"name": "Upper Trachea",
+						"ref": "bionisinterior1/ul/Upper Trachea/Landmark"
+					},
 					{
 						"name": "Interior Landing Site",
 						"ref": "bionisinterior2/ll/Interior Landing Site/Landmark"
@@ -321,24 +305,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_3",
-                        "x": 481,
-                        "y": 301,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_3",
+						"x": 481,
+						"y": 301,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Bionis Interior - Unique Monsters",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Clandestine Apety",
@@ -374,24 +356,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_3",
-                        "x": 481,
-                        "y": 374,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_3",
+						"x": 481,
+						"y": 374,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Bionis Leg - Collectopaedia",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Veg",
@@ -419,24 +399,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_1",
-                        "x": 332,
-                        "y": 520,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_1",
+						"x": 332,
+						"y": 520,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Bionis Leg - Landmarks",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Ragrinar Canyon Path",
@@ -484,24 +462,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_1",
-                        "x": 332,
-                        "y": 301,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_1",
+						"x": 332,
+						"y": 301,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Bionis Leg - Unique Monsters",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Napping Volfen",
@@ -561,24 +537,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_1",
-                        "x": 332,
-                        "y": 374,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_1",
+						"x": 332,
+						"y": 374,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Central Factory - Collectopaedia",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Veg",
@@ -606,24 +580,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_3",
-                        "x": 365,
-                        "y": 520,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_3",
+						"x": 365,
+						"y": 520,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Central Factory - Landmarks",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Port Terminal",
@@ -663,24 +635,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_3",
-                        "x": 365,
-                        "y": 301,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_3",
+						"x": 365,
+						"y": 301,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Central Factory - Unique Monsters",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Temporal Gawain",
@@ -720,24 +690,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_3",
-                        "x": 365,
-                        "y": 374,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_3",
+						"x": 365,
+						"y": 374,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Colony 6 - Collectopaedia",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Flower",
@@ -753,24 +721,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_1",
-                        "x": 390,
-                        "y": 520,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_1",
+						"x": 390,
+						"y": 520,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Colony 6 - Landmarks",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Supply Road",
@@ -802,24 +768,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_1",
-                        "x": 390,
-                        "y": 301,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_1",
+						"x": 390,
+						"y": 301,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Colony 6 - Unique Monsters",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Graceful Holand",
@@ -831,24 +795,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_1",
-                        "x": 390,
-                        "y": 374,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_1",
+						"x": 390,
+						"y": 374,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Colony 9 - Collectopaedia",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Veg",
@@ -876,24 +838,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_1",
-                        "x": 216,
-                        "y": 520,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_1",
+						"x": 216,
+						"y": 520,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Colony 9 - Landmarks",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Gem Mans Stall",
@@ -937,24 +897,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_1",
-                        "x": 216,
-                        "y": 301,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_1",
+						"x": 216,
+						"y": 301,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Colony 9 - Unique Monsters",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Evil Rhangrot",
@@ -1014,24 +972,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_1",
-                        "x": 216,
-                        "y": 374,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_1",
+						"x": 216,
+						"y": 374,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Eryth Sea - Collectopaedia",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Veg",
@@ -1055,24 +1011,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_1",
-                        "x": 678,
-                        "y": 520,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_1",
+						"x": 678,
+						"y": 520,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Eryth Sea - Landmarks",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Latael Shore",
@@ -1112,24 +1066,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_1",
-                        "x": 678,
-                        "y": 301,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_1",
+						"x": 678,
+						"y": 301,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Eryth Sea - Unique Monsters",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Turbulent Belmo",
@@ -1189,24 +1141,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_1",
-                        "x": 678,
-                        "y": 374,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_1",
+						"x": 678,
+						"y": 374,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Ether Mine - Collectopaedia",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Animal",
@@ -1230,24 +1180,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_1",
-                        "x": 446,
-                        "y": 520,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_1",
+						"x": 446,
+						"y": 520,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Ether Mine - Landmarks",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Central Pit - Base Level",
@@ -1291,24 +1239,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_1",
-                        "x": 446,
-                        "y": 301,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_1",
+						"x": 446,
+						"y": 301,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Ether Mine - Unique Monsters",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Elegant Marin",
@@ -1324,24 +1270,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_1",
-                        "x": 446,
-                        "y": 374,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_1",
+						"x": 446,
+						"y": 374,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Fallen Arm - Collectopaedia",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Veg",
@@ -1369,24 +1313,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_3",
-                        "x": 252,
-                        "y": 520,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_3",
+						"x": 252,
+						"y": 520,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Fallen Arm - Landmarks",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Wreckage Beach",
@@ -1434,24 +1376,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_3",
-                        "x": 252,
-                        "y": 301,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_3",
+						"x": 252,
+						"y": 301,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Fallen Arm - Unique Monsters",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Prosperous Zepar",
@@ -1487,24 +1427,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_3",
-                        "x": 252,
-                        "y": 374,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_3",
+						"x": 252,
+						"y": 374,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Frontier Village - Collectopaedia",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Fruit",
@@ -1520,24 +1458,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_1",
-                        "x": 619,
-                        "y": 520,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_1",
+						"x": 619,
+						"y": 520,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Frontier Village - Landmarks",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Entry Bridge",
@@ -1573,24 +1509,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_1",
-                        "x": 619,
-                        "y": 301,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_1",
+						"x": 619,
+						"y": 301,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Frontier Village - Unique Monsters",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Frenzied Bana",
@@ -1598,24 +1532,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_1",
-                        "x": 619,
-                        "y": 374,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_1",
+						"x": 619,
+						"y": 374,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Galahad Fortress - Collectopaedia",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Bug",
@@ -1631,24 +1563,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_3",
-                        "x": 194,
-                        "y": 520,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_3",
+						"x": 194,
+						"y": 520,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Galahad Fortress - Landmarks",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Fortress Depths",
@@ -1672,24 +1602,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_3",
-                        "x": 194,
-                        "y": 301,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_3",
+						"x": 194,
+						"y": 301,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Galahad Fortress - Unique Monsters",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Glorious Jurom",
@@ -1705,24 +1633,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_3",
-                        "x": 194,
-                        "y": 374,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_3",
+						"x": 194,
+						"y": 374,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "High Entia Tomb - Collectopaedia",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Bug",
@@ -1738,24 +1664,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_1",
-                        "x": 794,
-                        "y": 520,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_1",
+						"x": 794,
+						"y": 520,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "High Entia Tomb - Landmarks",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Tomb Approach",
@@ -1783,24 +1707,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_1",
-                        "x": 794,
-                        "y": 301,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_1",
+						"x": 794,
+						"y": 301,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "High Entia Tomb - Unique Monsters",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Furious Jozan",
@@ -1812,24 +1734,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_1",
-                        "x": 794,
-                        "y": 374,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_1",
+						"x": 794,
+						"y": 374,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Makna Forest - Collectopaedia",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Veg",
@@ -1857,24 +1777,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_1",
-                        "x": 561,
-                        "y": 520,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_1",
+						"x": 561,
+						"y": 520,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Makna Forest - Landmarks",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Makna Path",
@@ -1938,24 +1856,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_1",
-                        "x": 561,
-                        "y": 301,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_1",
+						"x": 561,
+						"y": 301,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Makna Forest - Unique Monsters",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Agile Albatro",
@@ -1999,24 +1915,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_1",
-                        "x": 561,
-                        "y": 374,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_1",
+						"x": 561,
+						"y": 374,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Mechonis Field - Collectopaedia",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Veg",
@@ -2044,24 +1958,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_3",
-                        "x": 308,
-                        "y": 520,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_3",
+						"x": 308,
+						"y": 520,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Mechonis Field - Landmarks",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Left Leg Cooling Outlet",
@@ -2109,24 +2021,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_3",
-                        "x": 308,
-                        "y": 301,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_3",
+						"x": 308,
+						"y": 301,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Mechonis Field - Unique Monsters",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Commander Oracion",
@@ -2150,24 +2060,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_3",
-                        "x": 308,
-                        "y": 374,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_3",
+						"x": 308,
+						"y": 374,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Memory Space - Landmarks",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Saturn",
@@ -2191,30 +2099,26 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_3",
-                        "x": 598,
-                        "y": 301,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_3",
+						"x": 598,
+						"y": 301,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Story Bosses",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Mechon M82",
-						"access_rules": [
-							""
-						],
+						"access_rules": [""],
 						"visibility_rules": [],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
@@ -2222,9 +2126,7 @@
 					},
 					{
 						"name": "Common Caterpile",
-						"access_rules": [
-							"$Colony9Access"
-						],
+						"access_rules": ["$Colony9Access"],
 						"visibility_rules": [],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
@@ -2232,9 +2134,7 @@
 					},
 					{
 						"name": "Ancient Machines",
-						"access_rules": [
-							"$TephraCaveAccess"
-						],
+						"access_rules": ["$TephraCaveAccess"],
 						"visibility_rules": [],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
@@ -2242,9 +2142,7 @@
 					},
 					{
 						"name": "Mechon M63",
-						"access_rules": [
-							"$TephraCaveAccess"
-						],
+						"access_rules": ["$TephraCaveAccess"],
 						"visibility_rules": [],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
@@ -2252,9 +2150,7 @@
 					},
 					{
 						"name": "Mechon M51",
-						"access_rules": [
-							"$TephraCaveAccess"
-						],
+						"access_rules": ["$TephraCaveAccess"],
 						"visibility_rules": [],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
@@ -2262,9 +2158,7 @@
 					},
 					{
 						"name": "Mechon M72",
-						"access_rules": [
-							"$TephraCaveAccess"
-						],
+						"access_rules": ["$TephraCaveAccess"],
 						"visibility_rules": [],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
@@ -2272,9 +2166,7 @@
 					},
 					{
 						"name": "Mechon M82",
-						"access_rules": [
-							"$TephraCaveAccess"
-						],
+						"access_rules": ["$TephraCaveAccess"],
 						"visibility_rules": [],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
@@ -2282,9 +2174,7 @@
 					},
 					{
 						"name": "Metal Face (Colony 9)",
-						"access_rules": [
-							"$TephraCaveAccess"
-						],
+						"access_rules": ["$TephraCaveAccess"],
 						"visibility_rules": [],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
@@ -2292,9 +2182,7 @@
 					},
 					{
 						"name": "Director Arachnos",
-						"access_rules": [
-							"$TephraCaveAccess"
-						],
+						"access_rules": ["$TephraCaveAccess"],
 						"visibility_rules": [],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
@@ -2302,9 +2190,7 @@
 					},
 					{
 						"name": "Arachno Queen",
-						"access_rules": [
-							"$TephraCaveAccess"
-						],
+						"access_rules": ["$TephraCaveAccess"],
 						"visibility_rules": [],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
@@ -2312,9 +2198,7 @@
 					},
 					{
 						"name": "BerserkArduns",
-						"access_rules": [
-							"$BionisLegAccess"
-						],
+						"access_rules": ["$BionisLegAccess"],
 						"visibility_rules": [],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
@@ -2322,9 +2206,7 @@
 					},
 					{
 						"name": "Mechon M71",
-						"access_rules": [
-							"$BionisLegAccess"
-						],
+						"access_rules": ["$BionisLegAccess"],
 						"visibility_rules": [],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
@@ -2332,9 +2214,7 @@
 					},
 					{
 						"name": "Mysterious Face",
-						"access_rules": [
-							"$BionisLegAccess"
-						],
+						"access_rules": ["$BionisLegAccess"],
 						"visibility_rules": [],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
@@ -2342,9 +2222,7 @@
 					},
 					{
 						"name": "Mechon M53X",
-						"access_rules": [
-							"$EtherMineAccess"
-						],
+						"access_rules": ["$EtherMineAccess"],
 						"visibility_rules": [],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
@@ -2352,9 +2230,7 @@
 					},
 					{
 						"name": "Xord",
-						"access_rules": [
-							"$EtherMineAccess"
-						],
+						"access_rules": ["$EtherMineAccess"],
 						"visibility_rules": [],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
@@ -2362,9 +2238,7 @@
 					},
 					{
 						"name": "Xord (Freight Elevator)",
-						"access_rules": [
-							"$EtherMineAccess"
-						],
+						"access_rules": ["$EtherMineAccess"],
 						"visibility_rules": [],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
@@ -2372,9 +2246,7 @@
 					},
 					{
 						"name": "Mechon M64X",
-						"access_rules": [
-							"$EtherMineAccess"
-						],
+						"access_rules": ["$EtherMineAccess"],
 						"visibility_rules": [],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
@@ -2382,9 +2254,7 @@
 					},
 					{
 						"name": "Satorl Guardian",
-						"access_rules": [
-							"$SatorlMarshAccess"
-						],
+						"access_rules": ["$SatorlMarshAccess"],
 						"visibility_rules": [],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
@@ -2392,9 +2262,7 @@
 					},
 					{
 						"name": "Puera Telethia",
-						"access_rules": [
-							"$MaknaForestAccess"
-						],
+						"access_rules": ["$MaknaForestAccess"],
 						"visibility_rules": [],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
@@ -2402,9 +2270,7 @@
 					},
 					{
 						"name": "Leone Telethia",
-						"access_rules": [
-							"$FrontierVillageAccess"
-						],
+						"access_rules": ["$FrontierVillageAccess"],
 						"visibility_rules": [],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
@@ -2412,9 +2278,7 @@
 					},
 					{
 						"name": "Bionite Order Entia",
-						"access_rules": [
-							"$HighEntiaTombAccess"
-						],
+						"access_rules": ["$HighEntiaTombAccess"],
 						"visibility_rules": [],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
@@ -2422,9 +2286,7 @@
 					},
 					{
 						"name": "Nero Andos",
-						"access_rules": [
-							"$HighEntiaTombAccess"
-						],
+						"access_rules": ["$HighEntiaTombAccess"],
 						"visibility_rules": [],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
@@ -2432,9 +2294,7 @@
 					},
 					{
 						"name": "Hover Astas",
-						"access_rules": [
-							"$HighEntiaTombAccess"
-						],
+						"access_rules": ["$HighEntiaTombAccess"],
 						"visibility_rules": [],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
@@ -2442,9 +2302,7 @@
 					},
 					{
 						"name": "Orluga Rufus",
-						"access_rules": [
-							"$HighEntiaTombAccess"
-						],
+						"access_rules": ["$HighEntiaTombAccess"],
 						"visibility_rules": [],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
@@ -2452,9 +2310,7 @@
 					},
 					{
 						"name": "Tyrea",
-						"access_rules": [
-							"$HighEntiaTombAccess"
-						],
+						"access_rules": ["$HighEntiaTombAccess"],
 						"visibility_rules": [],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
@@ -2462,9 +2318,7 @@
 					},
 					{
 						"name": "Solidum Telethia",
-						"access_rules": [
-							"$HighEntiaTombAccess"
-						],
+						"access_rules": ["$HighEntiaTombAccess"],
 						"visibility_rules": [],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
@@ -2472,9 +2326,7 @@
 					},
 					{
 						"name": "Skyray",
-						"access_rules": [
-							"$HighEntiaTombAccess"
-						],
+						"access_rules": ["$HighEntiaTombAccess"],
 						"visibility_rules": [],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
@@ -2482,9 +2334,7 @@
 					},
 					{
 						"name": "Metal Face (Prison Island)",
-						"access_rules": [
-							"$PrisonIsland1Access"
-						],
+						"access_rules": ["$PrisonIsland1Access"],
 						"visibility_rules": [],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
@@ -2492,284 +2342,230 @@
 					},
 					{
 						"name": "Mumkhar (Valak Mountain)",
-						"access_rules": [
-							"$ValakMountainAccess"
-						],
-						"visibility_rules": [],
+						"access_rules": ["$ValakMountainAccess"],
+						"visibility_rules": ["$MetalFaceGoal"],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
 						"name": "Mumkhar (Sword Valley)",
-						"access_rules": [
-							"$SwordValleyAccess"
-						],
-						"visibility_rules": [],
+						"access_rules": ["$SwordValleyAccess"],
+						"visibility_rules": ["$MetalFaceGoal"],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
 						"name": "Face Nemesis",
-						"access_rules": [
-							"$GalahadFortressAccess"
-						],
-						"visibility_rules": [],
+						"access_rules": ["$GalahadFortressAccess"],
+						"visibility_rules": ["$MetalFaceGoal"],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
 						"name": "Gold Face",
-						"access_rules": [
-							"$GalahadFortressAccess"
-						],
-						"visibility_rules": [],
+						"access_rules": ["$GalahadFortressAccess"],
+						"visibility_rules": ["$MetalFaceGoal"],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
 						"name": "M83 Predator Unit",
-						"access_rules": [
-							"$FallenArmAccess"
-						],
-						"visibility_rules": [],
+						"access_rules": ["$FallenArmAccess"],
+						"visibility_rules": ["$MetalFaceGoal"],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
 						"name": "Offensive Seeker Unit",
-						"access_rules": [
-							"$FallenArmAccess"
-						],
-						"visibility_rules": [],
+						"access_rules": ["$FallenArmAccess"],
+						"visibility_rules": ["$MetalFaceGoal"],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
 						"name": "Jade Face",
-						"access_rules": [
-							"$MechonisFieldAccess"
-						],
-						"visibility_rules": [],
+						"access_rules": ["$MechonisFieldAccess"],
+						"visibility_rules": ["$MetalFaceGoal"],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
 						"name": "M88 - RAPIDs",
-						"access_rules": [
-							"$AgnirathaAccess"
-						],
-						"visibility_rules": [],
+						"access_rules": ["$AgnirathaAccess"],
+						"visibility_rules": ["$MetalFaceGoal"],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
 						"name": "Gadolt",
-						"access_rules": [
-							"$AgnirathaAccess"
-						],
-						"visibility_rules": [],
+						"access_rules": ["$AgnirathaAccess"],
+						"visibility_rules": ["$MetalFaceGoal"],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
 						"name": "Egil",
-						"access_rules": [
-							"$AgnirathaAccess"
-						],
-						"visibility_rules": [],
+						"access_rules": ["$AgnirathaAccess"],
+						"visibility_rules": ["$MetalFaceGoal"],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
 						"name": "Yaldabaoth (Agniratha)",
-						"access_rules": [
-							"$AgnirathaAccess"
-						],
-						"visibility_rules": [],
+						"access_rules": ["$AgnirathaAccess"],
+						"visibility_rules": ["$MetalFaceGoal"],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
 						"name": "Apocrypha Generator",
-						"access_rules": [
-							"$AgnirathaAccess"
-						],
-						"visibility_rules": [],
+						"access_rules": ["$AgnirathaAccess"],
+						"visibility_rules": ["$MetalFaceGoal, $YaldabaothGoal"],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
 						"name": "Yaldabaoth (Mechonis Core)",
-						"access_rules": [
-							"$MechonisCoreAccess"
-						],
-						"visibility_rules": [],
+						"access_rules": ["$MechonisCoreAccess"],
+						"visibility_rules": ["$MetalFaceGoal, $YaldabaothGoal"],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
 						"name": "Zanza (Mechonis Core)",
-						"access_rules": [
-							"$MechonisCoreAccess"
-						],
-						"visibility_rules": [],
+						"access_rules": ["$MechonisCoreAccess"],
+						"visibility_rules": ["$MetalFaceGoal, $YaldabaothGoal"],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
 						"name": "Sureny Telethia (Mechonis Core)",
-						"access_rules": [
-							"$MechonisCoreAccess"
-						],
-						"visibility_rules": [],
+						"access_rules": ["$MechonisCoreAccess"],
+						"visibility_rules": ["$MetalFaceGoal, $YaldabaothGoal"],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
 						"name": "Sureny Telethia (Junks)",
-						"access_rules": [
-							"$MechonisCoreAccess"
-						],
-						"visibility_rules": [],
+						"access_rules": ["$MechonisCoreAccess"],
+						"visibility_rules": ["$MetalFaceGoal, $YaldabaothGoal"],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
 						"name": "Sero Telethia",
-						"access_rules": [
-							"$MechonisCoreAccess"
-						],
-						"visibility_rules": [],
+						"access_rules": ["$MechonisCoreAccess"],
+						"visibility_rules": ["$MetalFaceGoal, $YaldabaothGoal"],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
 						"name": "Sureny Telethia (Colony 6)",
-						"access_rules": [
-							"$MechonisCoreAccess"
-						],
-						"visibility_rules": [],
+						"access_rules": ["$MechonisCoreAccess"],
+						"visibility_rules": ["$MetalFaceGoal, $YaldabaothGoal"],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
 						"name": "Sani Telethia",
-						"access_rules": [
-							"$MechonisCoreAccess"
-						],
-						"visibility_rules": [],
+						"access_rules": ["$MechonisCoreAccess"],
+						"visibility_rules": ["$MetalFaceGoal, $YaldabaothGoal"],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
 						"name": "Disciple Lorithia",
-						"access_rules": [
-							"$BionisInteriorAccess"
-						],
-						"visibility_rules": [],
+						"access_rules": ["$BionisInteriorAccess"],
+						"visibility_rules": ["$MetalFaceGoal, $YaldabaothGoal"],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
 						"name": "Obelis Obart",
-						"access_rules": [
-							"$PrisonIsland2Access"
-						],
-						"visibility_rules": [],
+						"access_rules": ["$PrisonIsland2Access"],
+						"visibility_rules": ["$MetalFaceGoal, $YaldabaothGoal"],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
 						"name": "Demon Pavlovsk",
-						"access_rules": [
-							"$PrisonIsland2Access"
-						],
-						"visibility_rules": [],
+						"access_rules": ["$PrisonIsland2Access"],
+						"visibility_rules": ["$MetalFaceGoal, $YaldabaothGoal"],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
 						"name": "Master Obart",
-						"access_rules": [
-							"$PrisonIsland2Access"
-						],
-						"visibility_rules": [],
+						"access_rules": ["$PrisonIsland2Access"],
+						"visibility_rules": ["$MetalFaceGoal, $YaldabaothGoal"],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
 						"name": "Dragon King Alcar",
-						"access_rules": [
-							"$PrisonIsland2Access"
-						],
-						"visibility_rules": [],
+						"access_rules": ["$PrisonIsland2Access"],
+						"visibility_rules": ["$MetalFaceGoal, $YaldabaothGoal"],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
 						"name": "Disciple Dickson",
-						"access_rules": [
-							"$PrisonIsland2Access"
-						],
-						"visibility_rules": [],
+						"access_rules": ["$PrisonIsland2Access"],
+						"visibility_rules": ["$MetalFaceGoal, $YaldabaothGoal"],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
 						"name": "Zanza (Memory Space)",
-						"access_rules": [
-							"$MemorySpaceAccess"
-						],
-						"visibility_rules": [],
+						"access_rules": ["$MemorySpaceAccess"],
+						"visibility_rules": ["$MetalFaceGoal, $YaldabaothGoal"],
 						"chest_unopened_img": "/images/items/Boss.png",
 						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_1",
-                        "x": 333,
-                        "y": 88,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_1",
+						"x": 333,
+						"y": 88,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Prison Island - Collectopaedia",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Fruit",
@@ -2797,37 +2593,35 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_3",
-                        "x": 540,
-                        "y": 520,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_3",
+						"x": 540,
+						"y": 520,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Prison Island - Landmarks",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
-                    {
-                        "name": "High Entia Transporter",
-                        "ref": "prisonisland1/gf/High Entia Transporter/Landmark"
-                    },
-                    {
-                        "name": "Prison Gate",
-                        "ref": "prisonisland1/gf/Prison Gate/Landmark"
-                    },
-                    {
-                        "name": "Prison Terrace",
-                        "ref": "prisonisland1/6f/Prison Terrace/Landmark"
-                    },
+					{
+						"name": "High Entia Transporter",
+						"ref": "prisonisland1/gf/High Entia Transporter/Landmark"
+					},
+					{
+						"name": "Prison Gate",
+						"ref": "prisonisland1/gf/Prison Gate/Landmark"
+					},
+					{
+						"name": "Prison Terrace",
+						"ref": "prisonisland1/6f/Prison Terrace/Landmark"
+					},
 					{
 						"name": "Bridge of Grief",
 						"ref": "prisonisland2/gf/Bridge of Grief/Landmark"
@@ -2850,24 +2644,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_3",
-                        "x": 540,
-                        "y": 301,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_3",
+						"x": 540,
+						"y": 301,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Prison Island - Unique Monsters",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Abnormal Clone Barg",
@@ -2903,24 +2695,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_3",
-                        "x": 540,
-                        "y": 374,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_3",
+						"x": 540,
+						"y": 374,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Satorl Marsh - Collectopaedia",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Veg",
@@ -2948,24 +2738,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_1",
-                        "x": 503,
-                        "y": 520,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_1",
+						"x": 503,
+						"y": 520,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Satorl Marsh - Landmarks",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Kelsher Wetland",
@@ -3001,24 +2789,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_1",
-                        "x": 503,
-                        "y": 301,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_1",
+						"x": 503,
+						"y": 301,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Satorl Marsh - Unique Monsters",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Eternal Palsadia",
@@ -3070,24 +2856,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_1",
-                        "x": 503,
-                        "y": 374,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_1",
+						"x": 503,
+						"y": 374,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Sword Valley - Collectopaedia",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Veg",
@@ -3111,24 +2895,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_3",
-                        "x": 136,
-                        "y": 520,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_3",
+						"x": 136,
+						"y": 520,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Sword Valley - Landmarks",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Bionis Thumb",
@@ -3172,24 +2954,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_3",
-                        "x": 136,
-                        "y": 301,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_3",
+						"x": 136,
+						"y": 301,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Sword Valley - Unique Monsters",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Prudent Purson",
@@ -3225,24 +3005,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_3",
-                        "x": 136,
-                        "y": 374,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_3",
+						"x": 136,
+						"y": 374,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Tephra Cave - Collectopaedia",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Fruit",
@@ -3270,24 +3048,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_1",
-                        "x": 274,
-                        "y": 520,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_1",
+						"x": 274,
+						"y": 520,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Tephra Cave - Landmarks",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Tephra Path",
@@ -3323,24 +3099,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_1",
-                        "x": 274,
-                        "y": 301,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_1",
+						"x": 274,
+						"y": 301,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Tephra Cave - Unique Monsters",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Cellar Bugworm",
@@ -3400,24 +3174,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_1",
-                        "x": 274,
-                        "y": 374,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_1",
+						"x": 274,
+						"y": 374,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Valak Mountain - Collectopaedia",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Veg",
@@ -3445,24 +3217,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_3",
-                        "x": 78,
-                        "y": 520,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_3",
+						"x": 78,
+						"y": 520,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Valak Mountain - Landmarks",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Nopon Camp",
@@ -3510,24 +3280,22 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_3",
-                        "x": 78,
-                        "y": 301,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_3",
+						"x": 78,
+						"y": 301,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			},
 			{
 				"name": "Valak Mountain - Unique Monsters",
 				"chest_unopened_img": "/images/items/close.png",
 				"chest_opened_img": "/images/items/open.png",
 				"overlay_background": "#000000",
-				"access_rules": [
-					" "
-				],
+				"access_rules": [" "],
 				"sections": [
 					{
 						"name": "Agile Barbatos",
@@ -3587,15 +3355,15 @@
 					}
 				],
 				"map_locations": [
-                    {
-                        "map": "overview_3",
-                        "x": 78,
-                        "y": 374,
-                        "size": 20,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
+					{
+						"map": "overview_3",
+						"x": 78,
+						"y": 374,
+						"size": 20,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
 			}
 		]
 	}

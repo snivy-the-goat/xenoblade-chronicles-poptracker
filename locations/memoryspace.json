@@ -1,148 +1,137 @@
 [
-    {
-        "name": "memoryspace",
-        "chest_unopened_img": "/images/items/close.png",
-        "chest_opened_img": "/images/items/open.png",
-        "overlay_background": "#000000",
-        "access_rules": [
-            "$MemorySpaceAccess"
-        ],
-        "children": [
-            {
-                "name": "Saturn",
-                "chest_unopened_img": "/images/mapicons/Landmark.png",
-                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Landmark",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "memoryspace",
-                        "x": 119,
-                        "y": 285,
-                        "size": 10,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Jupiter",
-                "chest_unopened_img": "/images/mapicons/Landmark.png",
-                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Landmark",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "memoryspace",
-                        "x": 246,
-                        "y": 264,
-                        "size": 10,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Mars",
-                "chest_unopened_img": "/images/mapicons/Landmark.png",
-                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Landmark",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "memoryspace",
-                        "x": 237,
-                        "y": 138,
-                        "size": 10,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Moon",
-                "chest_unopened_img": "/images/mapicons/Landmark.png",
-                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Landmark",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "memoryspace",
-                        "x": 144,
-                        "y": 163,
-                        "size": 10,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            },
-            {
-                "name": "Sentient Genesis",
-                "chest_unopened_img": "/images/mapicons/Landmark.png",
-                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Landmark",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "memoryspace",
-                        "x": 183,
-                        "y": 194,
-                        "size": 10,
-                        "shape": "rect",
-                        "orientation": "north"
-                    }
-                ]
-            }
-        ]
-    }
+	{
+		"name": "memoryspace",
+		"chest_unopened_img": "/images/items/close.png",
+		"chest_opened_img": "/images/items/open.png",
+		"overlay_background": "#000000",
+		"access_rules": ["$MemorySpaceAccess"],
+		"visibility_rules": ["$MetalFaceGoal, $YaldabaothGoal"],
+		"children": [
+			{
+				"name": "Saturn",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "memoryspace",
+						"x": 119,
+						"y": 285,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Jupiter",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "memoryspace",
+						"x": 246,
+						"y": 264,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Mars",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "memoryspace",
+						"x": 237,
+						"y": 138,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Moon",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "memoryspace",
+						"x": 144,
+						"y": 163,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			},
+			{
+				"name": "Sentient Genesis",
+				"chest_unopened_img": "/images/mapicons/Landmark.png",
+				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
+				"overlay_background": "#000000",
+				"access_rules": [" "],
+				"sections": [
+					{
+						"name": "Landmark",
+						"access_rules": [],
+						"visibility_rules": [],
+						"item_count": 1
+					}
+				],
+				"map_locations": [
+					{
+						"map": "memoryspace",
+						"x": 183,
+						"y": 194,
+						"size": 10,
+						"shape": "rect",
+						"orientation": "north"
+					}
+				]
+			}
+		]
+	}
 ]
