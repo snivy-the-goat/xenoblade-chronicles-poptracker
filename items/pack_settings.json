@@ -3,6 +3,7 @@
         "name": "Goal",
         "type": "progressive",
         "allow_disabled": false,
+        "loop": true,
         "stages": [
             {
                 "name": "Defeat Metal Face",
