@@ -241,7 +241,7 @@
 						"chest_unopened_img": "/images/mapicons/UM.png",
 						"chest_opened_img": "/images/mapicons/DeadUM.png",
 						"overlay_background": "#000000",
-						"access_rules": ["$Level_44"],
+						"access_rules": ["^$Level_44"],
 						"sections": [
 							{
 								"name": "Level 47",
@@ -266,7 +266,7 @@
 						"chest_unopened_img": "/images/mapicons/UM.png",
 						"chest_opened_img": "/images/mapicons/DeadUM.png",
 						"overlay_background": "#000000",
-						"access_rules": ["$Level_44"],
+						"access_rules": ["^$Level_44"],
 						"sections": [
 							{
 								"name": "Level 48",
@@ -291,7 +291,7 @@
 						"chest_unopened_img": "/images/mapicons/UM.png",
 						"chest_opened_img": "/images/mapicons/DeadUM.png",
 						"overlay_background": "#000000",
-						"access_rules": ["$Level_49"],
+						"access_rules": ["^$Level_49"],
 						"sections": [
 							{
 								"name": "Level 49",
@@ -316,7 +316,7 @@
 						"chest_unopened_img": "/images/mapicons/UM.png",
 						"chest_opened_img": "/images/mapicons/DeadUM.png",
 						"overlay_background": "#000000",
-						"access_rules": ["$Level_85"],
+						"access_rules": ["^$Level_85"],
 						"sections": [
 							{
 								"name": "Level 97",
@@ -341,7 +341,7 @@
 						"chest_unopened_img": "/images/mapicons/UM.png",
 						"chest_opened_img": "/images/mapicons/DeadUM.png",
 						"overlay_background": "#000000",
-						"access_rules": ["$Level_44"],
+						"access_rules": ["^$Level_44"],
 						"sections": [
 							{
 								"name": "Level 46",
@@ -366,7 +366,7 @@
 						"chest_unopened_img": "/images/mapicons/UM.png",
 						"chest_opened_img": "/images/mapicons/DeadUM.png",
 						"overlay_background": "#000000",
-						"access_rules": ["$Level_44"],
+						"access_rules": ["^$Level_44"],
 						"sections": [
 							{
 								"name": "Level 45",
@@ -391,7 +391,7 @@
 						"chest_unopened_img": "/images/mapicons/UM.png",
 						"chest_opened_img": "/images/mapicons/DeadUM.png",
 						"overlay_background": "#000000",
-						"access_rules": ["$Level_44"],
+						"access_rules": ["^$Level_44"],
 						"sections": [
 							{
 								"name": "Level 47",
@@ -416,7 +416,7 @@
 						"chest_unopened_img": "/images/mapicons/UM.png",
 						"chest_opened_img": "/images/mapicons/DeadUM.png",
 						"overlay_background": "#000000",
-						"access_rules": ["$Level_99"],
+						"access_rules": ["^$Level_99"],
 						"sections": [
 							{
 								"name": "Level 114",
@@ -441,7 +441,7 @@
 						"chest_unopened_img": "/images/mapicons/UM.png",
 						"chest_opened_img": "/images/mapicons/DeadUM.png",
 						"overlay_background": "#000000",
-						"access_rules": ["$Level_44"],
+						"access_rules": ["^$Level_44"],
 						"sections": [
 							{
 								"name": "Level 45",
@@ -600,7 +600,7 @@
 						"chest_unopened_img": "/images/mapicons/UM.png",
 						"chest_opened_img": "/images/mapicons/DeadUM.png",
 						"overlay_background": "#000000",
-						"access_rules": ["$Level_99"],
+						"access_rules": ["^$Level_99"],
 						"sections": [
 							{
 								"name": "Level 100",
@@ -625,7 +625,7 @@
 						"chest_unopened_img": "/images/mapicons/UM.png",
 						"chest_opened_img": "/images/mapicons/DeadUM.png",
 						"overlay_background": "#000000",
-						"access_rules": ["$Level_44"],
+						"access_rules": ["^$Level_44"],
 						"sections": [
 							{
 								"name": "Level 46",
@@ -650,7 +650,7 @@
 						"chest_unopened_img": "/images/mapicons/UM.png",
 						"chest_opened_img": "/images/mapicons/DeadUM.png",
 						"overlay_background": "#000000",
-						"access_rules": ["$Level_85"],
+						"access_rules": ["^$Level_85"],
 						"sections": [
 							{
 								"name": "Level 98",
@@ -675,7 +675,7 @@
 						"chest_unopened_img": "/images/mapicons/UM.png",
 						"chest_opened_img": "/images/mapicons/DeadUM.png",
 						"overlay_background": "#000000",
-						"access_rules": ["$Level_49"],
+						"access_rules": ["^$Level_49"],
 						"sections": [
 							{
 								"name": "Level 50",
@@ -700,7 +700,7 @@
 						"chest_unopened_img": "/images/mapicons/UM.png",
 						"chest_opened_img": "/images/mapicons/DeadUM.png",
 						"overlay_background": "#000000",
-						"access_rules": ["$Level_99"],
+						"access_rules": ["^$Level_99"],
 						"sections": [
 							{
 								"name": "Level 120",

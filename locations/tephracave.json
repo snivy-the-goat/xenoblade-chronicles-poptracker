@@ -207,7 +207,7 @@
 						"chest_unopened_img": "/images/mapicons/UM.png",
 						"chest_opened_img": "/images/mapicons/DeadUM.png",
 						"overlay_background": "#000000",
-						"access_rules": ["$Level_10"],
+						"access_rules": ["^$Level_10"],
 						"sections": [
 							{
 								"name": "Level 10",
@@ -282,7 +282,7 @@
 						"chest_unopened_img": "/images/mapicons/UM.png",
 						"chest_opened_img": "/images/mapicons/DeadUM.png",
 						"overlay_background": "#000000",
-						"access_rules": ["$Level_10"],
+						"access_rules": ["^$Level_10"],
 						"sections": [
 							{
 								"name": "Level 10",
@@ -307,7 +307,7 @@
 						"chest_unopened_img": "/images/mapicons/UM.png",
 						"chest_opened_img": "/images/mapicons/DeadUM.png",
 						"overlay_background": "#000000",
-						"access_rules": ["$Level_85, $MechonisCoreAccess"],
+						"access_rules": ["^$Level_85, $MechonisCoreAccess"],
 						"sections": [
 							{
 								"name": "Level 95",
@@ -332,7 +332,7 @@
 						"chest_unopened_img": "/images/mapicons/UM.png",
 						"chest_opened_img": "/images/mapicons/DeadUM.png",
 						"overlay_background": "#000000",
-						"access_rules": ["$Level_85, $MechonisCoreAccess"],
+						"access_rules": ["^$Level_85, $MechonisCoreAccess"],
 						"sections": [
 							{
 								"name": "Level 94",
@@ -416,7 +416,7 @@
 						"chest_unopened_img": "/images/mapicons/UM.png",
 						"chest_opened_img": "/images/mapicons/DeadUM.png",
 						"overlay_background": "#000000",
-						"access_rules": ["$Level_10"],
+						"access_rules": ["^$Level_10"],
 						"sections": [
 							{
 								"name": "Level 11",
@@ -441,7 +441,7 @@
 						"chest_unopened_img": "/images/mapicons/UM.png",
 						"chest_opened_img": "/images/mapicons/DeadUM.png",
 						"overlay_background": "#000000",
-						"access_rules": ["$Level_85, $MechonisCoreAccess"],
+						"access_rules": ["^$Level_85, $MechonisCoreAccess"],
 						"sections": [
 							{
 								"name": "Level 92",
@@ -500,7 +500,7 @@
 						"chest_unopened_img": "/images/mapicons/UM.png",
 						"chest_opened_img": "/images/mapicons/DeadUM.png",
 						"overlay_background": "#000000",
-						"access_rules": ["$Level_85, $MechonisCoreAccess"],
+						"access_rules": ["^$Level_85, $MechonisCoreAccess"],
 						"sections": [
 							{
 								"name": "Level 93",
@@ -525,7 +525,7 @@
 						"chest_unopened_img": "/images/mapicons/UM.png",
 						"chest_opened_img": "/images/mapicons/DeadUM.png",
 						"overlay_background": "#000000",
-						"access_rules": ["$Level_85, $MechonisCoreAccess"],
+						"access_rules": ["^$Level_85, $MechonisCoreAccess"],
 						"sections": [
 							{
 								"name": "Level 97",
@@ -550,7 +550,7 @@
 						"chest_unopened_img": "/images/mapicons/UM.png",
 						"chest_opened_img": "/images/mapicons/DeadUM.png",
 						"overlay_background": "#000000",
-						"access_rules": ["$Level_85, $MechonisCoreAccess"],
+						"access_rules": ["^$Level_85, $MechonisCoreAccess"],
 						"sections": [
 							{
 								"name": "Level 96",
@@ -575,7 +575,7 @@
 						"chest_unopened_img": "/images/mapicons/UM.png",
 						"chest_opened_img": "/images/mapicons/DeadUM.png",
 						"overlay_background": "#000000",
-						"access_rules": ["$Level_85, $MechonisCoreAccess"],
+						"access_rules": ["^$Level_85, $MechonisCoreAccess"],
 						"sections": [
 							{
 								"name": "Level 97",
@@ -600,7 +600,7 @@
 						"chest_unopened_img": "/images/mapicons/UM.png",
 						"chest_opened_img": "/images/mapicons/DeadUM.png",
 						"overlay_background": "#000000",
-						"access_rules": ["$Level_85, $MechonisCoreAccess"],
+						"access_rules": ["^$Level_85, $MechonisCoreAccess"],
 						"sections": [
 							{
 								"name": "Level 98",
@@ -625,7 +625,7 @@
 						"chest_unopened_img": "/images/mapicons/UM.png",
 						"chest_opened_img": "/images/mapicons/DeadUM.png",
 						"overlay_background": "#000000",
-						"access_rules": ["$Level_85, $MechonisCoreAccess"],
+						"access_rules": ["^$Level_85, $MechonisCoreAccess"],
 						"sections": [
 							{
 								"name": "Level 98",

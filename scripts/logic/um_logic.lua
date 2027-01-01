@@ -1,59 +1,147 @@
 function Level_10()
-    return MetalFaceC9Access()
+    if MetalFaceC9Access() then
+        return AccessibilityLevel.Normal
+    else
+        return AccessibilityLevel.SequenceBreak
+    end
 end
 
 function Level_15()
-    return ArachnoQueenAccess()
+    if ArachnoQueenAccess() then
+        return AccessibilityLevel.Normal
+    elseif MetalFaceC9Access() then
+        return AccessibilityLevel.SequenceBreak
+    else
+        return AccessibilityLevel.None
+    end
 end
 
 function Level_18()
-    return MysteriousFaceAccess()
+    if MysteriousFaceAccess() then
+        return AccessibilityLevel.Normal
+    elseif ArachnoQueenAccess() then
+        return AccessibilityLevel.SequenceBreak
+    else
+        return AccessibilityLevel.None
+    end
 end
 
 function Level_22()
-    return XordFreightElevatorAccess()
+    if XordFreightElevatorAccess() then
+        return AccessibilityLevel.Normal
+    elseif MysteriousFaceAccess() then
+        return AccessibilityLevel.SequenceBreak
+    else
+        return AccessibilityLevel.None
+    end
 end
 
 function Level_31()
-    return SatorlGuardianAccess()
+    if SatorlGuardianAccess() then
+        return AccessibilityLevel.Normal
+    elseif XordFreightElevatorAccess() then
+        return AccessibilityLevel.SequenceBreak
+    else
+        return AccessibilityLevel.None
+    end
 end
 
 function Level_37()
-    return LeoneTelethiaAccess()
+    if LeoneTelethiaAccess() then
+        return AccessibilityLevel.Normal
+    elseif SatorlGuardianAccess() then
+        return AccessibilityLevel.SequenceBreak
+    else
+        return AccessibilityLevel.None
+    end
 end
 
 function Level_38()
-    return TyreaHETAccess()
+    if TyreaHETAccess() then
+        return AccessibilityLevel.Normal
+    elseif LeoneTelethiaAccess() then
+        return AccessibilityLevel.SequenceBreak
+    else
+        return AccessibilityLevel.None
+    end
 end
 
 function Level_44()
-    return MetalFacePIAccess()
+    if MetalFacePIAccess() then
+        return AccessibilityLevel.Normal
+    elseif TyreaHETAccess() then
+        return AccessibilityLevel.SequenceBreak
+    else
+        return AccessibilityLevel.None
+    end
 end
 
 function Level_49()
-    return MumkharVMAccess()
+    if MumkharVMAccess() then
+        return AccessibilityLevel.Normal
+    elseif MetalFacePIAccess() then
+        return AccessibilityLevel.SequenceBreak
+    else
+        return AccessibilityLevel.None
+    end
 end
 
 function Level_57()
-    return MumkharSVAccess()
+    if MumkharSVAccess() then
+        return AccessibilityLevel.Normal
+    elseif MumkharVMAccess() then
+        return AccessibilityLevel.SequenceBreak
+    else
+        return AccessibilityLevel.None
+    end
 end
 
 function Level_61()
-    return JadeFaceAccess()
+    if JadeFaceAccess() then
+        return AccessibilityLevel.Normal
+    elseif MumkharSVAccess() then
+        return AccessibilityLevel.SequenceBreak
+    else
+        return AccessibilityLevel.None
+    end
 end
 
 function Level_70()
-    return YaldabaothAgAccess()
+    if YaldabaothAgAccess() then
+        return AccessibilityLevel.Normal
+    elseif JadeFaceAccess() then
+        return AccessibilityLevel.SequenceBreak
+    else
+        return AccessibilityLevel.None
+    end
 end
 
 function Level_77()
-    return DiscipleLorathiaAccess()
+    if DiscipleLorathiaAccess() then
+        return AccessibilityLevel.Normal
+    elseif YaldabaothAgAccess() then
+        return AccessibilityLevel.SequenceBreak
+    else
+        return AccessibilityLevel.None
+    end
 end
 
 function Level_85()
-    return DragonKingAlcarAccess()
+    if DragonKingAlcarAccess() then
+        return AccessibilityLevel.Normal
+    elseif DiscipleLorathiaAccess() then
+        return AccessibilityLevel.SequenceBreak
+    else
+        return AccessibilityLevel.None
+    end
 end
 
 function Level_99()
-    return ZanzaMSAccess()
+    if ZanzaMSAccess() then
+        return AccessibilityLevel.Normal
+    elseif DragonKingAlcarAccess() then
+        return AccessibilityLevel.SequenceBreak
+    else
+        return AccessibilityLevel.None
+    end
 end

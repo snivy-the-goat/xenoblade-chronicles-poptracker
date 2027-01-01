@@ -293,7 +293,7 @@
 				"chest_unopened_img": "/images/mapicons/UM.png",
 				"chest_opened_img": "/images/mapicons/DeadUM.png",
 				"overlay_background": "#000000",
-				"access_rules": ["$Level_31"],
+				"access_rules": ["^$Level_31"],
 				"sections": [
 					{
 						"name": "Level 36",
@@ -318,7 +318,7 @@
 				"chest_unopened_img": "/images/mapicons/UM.png",
 				"chest_opened_img": "/images/mapicons/DeadUM.png",
 				"overlay_background": "#000000",
-				"access_rules": ["$Level_85, $HighEntiaTombAccess"],
+				"access_rules": ["^$Level_85, $HighEntiaTombAccess"],
 				"sections": [
 					{
 						"name": "Level 92",
@@ -343,7 +343,7 @@
 				"chest_unopened_img": "/images/mapicons/UM.png",
 				"chest_opened_img": "/images/mapicons/DeadUM.png",
 				"overlay_background": "#000000",
-				"access_rules": ["$Level_38"],
+				"access_rules": ["^$Level_38"],
 				"sections": [
 					{
 						"name": "Level 39",
@@ -368,7 +368,7 @@
 				"chest_unopened_img": "/images/mapicons/UM.png",
 				"chest_opened_img": "/images/mapicons/DeadUM.png",
 				"overlay_background": "#000000",
-				"access_rules": ["$Level_85"],
+				"access_rules": ["^$Level_85"],
 				"sections": [
 					{
 						"name": "Level 87",
@@ -393,7 +393,7 @@
 				"chest_unopened_img": "/images/mapicons/UM.png",
 				"chest_opened_img": "/images/mapicons/DeadUM.png",
 				"overlay_background": "#000000",
-				"access_rules": ["$Level_85"],
+				"access_rules": ["^$Level_85"],
 				"sections": [
 					{
 						"name": "Level 88",
@@ -418,7 +418,7 @@
 				"chest_unopened_img": "/images/mapicons/UM.png",
 				"chest_opened_img": "/images/mapicons/DeadUM.png",
 				"overlay_background": "#000000",
-				"access_rules": ["$Level_38"],
+				"access_rules": ["^$Level_38"],
 				"sections": [
 					{
 						"name": "Level 42",
@@ -443,7 +443,7 @@
 				"chest_unopened_img": "/images/mapicons/UM.png",
 				"chest_opened_img": "/images/mapicons/DeadUM.png",
 				"overlay_background": "#000000",
-				"access_rules": ["$Level_38"],
+				"access_rules": ["^$Level_38"],
 				"sections": [
 					{
 						"name": "Level 38",
@@ -468,7 +468,7 @@
 				"chest_unopened_img": "/images/mapicons/UM.png",
 				"chest_opened_img": "/images/mapicons/DeadUM.png",
 				"overlay_background": "#000000",
-				"access_rules": ["$Level_44"],
+				"access_rules": ["^$Level_44"],
 				"sections": [
 					{
 						"name": "Level 44",
@@ -493,7 +493,7 @@
 				"chest_unopened_img": "/images/mapicons/UM.png",
 				"chest_opened_img": "/images/mapicons/DeadUM.png",
 				"overlay_background": "#000000",
-				"access_rules": ["$Level_38, $HighEntiaTombAccess"],
+				"access_rules": ["^$Level_38, $HighEntiaTombAccess"],
 				"sections": [
 					{
 						"name": "Level 41",
@@ -518,7 +518,7 @@
 				"chest_unopened_img": "/images/mapicons/UM.png",
 				"chest_opened_img": "/images/mapicons/DeadUM.png",
 				"overlay_background": "#000000",
-				"access_rules": ["$Level_85, $HighEntiaTombAccess"],
+				"access_rules": ["^$Level_85, $HighEntiaTombAccess"],
 				"sections": [
 					{
 						"name": "Level 89",
@@ -543,7 +543,7 @@
 				"chest_unopened_img": "/images/mapicons/UM.png",
 				"chest_opened_img": "/images/mapicons/DeadUM.png",
 				"overlay_background": "#000000",
-				"access_rules": ["$Level_38, $HighEntiaTombAccess"],
+				"access_rules": ["^$Level_38, $HighEntiaTombAccess"],
 				"sections": [
 					{
 						"name": "Level 40",
@@ -568,7 +568,7 @@
 				"chest_unopened_img": "/images/mapicons/UM.png",
 				"chest_opened_img": "/images/mapicons/DeadUM.png",
 				"overlay_background": "#000000",
-				"access_rules": ["$Level_38, $HighEntiaTombAccess"],
+				"access_rules": ["^$Level_38, $HighEntiaTombAccess"],
 				"sections": [
 					{
 						"name": "Level 38",
@@ -593,7 +593,7 @@
 				"chest_unopened_img": "/images/mapicons/UM.png",
 				"chest_opened_img": "/images/mapicons/DeadUM.png",
 				"overlay_background": "#000000",
-				"access_rules": ["$Level_38, $HighEntiaTombAccess"],
+				"access_rules": ["^$Level_38, $HighEntiaTombAccess"],
 				"sections": [
 					{
 						"name": "Level 39",
@@ -618,7 +618,7 @@
 				"chest_unopened_img": "/images/mapicons/UM.png",
 				"chest_opened_img": "/images/mapicons/DeadUM.png",
 				"overlay_background": "#000000",
-				"access_rules": ["$Level_85, $HighEntiaTombAccess"],
+				"access_rules": ["^$Level_85, $HighEntiaTombAccess"],
 				"sections": [
 					{
 						"name": "Level 93",

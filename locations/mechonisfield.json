@@ -138,7 +138,7 @@
                         "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
-                            "$Level_61"
+                            "^$Level_61"
                         ],
                         "sections": [
                             {
@@ -279,7 +279,7 @@
                         "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
-                            "$Level_57"
+                            "^$Level_57"
                         ],
                         "sections": [
                             {
@@ -371,7 +371,7 @@
                         "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
-                            "$Level_57"
+                            "^$Level_57"
                         ],
                         "sections": [
                             {
@@ -517,7 +517,7 @@
                         "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
-                            "$Level_57"
+                            "^$Level_57"
                         ],
                         "sections": [
                             {
@@ -544,7 +544,7 @@
                         "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
-                            "$Level_57"
+                            "^$Level_57"
                         ],
                         "sections": [
                             {

@@ -3248,7 +3248,7 @@
         "type": "consumable",
         "img": "images/items/key.png",
         "min_quantity": 0,
-        "max_quantity": 25,
+        "max_quantity": 23,
         "increment": 1,
         "decrement": 1,
         "initial_quantity": 1,

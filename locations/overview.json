@@ -2683,7 +2683,7 @@
 					{
 						"name": "Disciple Lorithia",
 						"access_rules": [
-							"$BionisInterior2Access"
+							"$BionisInteriorAccess"
 						],
 						"visibility_rules": [],
 						"chest_unopened_img": "/images/items/Boss.png",
