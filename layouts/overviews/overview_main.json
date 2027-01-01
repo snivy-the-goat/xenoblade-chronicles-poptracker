@@ -1,0 +1,21 @@
+{
+	"overview": {
+		"type": "tabbed",
+		"tabs": [
+			{
+				"title": "First Half",
+				"content": {
+					"type": "map",
+					"maps": ["overview_1"]
+				}
+			},
+			{
+				"title": "Second Half",
+				"content": {
+					"type": "map",
+					"maps": ["overview_2"]
+				}
+			}
+		]
+	}
+}

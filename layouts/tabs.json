@@ -5,23 +5,8 @@
 			{
 				"title": "Overview",
 				"content": {
-					"type": "tabbed",
-					"tabs": [
-                        {
-                            "title": "First Half",
-                            "content": {
-                                "type": "map",
-                                "maps": ["overview_1"]
-                            }
-                        },
-                        {
-                            "title": "Second Half",
-                            "content": {
-                                "type": "map",
-                                "maps": ["overview_3"]
-                            }
-                        }
-                    ]
+					"type": "layout",
+					"key": "overview"
 				}
 			},
 			{

@@ -106,3 +106,14 @@ function HAS(item, amount, amountInLogic)
         return ACCESS_NONE
     end
 end
+
+function OnChangeGoalMode()
+    if Tracker:ProviderCountForCode("defeat_metal_face") > 0 then
+        Tracker:AddLayouts("layouts/overviews/overview_small.json")
+    else
+        Tracker:AddLayouts("layouts/overviews/overview_main.json")
+    end
+end
+
+ScriptHost:AddWatchForCode("set_goal_overview", "defeat_metal_face", OnChangeGoalMode)
+OnChangeGoalMode()
