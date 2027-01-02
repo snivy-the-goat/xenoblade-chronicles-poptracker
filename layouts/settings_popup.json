@@ -16,7 +16,13 @@
 						"item_v_alignment": "center",
 						"item_height": 72,
 						"item_width": 72,
-						"rows": [["landmarks_toggle", "unique_monsters_toggle", "collectopaedia_toggle"]]
+						"rows": [
+							[
+								"landmarks_toggle",
+								"unique_monsters_toggle",
+								"collectopaedia_toggle"
+							]
+						]
 					}
 				]
 			},

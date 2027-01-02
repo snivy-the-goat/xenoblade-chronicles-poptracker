@@ -1,5 +1,6 @@
 ITEM_MAPPING = {
-	[2007405142] = {{"progressive_area", "consumable"}}, -- 24 of these max, varies based on goal
+	[2007405142] = {{"progressive_area", "consumable"}}, -- 23 of these max, varies based on goal
+
     -- 1 per monado art
     [725371305] = {{"monado_buster", "toggle"}},
 	[489438047] = {{"monado_enchant", "toggle"}},
@@ -9,6 +10,7 @@ ITEM_MAPPING = {
 	[1509960945] = {{"monado_eater", "toggle"}},
 	[1979685243] = {{"monado_armour", "toggle"}},
 	[258189033] = {{"monado_cyclone", "toggle"}},
+
     -- 3 per art, 1 to get plus intermediate/advanced art books. actual number varies based on goal and specific art
     -- 1 per fiora art, marked as consumable to show max level
 	[297670216] = {{"slit_edge", "progressive"}},

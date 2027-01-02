@@ -1,17 +1,17 @@
 {
-    "key_items": {
-        "type": "array",
-        "orientation": "horizontal",
-        "margin": "1,1",
-        "content": [
-            {
-                "type": "item",
-                "item": "AreaKey",
-                "max_width": 75,
-                "max_height": 75
-            }
-        ]
-    },
+	"key_items": {
+		"type": "array",
+		"orientation": "horizontal",
+		"margin": "1,1",
+		"content": [
+			{
+				"type": "item",
+				"item": "AreaKey",
+				"max_width": 75,
+				"max_height": 75
+			}
+		]
+	},
 	"tabbed_items_horizontal": {
 		"type": "tabbed",
 		"tabs": [
@@ -19,16 +19,16 @@
 				"title": "Key Items",
 				"content": {
 					"type": "array",
-                    "orientation": "horizontal",
-                    "margin": "1,1",
-                    "content": [
-                        {
-                            "type": "item",
-                            "item": "AreaKey",
-                            "max_width": 75,
-                            "max_height": 75
-                        }
-                    ]
+					"orientation": "horizontal",
+					"margin": "1,1",
+					"content": [
+						{
+							"type": "item",
+							"item": "AreaKey",
+							"max_width": 75,
+							"max_height": 75
+						}
+					]
 				}
 			},
 			{
@@ -1037,7 +1037,7 @@
 			}
 		]
 	},
-    "tabbed_items_vertical": {
+	"tabbed_items_vertical": {
 		"type": "tabbed",
 		"tabs": [
 			{

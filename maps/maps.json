@@ -137,42 +137,42 @@
 		"location_border_thickness": 1,
 		"img": "images/maps/EtherMine_GF.png"
 	},
-    {
-        "name": "ethermine_b1f",
-        "location_size": 6,
-        "location_border_thickness": 1,
-        "img": "images/maps/EtherMine_B1F.png"
-    },
-    {
-        "name": "ethermine_b2f",
-        "location_size": 6,
-        "location_border_thickness": 1,
-        "img": "images/maps/EtherMine_B2F.png"
-    },
-    {
-        "name": "ethermine_b3f",
-        "location_size": 6,
-        "location_border_thickness": 1,
-        "img": "images/maps/EtherMine_B3F.png"
-    },
-    {
-        "name": "ethermine_b4f",
-        "location_size": 6,
-        "location_border_thickness": 1,
-        "img": "images/maps/EtherMine_B4F.png"
-    },
+	{
+		"name": "ethermine_b1f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/EtherMine_B1F.png"
+	},
+	{
+		"name": "ethermine_b2f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/EtherMine_B2F.png"
+	},
+	{
+		"name": "ethermine_b3f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/EtherMine_B3F.png"
+	},
+	{
+		"name": "ethermine_b4f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/EtherMine_B4F.png"
+	},
 	{
 		"name": "fallenarm_ll",
 		"location_size": 6,
 		"location_border_thickness": 1,
 		"img": "images/maps/FallenArm_LL.png"
 	},
-    {
-        "name": "fallenarm_ul",
-        "location_size": 6,
-        "location_border_thickness": 1,
-        "img": "images/maps/FallenArm_UL.png"
-    },
+	{
+		"name": "fallenarm_ul",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/FallenArm_UL.png"
+	},
 	{
 		"name": "frontiervillage_b1f",
 		"location_size": 6,
@@ -287,7 +287,7 @@
 		"location_border_thickness": 1,
 		"img": "images/maps/MaknaForest.png"
 	},
-    {
+	{
 		"name": "mechonisfield_b1f",
 		"location_size": 6,
 		"location_border_thickness": 1,
@@ -330,28 +330,28 @@
 		"img": "images/maps/MechonisField_5F.png"
 	},
 	{
-        "name": "memoryspace",
+		"name": "memoryspace",
 		"location_size": 6,
 		"location_border_thickness": 1,
 		"img": "images/maps/MemorySpace.png"
-    },
-    {
-        "name": "overview_1",
-        "location_size": 6,
-        "location_border_thickness": 1,
-        "img": "images/maps/Overview_1.png"
 	},
-    {
-        "name": "overview_2",
-        "location_size": 6,
-        "location_border_thickness": 1,
-        "img": "images/maps/Overview_2.png"
+	{
+		"name": "overview_1",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/Overview_1.png"
 	},
-    {
-        "name": "overview_3",
-        "location_size": 6,
-        "location_border_thickness": 1,
-        "img": "images/maps/Overview_3.png"
+	{
+		"name": "overview_2",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/Overview_2.png"
+	},
+	{
+		"name": "overview_3",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/Overview_3.png"
 	},
 	{
 		"name": "prisonisland_gf",
@@ -359,7 +359,7 @@
 		"location_border_thickness": 1,
 		"img": "images/maps/PrisonIsland_gf.png"
 	},
-    {
+	{
 		"name": "prisonisland_1f",
 		"location_size": 6,
 		"location_border_thickness": 1,
@@ -413,24 +413,24 @@
 		"location_border_thickness": 1,
 		"img": "images/maps/TephraCave_GF.png"
 	},
-    {
+	{
 		"name": "tephracave_1f",
 		"location_size": 6,
 		"location_border_thickness": 1,
 		"img": "images/maps/TephraCave_1F.png"
-    },
-    {
+	},
+	{
 		"name": "tephracave_2f",
 		"location_size": 6,
 		"location_border_thickness": 1,
 		"img": "images/maps/TephraCave_2F.png"
-    },
-    {
+	},
+	{
 		"name": "tephracave_3f",
 		"location_size": 6,
 		"location_border_thickness": 1,
 		"img": "images/maps/TephraCave_3F.png"
-    },
+	},
 	{
 		"name": "valakmountain_ll",
 		"location_size": 6,

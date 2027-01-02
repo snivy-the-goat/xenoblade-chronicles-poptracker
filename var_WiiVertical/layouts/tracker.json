@@ -7,29 +7,28 @@
 			"content": [
 				{
 					"type": "dock",
-                    "dock": "left",
+					"dock": "left",
 					"dropshadow": true,
 					"content": [
 						{
 							"type": "dock",
-                            "dropshadow": true,
 							"content": [
-                                {
-                                    "type": "layout",
-                                    "h_alignment": "center",
-                                    "v_alignment": "center",
+								{
+									"type": "layout",
+									"h_alignment": "center",
+									"v_alignment": "center",
 									"key": "tabbed_items_vertical"
 								}
 							]
 						}
-                    ]
-                },
-                {
-                    "type": "dock",
-                    "dropshadow": true,
-                    "content": [
+					]
+				},
+				{
+					"type": "dock",
+					"dropshadow": true,
+					"content": [
 						{
-                            "type": "dock",
+							"type": "dock",
 							"content": [
 								{
 									"type": "layout",

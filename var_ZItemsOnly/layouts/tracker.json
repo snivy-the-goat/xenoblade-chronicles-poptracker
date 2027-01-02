@@ -10,8 +10,8 @@
 					"dropshadow": true,
 					"content": [
 						{
-                            "type": "dock",
-                            "dock": "bottom",
+							"type": "dock",
+							"dock": "bottom",
 							"content": [
 								{
 									"type": "layout",

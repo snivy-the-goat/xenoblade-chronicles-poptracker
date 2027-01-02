@@ -1,63 +1,63 @@
 [
-    {
-        "name": "Goal",
-        "type": "progressive",
-        "allow_disabled": false,
-        "loop": true,
-        "stages": [
-            {
-                "name": "Defeat Metal Face",
-                "img": "images/settings/metal_face.png",
-                "codes": "goal_condition, defeat_metal_face",
-                "inherit_codes": false
-            },
-            {
-                "name": "Defeat Yaldabaoth",
-                "img": "images/settings/yaldabaoth.png",
-                "codes": "goal_condition, defeat_yaldabaoth",
-                "inherit_codes": false
-            },
-            {
-                "name": "Defeat Zanza",
-                "img": "images/settings/zanza.png",
-                "codes": "goal_condition, defeat_zanza",
-                "inherit_codes": false
-            }
-        ]
-    },
-    {
-        "name": "Auto Tab",
-        "type": "toggle",
-        "img": "images/settings/auto_tab.png",
-        "initial_active_state": true,
-        "codes": "auto_tab"
-    },
-    {
-        "name": "Toggle Landmarks",
-        "type": "toggle",
-        "img": "images/settings/landmark.png",
-        "initial_active_state": true,
-        "codes": "landmarks_toggle"
-    },
-    {
-        "name": "Toggle Unique Monsters",
-        "type": "toggle",
-        "img": "images/settings/unique_monster.png",
-        "initial_active_state": true,
-        "codes": "unique_monsters_toggle"
-    },
-    {
-        "name": "Toggle Quests",
-        "type": "toggle",
-        "img": "images/settings/quests.png",
-        "initial_active_state": true,
-        "codes": "quests_toggle"
-    },
-    {
-        "name": "Toggle Collectopaedia",
-        "type": "toggle",
-        "img": "images/settings/collectopaedia.png",
-        "initial_active_state": true,
-        "codes": "collectopaedia_toggle"
-    }
+	{
+		"name": "Goal",
+		"type": "progressive",
+		"allow_disabled": false,
+		"loop": true,
+		"stages": [
+			{
+				"name": "Defeat Metal Face",
+				"img": "images/settings/metal_face.png",
+				"codes": "goal_condition, defeat_metal_face",
+				"inherit_codes": false
+			},
+			{
+				"name": "Defeat Yaldabaoth",
+				"img": "images/settings/yaldabaoth.png",
+				"codes": "goal_condition, defeat_yaldabaoth",
+				"inherit_codes": false
+			},
+			{
+				"name": "Defeat Zanza",
+				"img": "images/settings/zanza.png",
+				"codes": "goal_condition, defeat_zanza",
+				"inherit_codes": false
+			}
+		]
+	},
+	{
+		"name": "Auto Tab",
+		"type": "toggle",
+		"img": "images/settings/auto_tab.png",
+		"initial_active_state": true,
+		"codes": "auto_tab"
+	},
+	{
+		"name": "Toggle Landmarks",
+		"type": "toggle",
+		"img": "images/settings/landmark.png",
+		"initial_active_state": true,
+		"codes": "landmarks_toggle"
+	},
+	{
+		"name": "Toggle Unique Monsters",
+		"type": "toggle",
+		"img": "images/settings/unique_monster.png",
+		"initial_active_state": true,
+		"codes": "unique_monsters_toggle"
+	},
+	{
+		"name": "Toggle Quests",
+		"type": "toggle",
+		"img": "images/settings/quests.png",
+		"initial_active_state": true,
+		"codes": "quests_toggle"
+	},
+	{
+		"name": "Toggle Collectopaedia",
+		"type": "toggle",
+		"img": "images/settings/collectopaedia.png",
+		"initial_active_state": true,
+		"codes": "collectopaedia_toggle"
+	}
 ]

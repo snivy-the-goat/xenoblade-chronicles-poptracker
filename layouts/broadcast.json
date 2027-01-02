@@ -1,13 +1,13 @@
 {
-    "tracker_broadcast": {
-        "type": "array",
-        "orientation": "vertical",
-        "margin": "0,0",
-        "content": [
-            {
-                "type": "layout",
-                "key": "key_items"
-            }
-        ]
-    }
+	"tracker_broadcast": {
+		"type": "array",
+		"orientation": "vertical",
+		"margin": "0,0",
+		"content": [
+			{
+				"type": "layout",
+				"key": "key_items"
+			}
+		]
+	}
 }

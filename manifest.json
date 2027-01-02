@@ -7,9 +7,9 @@
 	"min_poptracker_version": "0.36.0",
 	"target_poptracker_version": "0.36.0",
 	"variants": {
-        "var_WiiHorizontal": {
+		"var_WiiHorizontal": {
 			"display_name": "Wii Map Tracker - Horizontal",
-            "flags": ["ap"]
+			"flags": ["ap"]
 		},
 		"var_WiiVertical": {
 			"display_name": "Wii Map Tracker - Vertical",

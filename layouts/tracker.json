@@ -12,15 +12,15 @@
 						{
 							"type": "dock",
 							"content": [
-                                {
-                                    "type": "layout",
+								{
+									"type": "layout",
 									"key": "tabbed_maps"
 								}
 							]
 						},
 						{
-                            "type": "dock",
-                            "dock": "bottom",
+							"type": "dock",
+							"dock": "bottom",
 							"content": [
 								{
 									"type": "layout",

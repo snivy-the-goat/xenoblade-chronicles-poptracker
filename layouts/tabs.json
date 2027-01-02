@@ -49,7 +49,7 @@
 								"maps": ["tephracave_3f"]
 							}
 						}
-                    ]
+					]
 				}
 			},
 			{
@@ -57,21 +57,21 @@
 				"content": {
 					"type": "tabbed",
 					"tabs": [
-                        {
-                            "title": "Lower Level",
-                            "content": {
-                                "type": "map",
-                                "maps": ["bionisleg_ll"]
-                            }
-                        },
-                        {
-                            "title": "Upper Level",
-                            "content": {
-                                "type": "map",
-                                "maps": ["bionisleg_ul"]
-                            }
-                        }
-                    ]
+						{
+							"title": "Lower Level",
+							"content": {
+								"type": "map",
+								"maps": ["bionisleg_ll"]
+							}
+						},
+						{
+							"title": "Upper Level",
+							"content": {
+								"type": "map",
+								"maps": ["bionisleg_ul"]
+							}
+						}
+					]
 				}
 			},
 			{
@@ -86,42 +86,42 @@
 				"content": {
 					"type": "tabbed",
 					"tabs": [
-                        {
-                            "title": "B4F",
-                            "content": {
-                                "type": "map",
-                                "maps": ["ethermine_b4f"]
-                            }
-                        },
-                        {
-                            "title": "B3F",
-                            "content": {
-                                "type": "map",
-                                "maps": ["ethermine_b3f"]
-                            }
-                        },
-                        {
-                            "title": "B2F",
-                            "content": {
-                                "type": "map",
-                                "maps": ["ethermine_b2f"]
-                            }
-                        },
-                        {
-                            "title": "B1F",
-                            "content": {
-                                "type": "map",
-                                "maps": ["ethermine_b1f"]
-                            }
-                        },
-                        {
-                            "title": "GF",
-                            "content": {
-                                "type": "map",
-                                "maps": ["ethermine_gf"]
-                            }
-                        }
-                    ]
+						{
+							"title": "B4F",
+							"content": {
+								"type": "map",
+								"maps": ["ethermine_b4f"]
+							}
+						},
+						{
+							"title": "B3F",
+							"content": {
+								"type": "map",
+								"maps": ["ethermine_b3f"]
+							}
+						},
+						{
+							"title": "B2F",
+							"content": {
+								"type": "map",
+								"maps": ["ethermine_b2f"]
+							}
+						},
+						{
+							"title": "B1F",
+							"content": {
+								"type": "map",
+								"maps": ["ethermine_b1f"]
+							}
+						},
+						{
+							"title": "GF",
+							"content": {
+								"type": "map",
+								"maps": ["ethermine_gf"]
+							}
+						}
+					]
 				}
 			},
 			{
@@ -257,28 +257,28 @@
 				"content": {
 					"type": "tabbed",
 					"tabs": [
-                        {
-                            "title": "B2F",
-                            "content": {
-                                "type": "map",
-                                "maps": ["highentiatomb_b2f"]
-                            }
-                        },
-                        {
-                            "title": "B1F",
-                            "content": {
-                                "type": "map",
-                                "maps": ["highentiatomb_b1f"]
-                            }
-                        },
-                        {
-                            "title": "GF",
-                            "content": {
-                                "type": "map",
-                                "maps": ["highentiatomb_gf"]
-                            }
-                        }
-                    ]
+						{
+							"title": "B2F",
+							"content": {
+								"type": "map",
+								"maps": ["highentiatomb_b2f"]
+							}
+						},
+						{
+							"title": "B1F",
+							"content": {
+								"type": "map",
+								"maps": ["highentiatomb_b1f"]
+							}
+						},
+						{
+							"title": "GF",
+							"content": {
+								"type": "map",
+								"maps": ["highentiatomb_gf"]
+							}
+						}
+					]
 				}
 			},
 			{
@@ -286,21 +286,21 @@
 				"content": {
 					"type": "tabbed",
 					"tabs": [
-                        {
-                            "title": "Lower Level",
-                            "content": {
-                                "type": "map",
-                                "maps": ["valakmountain_ll"]
-                            }
-                        },
-                        {
-                            "title": "Upper Level",
-                            "content": {
-                                "type": "map",
-                                "maps": ["valakmountain_ul"]
-                            }
-                        }
-                    ]
+						{
+							"title": "Lower Level",
+							"content": {
+								"type": "map",
+								"maps": ["valakmountain_ll"]
+							}
+						},
+						{
+							"title": "Upper Level",
+							"content": {
+								"type": "map",
+								"maps": ["valakmountain_ul"]
+							}
+						}
+					]
 				}
 			},
 			{
@@ -315,42 +315,42 @@
 				"content": {
 					"type": "tabbed",
 					"tabs": [
-                        {
-                            "title": "B4F",
-                            "content": {
-                                "type": "map",
-                                "maps": ["galahadfortress_b4f"]
-                            }
-                        },
-                        {
-                            "title": "B3F",
-                            "content": {
-                                "type": "map",
-                                "maps": ["galahadfortress_b3f"]
-                            }
-                        },
-                        {
-                            "title": "B2F",
-                            "content": {
-                                "type": "map",
-                                "maps": ["galahadfortress_b2f"]
-                            }
-                        },
-                        {
-                            "title": "B1F",
-                            "content": {
-                                "type": "map",
-                                "maps": ["galahadfortress_b1f"]
-                            }
-                        },
-                        {
-                            "title": "GF",
-                            "content": {
-                                "type": "map",
-                                "maps": ["galahadfortress_gf"]
-                            }
-                        }
-                    ]
+						{
+							"title": "B4F",
+							"content": {
+								"type": "map",
+								"maps": ["galahadfortress_b4f"]
+							}
+						},
+						{
+							"title": "B3F",
+							"content": {
+								"type": "map",
+								"maps": ["galahadfortress_b3f"]
+							}
+						},
+						{
+							"title": "B2F",
+							"content": {
+								"type": "map",
+								"maps": ["galahadfortress_b2f"]
+							}
+						},
+						{
+							"title": "B1F",
+							"content": {
+								"type": "map",
+								"maps": ["galahadfortress_b1f"]
+							}
+						},
+						{
+							"title": "GF",
+							"content": {
+								"type": "map",
+								"maps": ["galahadfortress_gf"]
+							}
+						}
+					]
 				}
 			},
 			{
@@ -358,21 +358,21 @@
 				"content": {
 					"type": "tabbed",
 					"tabs": [
-                        {
-                            "title": "Lower Level",
-                            "content": {
-                                "type": "map",
-                                "maps": ["fallenarm_ll"]
-                            }
-                        },
-                        {
-                            "title": "Upper Level",
-                            "content": {
-                                "type": "map",
-                                "maps": ["fallenarm_ul"]
-                            }
-                        }
-                    ]
+						{
+							"title": "Lower Level",
+							"content": {
+								"type": "map",
+								"maps": ["fallenarm_ll"]
+							}
+						},
+						{
+							"title": "Upper Level",
+							"content": {
+								"type": "map",
+								"maps": ["fallenarm_ul"]
+							}
+						}
+					]
 				}
 			},
 			{
@@ -428,7 +428,7 @@
 								"type": "map",
 								"maps": ["mechonisfield_5f"]
 							}
-                        }
+						}
 					]
 				}
 			},
@@ -530,21 +530,21 @@
 				"content": {
 					"type": "tabbed",
 					"tabs": [
-                        {
-                            "title": "Lower Level",
-                            "content": {
-                                "type": "map",
-                                "maps": ["bionisinterior_ll"]
-                            }
-                        },
-                        {
-                            "title": "Upper Level",
-                            "content": {
-                                "type": "map",
-                                "maps": ["bionisinterior_ul"]
-                            }
-                        }
-                    ]
+						{
+							"title": "Lower Level",
+							"content": {
+								"type": "map",
+								"maps": ["bionisinterior_ll"]
+							}
+						},
+						{
+							"title": "Upper Level",
+							"content": {
+								"type": "map",
+								"maps": ["bionisinterior_ul"]
+							}
+						}
+					]
 				}
 			},
 			{
@@ -552,7 +552,6 @@
 				"content": {
 					"type": "tabbed",
 					"tabs": [
-
 						{
 							"title": "GF",
 							"content": {
@@ -602,7 +601,7 @@
 								"maps": ["prisonisland_6f"]
 							}
 						}
-                    ]
+					]
 				}
 			},
 			{
