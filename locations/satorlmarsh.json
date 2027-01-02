@@ -63,9 +63,9 @@
 				"map_locations": [
 					{
 						"map": "satorlmarsh",
-						"x": 20,
-						"y": 15,
-						"size": 15,
+						"x": 30,
+						"y": 30,
+						"size": 30,
 						"shape": "trapezoid",
 						"orientation": "north"
 					}
@@ -90,7 +90,7 @@
 						"map": "satorlmarsh",
 						"x": 22,
 						"y": 180,
-						"size": 10,
+						"size": 20,
 						"shape": "rect",
 						"orientation": "north"
 					}
@@ -115,7 +115,7 @@
 						"map": "satorlmarsh",
 						"x": 114,
 						"y": 523,
-						"size": 10,
+						"size": 20,
 						"shape": "rect",
 						"orientation": "north"
 					}
@@ -140,7 +140,7 @@
 						"map": "satorlmarsh",
 						"x": 231,
 						"y": 747,
-						"size": 10,
+						"size": 20,
 						"shape": "rect",
 						"orientation": "north"
 					}
@@ -165,7 +165,7 @@
 						"map": "satorlmarsh",
 						"x": 534,
 						"y": 890,
-						"size": 10,
+						"size": 20,
 						"shape": "rect",
 						"orientation": "north"
 					}
@@ -190,7 +190,7 @@
 						"map": "satorlmarsh",
 						"x": 744,
 						"y": 936,
-						"size": 10,
+						"size": 20,
 						"shape": "rect",
 						"orientation": "north"
 					}
@@ -215,7 +215,7 @@
 						"map": "satorlmarsh",
 						"x": 840,
 						"y": 655,
-						"size": 10,
+						"size": 20,
 						"shape": "rect",
 						"orientation": "north"
 					}
@@ -240,7 +240,7 @@
 						"map": "satorlmarsh",
 						"x": 821,
 						"y": 597,
-						"size": 10,
+						"size": 20,
 						"shape": "rect",
 						"orientation": "north"
 					}
@@ -265,7 +265,7 @@
 						"map": "satorlmarsh",
 						"x": 429,
 						"y": 986,
-						"size": 10,
+						"size": 20,
 						"shape": "rect",
 						"orientation": "north"
 					}
@@ -290,7 +290,7 @@
 						"map": "satorlmarsh",
 						"x": 604,
 						"y": 994,
-						"size": 10,
+						"size": 20,
 						"shape": "diamond",
 						"orientation": "north"
 					}
@@ -315,7 +315,7 @@
 						"map": "satorlmarsh",
 						"x": 353,
 						"y": 802,
-						"size": 10,
+						"size": 20,
 						"shape": "diamond",
 						"orientation": "north"
 					}
@@ -340,7 +340,7 @@
 						"map": "satorlmarsh",
 						"x": 599,
 						"y": 677,
-						"size": 10,
+						"size": 20,
 						"shape": "diamond",
 						"orientation": "north"
 					}
@@ -365,7 +365,7 @@
 						"map": "satorlmarsh",
 						"x": 705,
 						"y": 1050,
-						"size": 10,
+						"size": 20,
 						"shape": "diamond",
 						"orientation": "north"
 					}
@@ -390,7 +390,7 @@
 						"map": "satorlmarsh",
 						"x": 898,
 						"y": 940,
-						"size": 10,
+						"size": 20,
 						"shape": "diamond",
 						"orientation": "north"
 					}
@@ -415,7 +415,7 @@
 						"map": "satorlmarsh",
 						"x": 294,
 						"y": 553,
-						"size": 10,
+						"size": 20,
 						"shape": "diamond",
 						"orientation": "north"
 					}
@@ -440,7 +440,7 @@
 						"map": "satorlmarsh",
 						"x": 627,
 						"y": 948,
-						"size": 10,
+						"size": 20,
 						"shape": "diamond",
 						"orientation": "north"
 					}
@@ -465,7 +465,7 @@
 						"map": "satorlmarsh",
 						"x": 568,
 						"y": 935,
-						"size": 10,
+						"size": 20,
 						"shape": "diamond",
 						"orientation": "north"
 					}
@@ -490,7 +490,7 @@
 						"map": "satorlmarsh",
 						"x": 604,
 						"y": 1074,
-						"size": 10,
+						"size": 20,
 						"shape": "diamond",
 						"orientation": "north"
 					}
@@ -515,7 +515,7 @@
 						"map": "satorlmarsh",
 						"x": 595,
 						"y": 843,
-						"size": 10,
+						"size": 20,
 						"shape": "diamond",
 						"orientation": "north"
 					}
@@ -540,7 +540,7 @@
 						"map": "satorlmarsh",
 						"x": 521,
 						"y": 830,
-						"size": 10,
+						"size": 20,
 						"shape": "diamond",
 						"orientation": "north"
 					}
@@ -565,7 +565,7 @@
 						"map": "satorlmarsh",
 						"x": 756,
 						"y": 860,
-						"size": 10,
+						"size": 20,
 						"shape": "diamond",
 						"orientation": "north"
 					}

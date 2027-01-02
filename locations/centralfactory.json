@@ -63,7 +63,7 @@
 				"map_locations": [
 					{
 						"map": "centralfactory_gf",
-						"x": 20,
+						"x": 15,
 						"y": 15,
 						"size": 15,
 						"shape": "trapezoid",
@@ -71,7 +71,7 @@
 					},
 					{
 						"map": "centralfactory_1f",
-						"x": 20,
+						"x": 15,
 						"y": 15,
 						"size": 15,
 						"shape": "trapezoid",
@@ -79,7 +79,7 @@
 					},
 					{
 						"map": "centralfactory_2f",
-						"x": 20,
+						"x": 15,
 						"y": 15,
 						"size": 15,
 						"shape": "trapezoid",
@@ -87,7 +87,7 @@
 					},
 					{
 						"map": "centralfactory_3f",
-						"x": 20,
+						"x": 15,
 						"y": 15,
 						"size": 15,
 						"shape": "trapezoid",
@@ -95,7 +95,7 @@
 					},
 					{
 						"map": "centralfactory_4f",
-						"x": 20,
+						"x": 15,
 						"y": 15,
 						"size": 15,
 						"shape": "trapezoid",
@@ -103,7 +103,7 @@
 					},
 					{
 						"map": "centralfactory_5f",
-						"x": 20,
+						"x": 15,
 						"y": 15,
 						"size": 15,
 						"shape": "trapezoid",

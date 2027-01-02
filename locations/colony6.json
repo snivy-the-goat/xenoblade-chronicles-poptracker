@@ -39,7 +39,7 @@
 				"map_locations": [
 					{
 						"map": "colony6",
-						"x": 20,
+						"x": 15,
 						"y": 15,
 						"size": 15,
 						"shape": "trapezoid",

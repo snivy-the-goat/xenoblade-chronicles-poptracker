@@ -63,7 +63,7 @@
 				"map_locations": [
 					{
 						"map": "agniratha_gf",
-						"x": 20,
+						"x": 15,
 						"y": 15,
 						"size": 15,
 						"shape": "trapezoid",
@@ -71,7 +71,7 @@
 					},
 					{
 						"map": "agniratha_1f",
-						"x": 20,
+						"x": 15,
 						"y": 15,
 						"size": 15,
 						"shape": "trapezoid",
@@ -79,7 +79,7 @@
 					},
 					{
 						"map": "agniratha_2f",
-						"x": 20,
+						"x": 15,
 						"y": 15,
 						"size": 15,
 						"shape": "trapezoid",
@@ -87,7 +87,7 @@
 					},
 					{
 						"map": "agniratha_3f",
-						"x": 20,
+						"x": 15,
 						"y": 15,
 						"size": 15,
 						"shape": "trapezoid",

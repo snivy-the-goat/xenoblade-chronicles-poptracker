@@ -39,7 +39,7 @@
 				"map_locations": [
 					{
 						"map": "frontiervillage_b1f",
-						"x": 20,
+						"x": 15,
 						"y": 15,
 						"size": 15,
 						"shape": "trapezoid",
@@ -47,7 +47,7 @@
 					},
 					{
 						"map": "frontiervillage_gf",
-						"x": 20,
+						"x": 15,
 						"y": 15,
 						"size": 15,
 						"shape": "trapezoid",
@@ -55,65 +55,65 @@
 					},
 					{
 						"map": "frontiervillage_1f",
-						"x": 20,
-						"y": 15,
-						"size": 15,
+						"x": 10,
+						"y": 10,
+						"size": 10,
 						"shape": "trapezoid",
 						"orientation": "north"
 					},
 					{
 						"map": "frontiervillage_2f",
-						"x": 20,
-						"y": 15,
-						"size": 15,
+						"x": 10,
+						"y": 10,
+						"size": 10,
 						"shape": "trapezoid",
 						"orientation": "north"
 					},
 					{
 						"map": "frontiervillage_3f",
-						"x": 20,
-						"y": 15,
-						"size": 15,
+						"x": 10,
+						"y": 10,
+						"size": 10,
 						"shape": "trapezoid",
 						"orientation": "north"
 					},
 					{
 						"map": "frontiervillage_4f",
-						"x": 20,
-						"y": 15,
-						"size": 15,
+						"x": 10,
+						"y": 10,
+						"size": 10,
 						"shape": "trapezoid",
 						"orientation": "north"
 					},
 					{
 						"map": "frontiervillage_5f",
-						"x": 20,
-						"y": 15,
-						"size": 15,
+						"x": 10,
+						"y": 10,
+						"size": 10,
 						"shape": "trapezoid",
 						"orientation": "north"
 					},
 					{
 						"map": "frontiervillage_6f",
-						"x": 20,
-						"y": 15,
-						"size": 15,
+						"x": 10,
+						"y": 10,
+						"size": 10,
 						"shape": "trapezoid",
 						"orientation": "north"
 					},
 					{
 						"map": "frontiervillage_7f",
-						"x": 20,
-						"y": 15,
-						"size": 15,
+						"x": 10,
+						"y": 10,
+						"size": 10,
 						"shape": "trapezoid",
 						"orientation": "north"
 					},
 					{
 						"map": "frontiervillage_8f",
-						"x": 20,
-						"y": 15,
-						"size": 15,
+						"x": 10,
+						"y": 10,
+						"size": 10,
 						"shape": "trapezoid",
 						"orientation": "north"
 					}
@@ -238,7 +238,7 @@
 								"map": "frontiervillage_4f",
 								"x": 138,
 								"y": 131,
-								"size": 10,
+								"size": 8,
 								"shape": "rect",
 								"orientation": "north"
 							}
@@ -263,7 +263,7 @@
 								"map": "frontiervillage_4f",
 								"x": 44,
 								"y": 88,
-								"size": 10,
+								"size": 8,
 								"shape": "rect",
 								"orientation": "north"
 							}
@@ -297,7 +297,7 @@
 								"map": "frontiervillage_6f",
 								"x": 119,
 								"y": 81,
-								"size": 10,
+								"size": 8,
 								"shape": "rect",
 								"orientation": "north"
 							}
@@ -331,7 +331,7 @@
 								"map": "frontiervillage_7f",
 								"x": 148,
 								"y": 131,
-								"size": 10,
+								"size": 8,
 								"shape": "rect",
 								"orientation": "north"
 							}
@@ -365,7 +365,7 @@
 								"map": "frontiervillage_8f",
 								"x": 100,
 								"y": 138,
-								"size": 10,
+								"size": 8,
 								"shape": "rect",
 								"orientation": "north"
 							}
@@ -387,18 +387,10 @@
 						],
 						"map_locations": [
 							{
-								"map": "frontiervillage",
-								"x": 1530,
-								"y": 2049,
-								"size": 6,
-								"shape": "rect",
-								"orientation": "north"
-							},
-							{
 								"map": "frontiervillage_8f",
 								"x": 116,
 								"y": 115,
-								"size": 10,
+								"size": 8,
 								"shape": "diamond",
 								"orientation": "north"
 							}

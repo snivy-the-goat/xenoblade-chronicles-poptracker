@@ -63,7 +63,7 @@
 				"map_locations": [
 					{
 						"map": "prisonisland_gf",
-						"x": 20,
+						"x": 15,
 						"y": 15,
 						"size": 15,
 						"shape": "trapezoid",
@@ -71,7 +71,7 @@
 					},
 					{
 						"map": "prisonisland_1f",
-						"x": 20,
+						"x": 15,
 						"y": 15,
 						"size": 15,
 						"shape": "trapezoid",
@@ -79,7 +79,7 @@
 					},
 					{
 						"map": "prisonisland_2f",
-						"x": 20,
+						"x": 15,
 						"y": 15,
 						"size": 15,
 						"shape": "trapezoid",
@@ -87,7 +87,7 @@
 					},
 					{
 						"map": "prisonisland_3f",
-						"x": 20,
+						"x": 15,
 						"y": 15,
 						"size": 15,
 						"shape": "trapezoid",
@@ -95,7 +95,7 @@
 					},
 					{
 						"map": "prisonisland_4f",
-						"x": 20,
+						"x": 15,
 						"y": 15,
 						"size": 15,
 						"shape": "trapezoid",
@@ -103,7 +103,7 @@
 					},
 					{
 						"map": "prisonisland_5f",
-						"x": 20,
+						"x": 15,
 						"y": 15,
 						"size": 15,
 						"shape": "trapezoid",
@@ -111,9 +111,9 @@
 					},
 					{
 						"map": "prisonisland_6f",
-						"x": 20,
-						"y": 15,
-						"size": 15,
+						"x": 12,
+						"y": 12,
+						"size": 12,
 						"shape": "trapezoid",
 						"orientation": "north"
 					}
@@ -395,7 +395,7 @@
 						"map_locations": [
 							{
 								"map": "prisonisland_4f",
-								"x": 209,
+								"x": 159,
 								"y": 408,
 								"size": 10,
 								"shape": "diamond",
@@ -490,7 +490,7 @@
 								"map": "prisonisland_6f",
 								"x": 217,
 								"y": 103,
-								"size": 10,
+								"size": 8,
 								"shape": "rect",
 								"orientation": "north"
 							}
