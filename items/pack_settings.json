@@ -31,5 +31,33 @@
         "img": "images/settings/auto_tab.png",
         "initial_active_state": true,
         "codes": "auto_tab"
+    },
+    {
+        "name": "Toggle Landmarks",
+        "type": "toggle",
+        "img": "images/settings/landmark.png",
+        "initial_active_state": true,
+        "codes": "landmarks_toggle"
+    },
+    {
+        "name": "Toggle Unique Monsters",
+        "type": "toggle",
+        "img": "images/settings/unique_monster.png",
+        "initial_active_state": true,
+        "codes": "unique_monsters_toggle"
+    },
+    {
+        "name": "Toggle Quests",
+        "type": "toggle",
+        "img": "images/settings/quests.png",
+        "initial_active_state": true,
+        "codes": "quests_toggle"
+    },
+    {
+        "name": "Toggle Collectopaedia",
+        "type": "toggle",
+        "img": "images/settings/collectopaedia.png",
+        "initial_active_state": true,
+        "codes": "collectopaedia_toggle"
     }
 ]

@@ -34,7 +34,7 @@ Notes:
   - [ ] Resolve template conflicts between wii location placements and DE maps
 - [X] Hide checks based on goal mode
   - [X] Switch between Overviews depending on goal condition
-  - [ ] Add pack settings for sanities, and hide disabled sanities
+  - [X] Add pack settings for sanities, and hide disabled sanities
 - [ ] Copy world logic
   - [x] Up to 0.1.X
   - [x] Up to 0.2.X

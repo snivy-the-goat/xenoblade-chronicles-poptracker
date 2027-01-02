@@ -10,6 +10,7 @@
 				"name": "Collectopaedia",
 				"overlay_background": "#000000",
 				"access_rules": [" "],
+				"visibility_rules": ["$CollectopaediaOn"],
 				"sections": [
 					{
 						"name": "Veg",
@@ -77,6 +78,7 @@
 				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
 				"overlay_background": "#000000",
 				"access_rules": [" "],
+				"visibility_rules": ["$LandmarksOn"],
 				"sections": [
 					{
 						"name": "Landmark",
@@ -102,6 +104,7 @@
 				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
 				"overlay_background": "#000000",
 				"access_rules": [" "],
+				"visibility_rules": ["$LandmarksOn"],
 				"sections": [
 					{
 						"name": "Landmark",
@@ -127,6 +130,7 @@
 				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
 				"overlay_background": "#000000",
 				"access_rules": [" "],
+				"visibility_rules": ["$LandmarksOn"],
 				"sections": [
 					{
 						"name": "Landmark",
@@ -152,6 +156,7 @@
 				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
 				"overlay_background": "#000000",
 				"access_rules": [" "],
+				"visibility_rules": ["$LandmarksOn"],
 				"sections": [
 					{
 						"name": "Landmark",
@@ -177,6 +182,7 @@
 				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
 				"overlay_background": "#000000",
 				"access_rules": [" "],
+				"visibility_rules": ["$LandmarksOn"],
 				"sections": [
 					{
 						"name": "Landmark",
@@ -202,6 +208,7 @@
 				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
 				"overlay_background": "#000000",
 				"access_rules": [" "],
+				"visibility_rules": ["$LandmarksOn"],
 				"sections": [
 					{
 						"name": "Landmark",
@@ -227,6 +234,7 @@
 				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
 				"overlay_background": "#000000",
 				"access_rules": [" "],
+				"visibility_rules": ["$LandmarksOn"],
 				"sections": [
 					{
 						"name": "Landmark",
@@ -252,6 +260,7 @@
 				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
 				"overlay_background": "#000000",
 				"access_rules": [" "],
+				"visibility_rules": ["$LandmarksOn"],
 				"sections": [
 					{
 						"name": "Landmark",
@@ -277,6 +286,7 @@
 				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
 				"overlay_background": "#000000",
 				"access_rules": [" "],
+				"visibility_rules": ["$LandmarksOn"],
 				"sections": [
 					{
 						"name": "Landmark",
@@ -302,6 +312,7 @@
 				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
 				"overlay_background": "#000000",
 				"access_rules": [" "],
+				"visibility_rules": ["$LandmarksOn"],
 				"sections": [
 					{
 						"name": "Landmark",
@@ -327,6 +338,7 @@
 				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
 				"overlay_background": "#000000",
 				"access_rules": [" "],
+				"visibility_rules": ["$LandmarksOn"],
 				"sections": [
 					{
 						"name": "Landmark",
@@ -352,6 +364,7 @@
 				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
 				"overlay_background": "#000000",
 				"access_rules": [" "],
+				"visibility_rules": ["$LandmarksOn"],
 				"sections": [
 					{
 						"name": "Landmark",
@@ -377,7 +390,7 @@
 				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
 				"overlay_background": "#000000",
 				"access_rules": ["$PrisonIsland1Access"],
-				"visibility_rules": ["$MetalFaceGoal"],
+				"visibility_rules": ["$MetalFaceGoal", "$LandmarksOn"],
 				"sections": [
 					{
 						"name": "Landmark",
@@ -404,7 +417,7 @@
 				"overlay_background": "#000000",
 				"access_rules": ["$PrisonIsland1Access"],
 
-				"visibility_rules": ["$MetalFaceGoal"],
+				"visibility_rules": ["$MetalFaceGoal", "$LandmarksOn"],
 				"sections": [
 					{
 						"name": "Landmark",
@@ -430,7 +443,7 @@
 				"chest_opened_img": "/images/mapicons/LandmarkGray.png",
 				"overlay_background": "#000000",
 				"access_rules": ["$PrisonIsland1Access"],
-				"visibility_rules": ["$MetalFaceGoal"],
+				"visibility_rules": ["$MetalFaceGoal", "$LandmarksOn"],
 				"sections": [
 					{
 						"name": "Landmark",
@@ -456,6 +469,7 @@
 				"chest_opened_img": "/images/mapicons/DeadUM.png",
 				"overlay_background": "#000000",
 				"access_rules": ["^$Level_31"],
+				"visibility_rules": ["$UniqueMonstersOn"],
 				"sections": [
 					{
 						"name": "Level 33",
@@ -481,6 +495,7 @@
 				"chest_opened_img": "/images/mapicons/DeadUM.png",
 				"overlay_background": "#000000",
 				"access_rules": ["^$Level_31"],
+				"visibility_rules": ["$UniqueMonstersOn"],
 				"sections": [
 					{
 						"name": "Level 34",
@@ -506,6 +521,7 @@
 				"chest_opened_img": "/images/mapicons/DeadUM.png",
 				"overlay_background": "#000000",
 				"access_rules": ["^$Level_31"],
+				"visibility_rules": ["$UniqueMonstersOn"],
 				"sections": [
 					{
 						"name": "Level 33",
@@ -531,6 +547,7 @@
 				"chest_opened_img": "/images/mapicons/DeadUM.png",
 				"overlay_background": "#000000",
 				"access_rules": ["^$Level_31"],
+				"visibility_rules": ["$UniqueMonstersOn"],
 				"sections": [
 					{
 						"name": "Level 35",
@@ -556,6 +573,7 @@
 				"chest_opened_img": "/images/mapicons/DeadUM.png",
 				"overlay_background": "#000000",
 				"access_rules": ["^$Level_37"],
+				"visibility_rules": ["$UniqueMonstersOn"],
 				"sections": [
 					{
 						"name": "Level 37",
@@ -581,7 +599,7 @@
 				"chest_opened_img": "/images/mapicons/DeadUM.png",
 				"overlay_background": "#000000",
 				"access_rules": ["^$Level_99"],
-				"visibility_rules": ["$MetalFaceGoal, $YaldabaothGoal"],
+				"visibility_rules": ["$MetalFaceGoal, $YaldabaothGoal", "$UniqueMonstersOn"],
 				"sections": [
 					{
 						"name": "Level 99",
@@ -607,7 +625,7 @@
 				"chest_opened_img": "/images/mapicons/DeadUM.png",
 				"overlay_background": "#000000",
 				"access_rules": ["^$Level_85"],
-				"visibility_rules": ["$MetalFaceGoal, $YaldabaothGoal"],
+				"visibility_rules": ["$MetalFaceGoal, $YaldabaothGoal", "$UniqueMonstersOn"],
 				"sections": [
 					{
 						"name": "Level 98",
@@ -633,7 +651,7 @@
 				"chest_opened_img": "/images/mapicons/DeadUM.png",
 				"overlay_background": "#000000",
 				"access_rules": ["^$Level_85"],
-				"visibility_rules": ["$MetalFaceGoal, $YaldabaothGoal"],
+				"visibility_rules": ["$MetalFaceGoal, $YaldabaothGoal", "$UniqueMonstersOn"],
 				"sections": [
 					{
 						"name": "Level 96",
@@ -659,6 +677,7 @@
 				"chest_opened_img": "/images/mapicons/DeadUM.png",
 				"overlay_background": "#000000",
 				"access_rules": ["^$Level_31"],
+				"visibility_rules": ["$UniqueMonstersOn"],
 				"sections": [
 					{
 						"name": "Level 34",
@@ -684,7 +703,7 @@
 				"chest_opened_img": "/images/mapicons/DeadUM.png",
 				"overlay_background": "#000000",
 				"access_rules": ["^$Level_44, $PrisonIsland1Access"],
-				"visibility_rules": ["$MetalFaceGoal"],
+				"visibility_rules": ["$MetalFaceGoal", "$UniqueMonstersOn"],
 				"sections": [
 					{
 						"name": "Level 46",

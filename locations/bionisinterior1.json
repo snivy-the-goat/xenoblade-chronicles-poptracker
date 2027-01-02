@@ -25,6 +25,7 @@
                         "access_rules": [
                             " "
                         ],
+                        "visibility_rules": ["$LandmarksOn"],
                         "sections": [
                             {
                                 "name": "Landmark",
@@ -63,6 +64,7 @@
                         "access_rules": [
                             " "
                         ],
+                        "visibility_rules": ["$LandmarksOn"],
                         "sections": [
                             {
                                 "name": "Landmark",
